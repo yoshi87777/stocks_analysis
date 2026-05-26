@@ -1,0 +1,14 @@
+{
+  "fetched_at": "2026-05-26T14:50:17+09:00",
+  "fetcher": "scripts.fetchers.tdnet",
+  "fetcher_version": "0.1.0",
+  "source_url": "https://webapi.yanoshin.jp/rd.php?https://www.release.tdnet.info/inbs/140120260519541129.pdf",
+  "params": {
+    "ticker": "1306",
+    "id": "1253964",
+    "title": "上場投資信託（ETF）の設定・交換の申込締切時間の変更に係る投資信託約款の付表変更等に関するお知らせ"
+  },
+  "sha256": "c381e6611a4cc1328e23e56c1d091a545f22956e1e48ebf020d816f279487c0a",
+  "bytes": 433,
+  "notes": ""
+}

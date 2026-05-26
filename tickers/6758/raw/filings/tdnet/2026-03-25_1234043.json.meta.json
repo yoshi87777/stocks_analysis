@@ -1,0 +1,14 @@
+{
+  "fetched_at": "2026-05-26T14:50:32+09:00",
+  "fetcher": "scripts.fetchers.tdnet",
+  "fetcher_version": "0.1.0",
+  "source_url": "https://webapi.yanoshin.jp/rd.php?https://www.release.tdnet.info/inbs/140120260325588203.pdf",
+  "params": {
+    "ticker": "6758",
+    "id": "1234043",
+    "title": "自己株式の取得状況及び取得終了に関するお知らせ（会社法第４５９条第１項の規定による定款の定めに基づく自己株式の取得）"
+  },
+  "sha256": "4eab4c8bfc01d8f8d0a95172a43ac87d998c5c306ad7711cacb2ac8478d27fc2",
+  "bytes": 463,
+  "notes": ""
+}

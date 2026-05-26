@@ -1,0 +1,14 @@
+{
+  "fetched_at": "2026-05-26T14:50:25+09:00",
+  "fetcher": "scripts.fetchers.tdnet",
+  "fetcher_version": "0.1.0",
+  "source_url": "https://webapi.yanoshin.jp/rd.php?https://www.release.tdnet.info/inbs/140120260513528078.pdf",
+  "params": {
+    "ticker": "4004",
+    "id": "1247909",
+    "title": "2026年12月期第1四半期決算説明資料"
+  },
+  "sha256": "86a3322adc95fdd329c84913e221482f3fddd3bcedd7495fb48458f45b178cca",
+  "bytes": 335,
+  "notes": ""
+}

@@ -1,0 +1,14 @@
+{
+  "fetched_at": "2026-05-26T14:50:48+09:00",
+  "fetcher": "scripts.fetchers.tdnet",
+  "fetcher_version": "0.1.0",
+  "source_url": "https://webapi.yanoshin.jp/rd.php?https://www.release.tdnet.info/inbs/140120251006569118.pdf",
+  "params": {
+    "ticker": "9984",
+    "id": "1195030",
+    "title": "ABB Ltdのロボティクス事業の買収に関するお知らせ"
+  },
+  "sha256": "a795570ca7f5f0214594c7dabea97431fdaf8d2aad3dd52cf1e58f3f3995387b",
+  "bytes": 365,
+  "notes": ""
+}

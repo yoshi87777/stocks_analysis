@@ -1,0 +1,60 @@
+# --- Secrets ---
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+secrets/
+
+# --- Python ---
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+.venv/
+venv/
+env/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+*.egg-info/
+build/
+dist/
+.coverage
+htmlcov/
+
+# --- IDE ---
+.vscode/
+.idea/
+*.swp
+*.swo
+.DS_Store
+
+# --- Project ---
+# Personal portfolio data lives in portfolio-tracker repo, never here
+portfolio/
+positions/
+holdings_current.csv
+*_holdings.csv
+sbi_export*.csv
+
+# Per-ticker ephemeral cache (do not commit)
+tickers/*/cache/
+tickers/*/.tmp/
+
+# Local-only notes
+**/NOTES.local.md
+**/RULES.local.md
+
+# Logs
+logs/
+*.log
+
+# Local data overrides
+local_data/
+
+# --- Database (rebuild from fetchers; not committed) ---
+data/*.duckdb
+data/*.duckdb.wal
+data/*.duckdb.tmp/

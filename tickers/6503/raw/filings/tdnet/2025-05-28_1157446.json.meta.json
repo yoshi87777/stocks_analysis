@@ -1,0 +1,14 @@
+{
+  "fetched_at": "2026-05-26T14:50:35+09:00",
+  "fetcher": "scripts.fetchers.tdnet",
+  "fetcher_version": "0.1.0",
+  "source_url": "https://webapi.yanoshin.jp/rd.php?https://www.release.tdnet.info/inbs/140120250527567985.pdf",
+  "params": {
+    "ticker": "6503",
+    "id": "1157446",
+    "title": "三菱電機 IR Day 2025 説明会資料（三菱電機の経営戦略）公開のお知らせ"
+  },
+  "sha256": "46da548045e290d2fb703c54cdc6d61286b3ef8465f1f74070478a28c2303610",
+  "bytes": 371,
+  "notes": ""
+}

@@ -1,0 +1,14 @@
+{
+  "fetched_at": "2026-05-26T14:50:31+09:00",
+  "fetcher": "scripts.fetchers.tdnet",
+  "fetcher_version": "0.1.0",
+  "source_url": "https://webapi.yanoshin.jp/rd.php?https://www.release.tdnet.info/inbs/140120260421507465.pdf",
+  "params": {
+    "ticker": "6758",
+    "id": "1241515",
+    "title": "ソニー・ホンダモビリティの今後の事業の方向性について"
+  },
+  "sha256": "0f21729a6ca13a68b501d7f7483b9fe0d3c3cdeb4771b751b6cc234fd054b86b",
+  "bytes": 367,
+  "notes": ""
+}

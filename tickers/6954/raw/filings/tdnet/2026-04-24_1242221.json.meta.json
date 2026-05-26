@@ -1,0 +1,14 @@
+{
+  "fetched_at": "2026-05-26T14:50:38+09:00",
+  "fetcher": "scripts.fetchers.tdnet",
+  "fetcher_version": "0.1.0",
+  "source_url": "https://webapi.yanoshin.jp/rd.php?https://www.release.tdnet.info/inbs/140120260417505759.pdf",
+  "params": {
+    "ticker": "6954",
+    "id": "1242221",
+    "title": "2026年3月期 決算短信〔日本基準〕（連結）"
+  },
+  "sha256": "c8f9a3488983ea8370cc315e98626c24dd357dfdead8a4ec62885e9648466f25",
+  "bytes": 340,
+  "notes": ""
+}

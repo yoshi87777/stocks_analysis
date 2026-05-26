@@ -1,0 +1,834 @@
+{
+  "ticker": "7203",
+  "updated_at": "2026-05-26T14:54:58+09:00",
+  "entries": [
+    {
+      "path": "tickers/7203/raw/transcripts/.gitkeep",
+      "doc_type": "transcripts",
+      "title": ".gitkeep",
+      "pub_date": "",
+      "topics": [
+        "transcripts"
+      ],
+      "fetched_at": "",
+      "source_url": ""
+    },
+    {
+      "path": "tickers/7203/raw/ir/.gitkeep",
+      "doc_type": "ir",
+      "title": ".gitkeep",
+      "pub_date": "",
+      "topics": [
+        "ir"
+      ],
+      "fetched_at": "",
+      "source_url": ""
+    },
+    {
+      "path": "tickers/7203/raw/news/.gitkeep",
+      "doc_type": "news",
+      "title": ".gitkeep",
+      "pub_date": "",
+      "topics": [
+        "news"
+      ],
+      "fetched_at": "",
+      "source_url": ""
+    },
+    {
+      "path": "tickers/7203/raw/news/2026-05-11/トヨタ自動車株式会社_公式企業サイト_スパークス_グループ_未来創生4号ファンド_設立_トヨタ自動車_三井住友銀行_三菱UFJ銀行_みずほ銀行が出資_目標額1_9304ce8a.md",
+      "doc_type": "news",
+      "title": "トヨタ自動車株式会社_公式企業サイト_スパークス_グループ_未来創生4号ファンド_設立_トヨタ自動車_三井住友銀行_三菱UFJ銀行_みずほ銀行が出資_目標額1_9304ce8a",
+      "pub_date": "",
+      "topics": [
+        "news"
+      ],
+      "fetched_at": "2026-05-26T14:47:17+09:00",
+      "source_url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9OWVUwTUp2Tkl0TFJTNzdIQ2M4WGpVWUNVSzNzVkowVFlLY2RORlpuOFdUd3hCTGV5TEZmWDhTNk5EY0gwZW1UbDVHY2JxQ0Q1bVhfbzBPRFB1MlVheVVvZkI5eGV1aFZI?oc=5"
+    },
+    {
+      "path": "tickers/7203/raw/news/2026-05-18/FNNプライムオンライン_16年ぶり新型_逆輸入_新車公開_日産とトヨタ自動車が夏に販売へ_-_FNNプライムオンライン_0ee23389.md",
+      "doc_type": "news",
+      "title": "FNNプライムオンライン_16年ぶり新型_逆輸入_新車公開_日産とトヨタ自動車が夏に販売へ_-_FNNプライムオンライン_0ee23389",
+      "pub_date": "",
+      "topics": [
+        "news"
+      ],
+      "fetched_at": "2026-05-26T14:47:17+09:00",
+      "source_url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5Cc3hEdUtOYnlIMV9CeW51R1JuNjJ1MVBJb3ZtOW5QaFJPZWlZTHplUndqa2IwaWpGRUZWelRXYlZ5VDktcDRCMWtVT1B2UQ?oc=5"
+    },
+    {
+      "path": "tickers/7203/raw/news/2026-05-21/Yahoo_ニュース_トヨタ自動車が自動運転技術やAI_エネルギーなどを連携させた実証実験を行うために建設している実験都市_ウーブン_シティ__18185c8f.md",
+      "doc_type": "news",
+      "title": "Yahoo_ニュース_トヨタ自動車が自動運転技術やAI_エネルギーなどを連携させた実証実験を行うために建設している実験都市_ウーブン_シティ__18185c8f",
+      "pub_date": "",
+      "topics": [
+        "news"
+      ],
+      "fetched_at": "2026-05-26T14:47:17+09:00",
+      "source_url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE94MVYyZ2lOamdFUDY4TldLUm9PaXdrZUNwN0cyYUdfOUx2anNDZHdtRS1zV2tEUFh6bmNTVHNhQmRyRWQ5YVk4VHMxSnRVVWFIc0ZHVmFXeGVhM3NWZF9qQUZrLVJfVDcwLVZ6MDBMZWR6b0hwRGVXWVJ5MkE3NEk?oc=5"
+    },
+    {
+      "path": "tickers/7203/raw/news/2026-05-21/埼玉新聞_トヨタミニバン２車種_逆輸入_-_埼玉新聞_978ce010.md",
+      "doc_type": "news",
+      "title": "埼玉新聞_トヨタミニバン２車種_逆輸入_-_埼玉新聞_978ce010",
+      "pub_date": "",
+      "topics": [
+        "news"
+      ],
+      "fetched_at": "2026-05-26T14:47:17+09:00",
+      "source_url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBZWlN1WWx6MnJKdU1VbXN6ZmJiazJzT1U4RktuYjJydG5yVG5PN1NZQU1TcXozdlVHTUdsYjA4NXlzaGJGU041WWl0TzBJdDhSQ2trUE5QMmxrRWhheGdrZGZTNzRJZw?oc=5"
+    },
+    {
+      "path": "tickers/7203/raw/news/2026-05-21/nhk_or_jp_トヨタ自動車陸上長距離部_強さの秘密は_吉居兄弟に直撃_小学生時代のエピソードも_-_nhk_or_jp_4bbe244f.md",
+      "doc_type": "news",
+      "title": "nhk_or_jp_トヨタ自動車陸上長距離部_強さの秘密は_吉居兄弟に直撃_小学生時代のエピソードも_-_nhk_or_jp_4bbe244f",
+      "pub_date": "",
+      "topics": [
+        "news"
+      ],
+      "fetched_at": "2026-05-26T14:47:17+09:00",
+      "source_url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFA3aENnVFpJa3Roc3VDdUwyeWgzcFpqYkNCdmJNMndNcnBydVgxN1BPX0JRWnUwOEJoTURTQ0dKb2IwQjFROTRKOGdtWGhrMmVXT2RVY29JRXI2QXNzd2Q2cDNFeTY?oc=5"
+    },
+    {
+      "path": "tickers/7203/raw/news/2026-05-21/時事ドットコム_台湾で日本向け主力車生産へ_１０月_逆輸入で納期短縮_トヨタ_-_時事ドットコム_89ef2106.md",
+      "doc_type": "news",
+      "title": "時事ドットコム_台湾で日本向け主力車生産へ_１０月_逆輸入で納期短縮_トヨタ_-_時事ドットコム_89ef2106",
+      "pub_date": "",
+      "topics": [
+        "news"
+      ],
+      "fetched_at": "2026-05-26T14:47:17+09:00",
+      "source_url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1SVkl1YlBLaG9qc2ZKZ0w3UmJkWUpKMUVLSXp0WjVKNW44cVg5dnJUaC0tTjlRWGhaVVIzZHRHZTF2eVVjWEYtSFR1UnA2NmxuV1NybzJoMWVJMW1Gak9UVTRJSQ?oc=5"
+    },
+    {
+      "path": "tickers/7203/raw/news/2026-05-21/西日本新聞me_トヨタ自動車のミニバン_ノア_-_トヨタミニバン2車種_逆輸入_納期短縮へ台湾から_-_写真_画像_1_1_-_西日本新_dcb15886.md",
+      "doc_type": "news",
+      "title": "西日本新聞me_トヨタ自動車のミニバン_ノア_-_トヨタミニバン2車種_逆輸入_納期短縮へ台湾から_-_写真_画像_1_1_-_西日本新_dcb15886",
+      "pub_date": "",
+      "topics": [
+        "news"
+      ],
+      "fetched_at": "2026-05-26T14:47:17+09:00",
+      "source_url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5send1U3lnUGdtaFYwcXg0NHh0UUtvZUJXLVJsRi1heFZaT3ltUmp3S3VDODVFRDRNNWdoR3ozV292eGRXd3V0bEp1RnNGUFQ5MWdJYl9MNA?oc=5"
+    },
+    {
+      "path": "tickers/7203/raw/news/2026-05-26/Yahoo_ファイナンス_トヨタ自動車_株_7203_今の株価の理由は_値動きの背景をAIが解説_-_Yahoo_ファイナンス_ab186318.md",
+      "doc_type": "news",
+      "title": "Yahoo_ファイナンス_トヨタ自動車_株_7203_今の株価の理由は_値動きの背景をAIが解説_-_Yahoo_ファイナンス_ab186318",
+      "pub_date": "",
+      "topics": [
+        "news"
+      ],
+      "fetched_at": "2026-05-26T14:47:17+09:00",
+      "source_url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1EdmpyVngtTjQxZWwxbEhFQ0RiM1VtdzRXWnplQ18yWmhvYlg4MjFlaVUxWW9zU3RlaEdEY1NHSXRwR3VuaW5EcEdYU0kyS2wwTGpvb3luZ243X1A4MGk0?oc=5"
+    },
+    {
+      "path": "tickers/7203/raw/news/2026-05-03/ig_com_トヨタ自動車_株価急落の加速も_8日決算_通期業績見通し保守的か_-_ig_com_ad857536.md",
+      "doc_type": "news",
+      "title": "ig_com_トヨタ自動車_株価急落の加速も_8日決算_通期業績見通し保守的か_-_ig_com_ad857536",
+      "pub_date": "",
+      "topics": [
+        "news"
+      ],
+      "fetched_at": "2026-05-26T14:47:17+09:00",
+      "source_url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPcHdJOWdHQ0RHeXZuUVlrSWtkTVFBbzFaZHRkZUMxYXRYQ1JLcnpDeG45SEVOeEZXR3ZiWVJGdmdoMGhVSlRlUnRibWpYN0VtOS1hN0dYbllEUVJLQVZvNlA0a3c5dGZwYXl5MmxWdXpQWUw2RG0zQ3hJM0kzOXJ0Qi1sNVpkbTlDZ3hvRHVNS0JlQVNjU3IwZ0ticjA?oc=5"
+    },
+    {
+      "path": "tickers/7203/raw/news/2026-05-23/沖縄タイムス社_トヨタ自動車がインドに新工場_29年からSUV生産_-_沖縄タイムス社_ee28cae1.md",
+      "doc_type": "news",
+      "title": "沖縄タイムス社_トヨタ自動車がインドに新工場_29年からSUV生産_-_沖縄タイムス社_ee28cae1",
+      "pub_date": "",
+      "topics": [
+        "news"
+      ],
+      "fetched_at": "2026-05-26T14:47:17+09:00",
+      "source_url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5zRU5zM2plNnE1UEZfblNnMWJPS1ZmelpseVdvcWhyUmp0aktkb3ZSSGNvSGczOUFmZFU5QjBVVVNqNUVHQ29fYlBOOFprZUMyTl9SaU41QnpsZEZxdkE?oc=5"
+    },
+    {
+      "path": "tickers/7203/raw/news/2026-05-23/au_Webポータル_アジア大会7連覇へ_一瞬の判断が勝敗分ける_女子ソフトボール_の魅力に迫る_トヨタ自動車の注目3選手_アジア大会_愛知__96050e53.md",
+      "doc_type": "news",
+      "title": "au_Webポータル_アジア大会7連覇へ_一瞬の判断が勝敗分ける_女子ソフトボール_の魅力に迫る_トヨタ自動車の注目3選手_アジア大会_愛知__96050e53",
+      "pub_date": "",
+      "topics": [
+        "news"
+      ],
+      "fetched_at": "2026-05-26T14:47:17+09:00",
+      "source_url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE03V0t6MUw1b1hSdmxZWTB6ZUJmN2RxRGhBMkY4ei03OGdmbmpQN1k5TERZMkRSX1ZoWmdmc051MExSLUMwd0JNVi13YXB1dlJNWjgxbDNsUVNEczFHOUI0Y1ZzY2RFQVlzYzJZZkI0RmxpY3FWUlFqYzdkTQ?oc=5"
+    },
+    {
+      "path": "tickers/7203/raw/news/2026-05-24/locipo_jp_トヨタ自動車_海外生産を8万3000台ほどまで減産_中東情勢の緊迫化で物流が停滞_-_locipo_jp_a95a699c.md",
+      "doc_type": "news",
+      "title": "locipo_jp_トヨタ自動車_海外生産を8万3000台ほどまで減産_中東情勢の緊迫化で物流が停滞_-_locipo_jp_a95a699c",
+      "pub_date": "",
+      "topics": [
+        "news"
+      ],
+      "fetched_at": "2026-05-26T14:47:17+09:00",
+      "source_url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9pUnpWaHp3MGRQUEVmcjR2b2h6UElEZEpoQk1GREp2VTAzVGJGM3BaVnhWNkFOQ0J4LTJ3U2k3SF9hYXpQWExwNk9YYjc5bDBwblpSd0gtZHZLLTRQZmRuX19pMWR0bENIaVdIdzBmYw?oc=5"
+    },
+    {
+      "path": "tickers/7203/raw/news/2026-05-24/日刊工業新聞_トヨタ自動車_ランクルFJ_コンパクトサイズ追加_-_日刊工業新聞_17f707cb.md",
+      "doc_type": "news",
+      "title": "日刊工業新聞_トヨタ自動車_ランクルFJ_コンパクトサイズ追加_-_日刊工業新聞_17f707cb",
+      "pub_date": "",
+      "topics": [
+        "news"
+      ],
+      "fetched_at": "2026-05-26T14:47:17+09:00",
+      "source_url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBNN1RTaEF3SFg1bFdlSjJjclZzSUVJeEJIV29BSkFhR1gyaGM0ZmRWV2tac3R5Rk8zc0NjaU1QQ1BOSEJOR0J4Z00tMGZTU3RraEpiUzhScS1EcDg?oc=5"
+    },
+    {
+      "path": "tickers/7203/raw/news/2026-05-25/Yahoo_ファイナンス_アナリスト予想_トヨタ自動車_27年3月期経常予想_対前週0_5_下降_アイフィス株予報_-_Yahoo_ファイナンス_b8f2aceb.md",
+      "doc_type": "news",
+      "title": "Yahoo_ファイナンス_アナリスト予想_トヨタ自動車_27年3月期経常予想_対前週0_5_下降_アイフィス株予報_-_Yahoo_ファイナンス_b8f2aceb",
+      "pub_date": "",
+      "topics": [
+        "news"
+      ],
+      "fetched_at": "2026-05-26T14:47:17+09:00",
+      "source_url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQaWN1azNEUWFkNU50RTlvd1lNd3JFUlZGa1lteXRGS3Q2bU9sbVI0NmIzWXhYeDJ4YjRmZ1E1UkttZDRnakFjTVcyd3dMcF9lM2JGQnItaEl1M0VucEtldG52eDFxbUN3OTlnTEF2VGJ2UllrbHdlNDZ1YklVRnlsMDNlZUZBY0U?oc=5"
+    },
+    {
+      "path": "tickers/7203/raw/news/2026-05-25/au_Webポータル_トヨタ自動車が海外生産数をさらに減産へ_中東情勢の影響受け_主要部品メーカーに修正伝える_-_au_Webポータル_1432a69e.md",
+      "doc_type": "news",
+      "title": "au_Webポータル_トヨタ自動車が海外生産数をさらに減産へ_中東情勢の影響受け_主要部品メーカーに修正伝える_-_au_Webポータル_1432a69e",
+      "pub_date": "",
+      "topics": [
+        "news"
+      ],
+      "fetched_at": "2026-05-26T14:47:17+09:00",
+      "source_url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9ZSDhwR3BBZXdxYkpHcjZuRFRUMFBJVjdUVnNFRmJtc2FuQk14dDAwNmRWb3BGbHZRUVl2MGN0cGM4SzZmSUxKMTB0ZVp4dVBsdzJwMFBNd085ZUZBNTZlb2JDN0VXNzFVQmJCUTc0XzV2THRIbGpONU9Gbw?oc=5"
+    },
+    {
+      "path": "tickers/7203/raw/news/2026-05-25/wjbl_org_インタビュー_Wリーグ2025-26表彰者_オコンクウォ_スーザン_アマカ_トヨタ自動車_-_wjbl_org_3e576200.md",
+      "doc_type": "news",
+      "title": "wjbl_org_インタビュー_Wリーグ2025-26表彰者_オコンクウォ_スーザン_アマカ_トヨタ自動車_-_wjbl_org_3e576200",
+      "pub_date": "",
+      "topics": [
+        "news"
+      ],
+      "fetched_at": "2026-05-26T14:47:17+09:00",
+      "source_url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE95RXV2Y05tZWgzYm40YnhIc2xXSWJyWlF1WjhtdHN2ci1LTmVPdWU0LXpjbU1CNmljYVhBbW44M2xoSVpsaDZEQndlVjNNcFd3WTlkWkR2ejBhMHM?oc=5"
+    },
+    {
+      "path": "tickers/7203/raw/news/2026-05-25/日本経済新聞_トヨタ自動車など自動車の株価が高い_TOPIX最高値圏で買い戻し_-_日本経済新聞_fe132667.md",
+      "doc_type": "news",
+      "title": "日本経済新聞_トヨタ自動車など自動車の株価が高い_TOPIX最高値圏で買い戻し_-_日本経済新聞_fe132667",
+      "pub_date": "",
+      "topics": [
+        "news"
+      ],
+      "fetched_at": "2026-05-26T14:47:17+09:00",
+      "source_url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE85LXVHZURqSjZsRjd0RDh2MkxjdjhFMlJIU0llZDFUZjlPdF9vbm9zZ2FtVmpISUI4SGpFX01mZ2E1N3VrazhVZFdqcjR2a3JOMnRkMjA1ekwwX1FsY0t6a1NoWTNPUU1FQm80WA?oc=5"
+    },
+    {
+      "path": "tickers/7203/raw/news/2026-05-25/ライブドアニュース_トヨタ自動車_今泉颯太_入社3年目で手にした新たな引き出し_チームの中心にならないといけない_2026年5月26日掲載__27ed1eb6.md",
+      "doc_type": "news",
+      "title": "ライブドアニュース_トヨタ自動車_今泉颯太_入社3年目で手にした新たな引き出し_チームの中心にならないといけない_2026年5月26日掲載__27ed1eb6",
+      "pub_date": "",
+      "topics": [
+        "news"
+      ],
+      "fetched_at": "2026-05-26T14:47:17+09:00",
+      "source_url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1yU3B4TFVrUnhxZEF4Mm5aMXRyY21VLXBwVDU2VTVmckw2bGYtaVA1amVNaklEdFl1cUtXSnJXQXN2dnBmQ3k2SEQ5U1JxMURlbEZZVHh1OVhwaV84SHc?oc=5"
+    },
+    {
+      "path": "tickers/7203/raw/news/2026-05-25/Yahoo_ニュース_トヨタ自動車が海外生産数をさらに減産へ_中東情勢の影響受け_主要部品メーカーに修正伝える_メ_テレ_名古屋テレビ_-_Y_cb4adbec.md",
+      "doc_type": "news",
+      "title": "Yahoo_ニュース_トヨタ自動車が海外生産数をさらに減産へ_中東情勢の影響受け_主要部品メーカーに修正伝える_メ_テレ_名古屋テレビ_-_Y_cb4adbec",
+      "pub_date": "",
+      "topics": [
+        "news"
+      ],
+      "fetched_at": "2026-05-26T14:47:17+09:00",
+      "source_url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBKZ1lmWW5wRmd3Q1F2VXRIT2pJYXdSYU1yOThxbGhhTlo3bVV2THI1TmV1YXFZMjRqV0lDN0tBZjNKTjdhbWJ3ZXJKZEZoZGNBcHBhWlpoc2M3NmZzeTB3S1lsQmFJQl9wSi1YOUowRGJjRVBLdWVzUm5EOVNya0U?oc=5"
+    },
+    {
+      "path": "tickers/7203/raw/news/2026-05-25/スポニチ_Sponichi_Annex_定位置獲得を狙うトヨタ自動車_今泉_-_スポニチ_Sponichi_Annex_0f8b05b9.md",
+      "doc_type": "news",
+      "title": "スポニチ_Sponichi_Annex_定位置獲得を狙うトヨタ自動車_今泉_-_スポニチ_Sponichi_Annex_0f8b05b9",
+      "pub_date": "",
+      "topics": [
+        "news"
+      ],
+      "fetched_at": "2026-05-26T14:47:17+09:00",
+      "source_url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPdkl4WXhzN1lJZzhwcENodjRYbWFHX2x1SllhZjB6STlDclByTUplM216MlB3UFFFaV94VHlLSjhORGc1RmRhYWhRdnQwMXMxV0pEN0VzLXJRYjlxTnZIN0dvYXhoSFJtdW5nclBSSjNmR0lrVjlPVm94WVF5NXNfQnlRNXNpeE1MM3l1dzBSSQ?oc=5"
+    },
+    {
+      "path": "tickers/7203/raw/news/2026-05-25/ニュースイッチ_by_日刊工業新聞社_トヨタ自動車が投入_SUV_ランクルFJ_の特徴_-_ニュースイッチ_by_日刊工業新聞社_13c04342.md",
+      "doc_type": "news",
+      "title": "ニュースイッチ_by_日刊工業新聞社_トヨタ自動車が投入_SUV_ランクルFJ_の特徴_-_ニュースイッチ_by_日刊工業新聞社_13c04342",
+      "pub_date": "",
+      "topics": [
+        "news"
+      ],
+      "fetched_at": "2026-05-26T14:47:17+09:00",
+      "source_url": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE5sdkluaUVzSmVFUi1JX01QVU4yT1FlbEk1Rnp5VFItYm4zT2hUSXJwWFQxT2xBNjRESF9XTmRJTHNmdw?oc=5"
+    },
+    {
+      "path": "tickers/7203/raw/news/2026-05-22/Deep_Edge_Plus_速報_本田真凜_宇野昌磨組は_トヨタ自動車_所属で現役復帰_3月に所属登録済み_アイスダンスでオリンピック目標_-_De_1cdf61f7.md",
+      "doc_type": "news",
+      "title": "Deep_Edge_Plus_速報_本田真凜_宇野昌磨組は_トヨタ自動車_所属で現役復帰_3月に所属登録済み_アイスダンスでオリンピック目標_-_De_1cdf61f7",
+      "pub_date": "",
+      "topics": [
+        "news"
+      ],
+      "fetched_at": "2026-05-26T14:47:17+09:00",
+      "source_url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9aVXJvblI0QXdsWVRaeF9BTk85R2tQMkFBRUZyWnFrcHFHN2lnNXVHbHpwSlBqUWoxTmdKdTRlNW5hMUE3Tlh5T2Iyek02bEc2Z01ER1JJWXpUdw?oc=5"
+    },
+    {
+      "path": "tickers/7203/raw/news/2026-05-22/日テレNEWS_NNN_トヨタ自動車_ゴールデンウイーク期間などの_トヨタカレンダー_見直しへ_２０２７年度から_-_日テレNEWS_NNN_0cf76a35.md",
+      "doc_type": "news",
+      "title": "日テレNEWS_NNN_トヨタ自動車_ゴールデンウイーク期間などの_トヨタカレンダー_見直しへ_２０２７年度から_-_日テレNEWS_NNN_0cf76a35",
+      "pub_date": "",
+      "topics": [
+        "news"
+      ],
+      "fetched_at": "2026-05-26T14:47:17+09:00",
+      "source_url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNUXlEY09zTmhzLVVIQXlnVjZBa0VYZVk0UExDMHpGMWd4LXEwU0ZXU1NKX3JKR1MtdEV3ZWhUcFJ3R0NOeHRnTHJmRk1YNU4tOFpTVUJ4QTlOQzJ0aWhmM2ZnQS1PWF9FcmUzcmltelBxdG5LT2pmSUYxeXFTZHdWWVVIRjNrdHM?oc=5"
+    },
+    {
+      "path": "tickers/7203/raw/news/2026-05-22/東スポWEB_フィギュア_宇野昌磨_本田真凜を多くの大手企業が支援_トヨタ自動車に所属_ＡＮＡなどもサポート_-_東スポWEB_57f17107.md",
+      "doc_type": "news",
+      "title": "東スポWEB_フィギュア_宇野昌磨_本田真凜を多くの大手企業が支援_トヨタ自動車に所属_ＡＮＡなどもサポート_-_東スポWEB_57f17107",
+      "pub_date": "",
+      "topics": [
+        "news"
+      ],
+      "fetched_at": "2026-05-26T14:47:17+09:00",
+      "source_url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE93S1g3S293M29jeFI0ck80c3d2dHJsRm1pWjFOZl83SnJvMy1RUDZ2MjV0NGxMN040SUVBMnZZM3ctdlVLb0pSLXZ1eG5NdjFNa0hWbWh1TWdkZHVj?oc=5"
+    },
+    {
+      "path": "tickers/7203/raw/news/2026-05-22/日本経済新聞_トヨタ自動車株価伸び悩む_台湾で日本向け生産_報道に反応限定_-_日本経済新聞_015158a2.md",
+      "doc_type": "news",
+      "title": "日本経済新聞_トヨタ自動車株価伸び悩む_台湾で日本向け生産_報道に反応限定_-_日本経済新聞_015158a2",
+      "pub_date": "",
+      "topics": [
+        "news"
+      ],
+      "fetched_at": "2026-05-26T14:47:17+09:00",
+      "source_url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPOXpWaDNlTjVqcUxDekJWRW1fbEh5cFV5SXJKTDZiQXplQm5ST2x0SHlEeG1JRURKSDJDSjB2YVB1bVVXNnFYeUZKQXMzQUpMTV9vNGhxUWU0TmZFV3pUUkp0Q2E0TEV2V01nUTI4cXA3YUxhUDl3ajYtVVNTcF9TNjI5SHhFSm1jQ2hJMzk1T092M1V5NUhqRW02N1loMTV1SkZGLXNKUEg?oc=5"
+    },
+    {
+      "path": "tickers/7203/raw/news/2026-05-22/スポニチ_Sponichi_Annex_アイスダンスチーム結成_宇野昌磨さん_本田真凜さん_ともにトヨタ自動車と所属契約_3月に選手登録済み_-_スポニチ_Sp_6fcd74e1.md",
+      "doc_type": "news",
+      "title": "スポニチ_Sponichi_Annex_アイスダンスチーム結成_宇野昌磨さん_本田真凜さん_ともにトヨタ自動車と所属契約_3月に選手登録済み_-_スポニチ_Sp_6fcd74e1",
+      "pub_date": "",
+      "topics": [
+        "news"
+      ],
+      "fetched_at": "2026-05-26T14:47:17+09:00",
+      "source_url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxORWhIM0MyNUZ4QTNCUS1NZktxWEFpakVRWkFJWW8zY0JKNGNlZUFLanJOVUpUODQ4dFQ0RVYwdXQ3elJRZXdMUmxZMGlpa1BkMEItRkJJcW1fMjZlUUpoZHRGT0x6aGU2MllJNHBFeFJpOXFkVU9qZV9CVnpIbFRnN2d2TXJnWUtkRTNPcQ?oc=5"
+    },
+    {
+      "path": "tickers/7203/raw/news/2026-05-22/LOGI-BIZ_online_トヨタ自動車が完全子会社のOneStreamへ会社分割により物流効率化システム事業を承継へ_-_LOGI-BIZ_onl_d656dd5e.md",
+      "doc_type": "news",
+      "title": "LOGI-BIZ_online_トヨタ自動車が完全子会社のOneStreamへ会社分割により物流効率化システム事業を承継へ_-_LOGI-BIZ_onl_d656dd5e",
+      "pub_date": "",
+      "topics": [
+        "news"
+      ],
+      "fetched_at": "2026-05-26T14:47:17+09:00",
+      "source_url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBrbGpvVWdyR2IxM0toSnN5cGhnNm5DTE8wZmVJZ2NfZFJkZTBTejZjU015Ui1TenAyVTVBQm9PbnNLUXhONjZFUU9nNA?oc=5"
+    },
+    {
+      "path": "tickers/7203/raw/news/2026-05-22/物流ニュースのLNEWS_トヨタ自動車_コンテナの物流効率化システムを子会社へ事業承継_-_物流ニュースのLNEWS_7ddc533e.md",
+      "doc_type": "news",
+      "title": "物流ニュースのLNEWS_トヨタ自動車_コンテナの物流効率化システムを子会社へ事業承継_-_物流ニュースのLNEWS_7ddc533e",
+      "pub_date": "",
+      "topics": [
+        "news"
+      ],
+      "fetched_at": "2026-05-26T14:47:17+09:00",
+      "source_url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBaVjZNcXZvYmRIYVljaWtnRFRSRVhPQktZWklvZkRkRWxvb2lWbms3TjhqVVQwZlRPUzdFOTdEMVlNLTNUeXVHMDk0ckptd2I4eTF3UA?oc=5"
+    },
+    {
+      "path": "tickers/7203/raw/news/2026-05-22/wjbl_org_インタビュー_Wリーグ2025-26表彰者_山本_麻衣_トヨタ自動車_-_wjbl_org_bbe71b7d.md",
+      "doc_type": "news",
+      "title": "wjbl_org_インタビュー_Wリーグ2025-26表彰者_山本_麻衣_トヨタ自動車_-_wjbl_org_bbe71b7d",
+      "pub_date": "",
+      "topics": [
+        "news"
+      ],
+      "fetched_at": "2026-05-26T14:47:17+09:00",
+      "source_url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE01X05pdi1hVmkyUzBPc2JpcmtQRkJNWTUxbU5oVGZSTUlzOEJGUjdIR2h2d0toYy02dE5STGluZ0RILU9vTEdRWk9rbE5LVVAybGI4V20xbmRUcWc?oc=5"
+    },
+    {
+      "path": "tickers/7203/raw/news/2026-05-22/Excite_エキサイト_トヨタ自動車_ゴールデンウイーク期間などの_トヨタカレンダー_見直しへ_２０２７年度から_-_Excite_エキサイト_1b217277.md",
+      "doc_type": "news",
+      "title": "Excite_エキサイト_トヨタ自動車_ゴールデンウイーク期間などの_トヨタカレンダー_見直しへ_２０２７年度から_-_Excite_エキサイト_1b217277",
+      "pub_date": "",
+      "topics": [
+        "news"
+      ],
+      "fetched_at": "2026-05-26T14:47:17+09:00",
+      "source_url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE14TFJxYWRBN3BnN1U0S1NWTTZYSlZyX0NtNEhaVHRPUUptQlRiTnJpR3BEQmFqOXlfMXFOMjNOMjk1bHR6N3BfZHYzelRyaTA5bFFkR3c5TEZBNU0zRUxsZG1XUnl2ZFJOTDZpSjkzSQ?oc=5"
+    },
+    {
+      "path": "tickers/7203/raw/news/2026-05-22/ｄメニューニュース_宇野昌磨さん_本田真凜さん_しょまりん_アイスダンスチーム結成_ともにトヨタ自動車所属に_-_ｄメニューニュース_ce68bbef.md",
+      "doc_type": "news",
+      "title": "ｄメニューニュース_宇野昌磨さん_本田真凜さん_しょまりん_アイスダンスチーム結成_ともにトヨタ自動車所属に_-_ｄメニューニュース_ce68bbef",
+      "pub_date": "",
+      "topics": [
+        "news"
+      ],
+      "fetched_at": "2026-05-26T14:47:17+09:00",
+      "source_url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQbDJac3k3aUdibVlKc0p4bE5mTUI5Zi00WFNoMzl6M2E1WVpvN1ZPUW9FWWdyWkx0M1ozRDdOZGFJU0o1NXBqcXNRR3NnTWtORmxORU1QeU0ta0I5Q3FhWHZ2S2RXczFVZlhHTzZEeFdpNHNlcXptQXUtWnpkVi1SWkNWcmdpOTBRQ0FSb004MlpwLWpIemo5eDdlVjJWd3hxbEFCWHp4TDZCVmtNR2FvZjNQbE5zUy16QWYyOGtVQ1Q1UHA2dUhMR2s3ZVFsVFJYM3BfVjVXSUt1OEp1MkF5OHNtSdIBkwFBVV95cUxPLWhpNGxsZzNqRFlVa0xVajNTdnRDenotbDB1OTZQaWtxamZaVnE3cGRObkRIei10eGRnOTR2UmlnVzBYV0NJZl9aRy1aU0lPSmU0M3hHVERhWlVUamFUZUFySkRnOVdoaUxNWnM3QXFlMVJSUVV4WVR5TlFheUpvRkt5T2FIYnVZMUNqQ1hxQlFWODg?oc=5"
+    },
+    {
+      "path": "tickers/7203/raw/news/2026-05-13/ZEEKSTAR_TOKYO_観戦案内_5_14_ホーム最終戦_トヨタ自動車東日本レガロッソ宮城戦_5_13更新_-_ZEEKSTAR_TOKYO_b5c6c727.md",
+      "doc_type": "news",
+      "title": "ZEEKSTAR_TOKYO_観戦案内_5_14_ホーム最終戦_トヨタ自動車東日本レガロッソ宮城戦_5_13更新_-_ZEEKSTAR_TOKYO_b5c6c727",
+      "pub_date": "",
+      "topics": [
+        "news"
+      ],
+      "fetched_at": "2026-05-26T14:47:17+09:00",
+      "source_url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE41UEkzcGwwMFR3em1KLUY5OEY1RVB2OHR4emFTa2JuTS04cHM3bFN5V3B2TVdHVG4zMWlRdVc1ZWFVQ256c1BKanNWbjczaEF0VHo4R2hn?oc=5"
+    },
+    {
+      "path": "tickers/7203/raw/news/2026-05-13/日本経済新聞_トヨタ自動車_7203_変更報告書_提出者_トヨタ自動車株式会社_日経会社情報DIGITAL_-_日本経済新聞_096fa54d.md",
+      "doc_type": "news",
+      "title": "日本経済新聞_トヨタ自動車_7203_変更報告書_提出者_トヨタ自動車株式会社_日経会社情報DIGITAL_-_日本経済新聞_096fa54d",
+      "pub_date": "",
+      "topics": [
+        "news"
+      ],
+      "fetched_at": "2026-05-26T14:47:17+09:00",
+      "source_url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1KZV9RRERVVUdtYUdqNnF3eEZEZGRGVkx5OG1FVFQ3cnVwTGxsdEZvM2xRdXpvcU1mdUlORnNKYjFCNGtOZTdOYXhTYV85YmltTVAxTHFNNzRCVnMxVHRhWGV2YUlEV0c5SFhGMQ?oc=5"
+    },
+    {
+      "path": "tickers/7203/raw/news/2026-05-07/トヨタ自動車株式会社_公式企業サイト_トヨタ自動車_もっといいクルマづくり_を支える研究施設_Toyota_Technical_Center_Shimoyam_67e638ba.md",
+      "doc_type": "news",
+      "title": "トヨタ自動車株式会社_公式企業サイト_トヨタ自動車_もっといいクルマづくり_を支える研究施設_Toyota_Technical_Center_Shimoyam_67e638ba",
+      "pub_date": "",
+      "topics": [
+        "news"
+      ],
+      "fetched_at": "2026-05-26T14:47:17+09:00",
+      "source_url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1MZFkwaVZJYjZzWmhKdngyTVZLU1RPZi0zV1pIQVJKTXF5ZjBQWjBKQ3B1U0xZbndyWHl6Y2J6dkRCRXZLNDZwNWhqUHJyNm5LVFkzQTF1VWp6MEoyQUh1U09scW9obDFQ?oc=5"
+    },
+    {
+      "path": "tickers/7203/raw/news/2026-05-08/Yahoo_ファイナンス_決算速報_トヨタ自動車_税引前19_7_減益_アナリスト予想を下回る_アイフィス株予報_-_Yahoo_ファイナンス_494475aa.md",
+      "doc_type": "news",
+      "title": "Yahoo_ファイナンス_決算速報_トヨタ自動車_税引前19_7_減益_アナリスト予想を下回る_アイフィス株予報_-_Yahoo_ファイナンス_494475aa",
+      "pub_date": "",
+      "topics": [
+        "news"
+      ],
+      "fetched_at": "2026-05-26T14:47:17+09:00",
+      "source_url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPd2NGZ1hYYloxNERyUDRSREF4dVo4XzZpUmdERmxWS3JlUnNWbUZ1S2MxczdUaDRlb04xblBSZ0VUWXh1M2hQUHNIelNmanV5cnl6SWpqeXRrYTdXeUtkQXR0WFFwVTIzWVJPOVlHbXhiSG92R0xMM3ZscnY5aVJnN3ZSVnZVdXM?oc=5"
+    },
+    {
+      "path": "tickers/7203/raw/news/2026-05-08/株探_トヨタ自動車_7203_今期最終は22_減益_5円増配へ_決算速報_-_株探ニュース_-_株探_fb651bc4.md",
+      "doc_type": "news",
+      "title": "株探_トヨタ自動車_7203_今期最終は22_減益_5円増配へ_決算速報_-_株探ニュース_-_株探_fb651bc4",
+      "pub_date": "",
+      "topics": [
+        "news"
+      ],
+      "fetched_at": "2026-05-26T14:47:17+09:00",
+      "source_url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5WWW9EVWlIWUVDaW9HTmdvX1ZxTDBjclRtSW1oZ2dwZ3Z0NXJ3bFc4QjlvNmctdTVETERGUURfVEpPak5hSEtEY3FMZzFxOGlEYmc?oc=5"
+    },
+    {
+      "path": "tickers/7203/raw/news/2026-05-08/Yahoo_ファイナンス_トヨタ自動車_株_7203_決算情報_-_Yahoo_ファイナンス_1ac3ea17.md",
+      "doc_type": "news",
+      "title": "Yahoo_ファイナンス_トヨタ自動車_株_7203_決算情報_-_Yahoo_ファイナンス_1ac3ea17",
+      "pub_date": "",
+      "topics": [
+        "news"
+      ],
+      "fetched_at": "2026-05-26T14:47:17+09:00",
+      "source_url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1vNzMyM21wNG50Z1IyblNfTTRlbHVKb2FUR090NmItQU5rYWlNR0lfODQ0dzhIeEFJY01UWDFsbkRWdmtUTzVSTmpqUWFweGNkZ3lQa2xpMV9ib3hIVEVpVg?oc=5"
+    },
+    {
+      "path": "tickers/7203/raw/filings/.gitkeep",
+      "doc_type": "filings",
+      "title": ".gitkeep",
+      "pub_date": "",
+      "topics": [
+        "filings"
+      ],
+      "fetched_at": "",
+      "source_url": ""
+    },
+    {
+      "path": "tickers/7203/raw/filings/tdnet/2025-09-09_1190841.json",
+      "doc_type": "filings",
+      "title": "2025-09-09_1190841",
+      "pub_date": "2025-09-09",
+      "topics": [
+        "filings"
+      ],
+      "fetched_at": "2026-05-26T14:50:41+09:00",
+      "source_url": "https://webapi.yanoshin.jp/rd.php?https://www.release.tdnet.info/inbs/140120250909555041.pdf"
+    },
+    {
+      "path": "tickers/7203/raw/filings/tdnet/2025-06-12_1161627.json",
+      "doc_type": "filings",
+      "title": "2025-06-12_1161627",
+      "pub_date": "2025-06-12",
+      "topics": [
+        "filings"
+      ],
+      "fetched_at": "2026-05-26T14:50:41+09:00",
+      "source_url": "https://webapi.yanoshin.jp/rd.php?https://www.release.tdnet.info/inbs/140120250612588218.pdf"
+    },
+    {
+      "path": "tickers/7203/raw/filings/tdnet/2026-02-25_1228475.json",
+      "doc_type": "filings",
+      "title": "2026-02-25_1228475",
+      "pub_date": "2026-02-25",
+      "topics": [
+        "filings"
+      ],
+      "fetched_at": "2026-05-26T14:50:40+09:00",
+      "source_url": "https://webapi.yanoshin.jp/rd.php?https://www.release.tdnet.info/inbs/140120260224567908.pdf"
+    },
+    {
+      "path": "tickers/7203/raw/filings/tdnet/2025-06-03_1159944.json",
+      "doc_type": "filings",
+      "title": "2025-06-03_1159944",
+      "pub_date": "2025-06-03",
+      "topics": [
+        "filings"
+      ],
+      "fetched_at": "2026-05-26T14:50:41+09:00",
+      "source_url": "https://webapi.yanoshin.jp/rd.php?https://www.release.tdnet.info/inbs/140120250603579522.pdf"
+    },
+    {
+      "path": "tickers/7203/raw/filings/tdnet/2025-10-06_1194780.json",
+      "doc_type": "filings",
+      "title": "2025-10-06_1194780",
+      "pub_date": "2025-10-06",
+      "topics": [
+        "filings"
+      ],
+      "fetched_at": "2026-05-26T14:50:41+09:00",
+      "source_url": "https://webapi.yanoshin.jp/rd.php?https://www.release.tdnet.info/inbs/140120251006569064.pdf"
+    },
+    {
+      "path": "tickers/7203/raw/filings/tdnet/2026-05-20_1254444.json",
+      "doc_type": "filings",
+      "title": "2026-05-20_1254444",
+      "pub_date": "2026-05-20",
+      "topics": [
+        "filings"
+      ],
+      "fetched_at": "2026-05-26T14:50:39+09:00",
+      "source_url": "https://webapi.yanoshin.jp/rd.php?https://www.release.tdnet.info/inbs/140120260520542612.pdf"
+    },
+    {
+      "path": "tickers/7203/raw/filings/tdnet/2026-05-08_1244730.json",
+      "doc_type": "filings",
+      "title": "2026-05-08_1244730",
+      "pub_date": "2026-05-08",
+      "topics": [
+        "filings"
+      ],
+      "fetched_at": "2026-05-26T14:50:39+09:00",
+      "source_url": "https://webapi.yanoshin.jp/rd.php?https://www.release.tdnet.info/inbs/140120260508519366.pdf"
+    },
+    {
+      "path": "tickers/7203/raw/filings/tdnet/2025-06-10_1160843.json",
+      "doc_type": "filings",
+      "title": "2025-06-10_1160843",
+      "pub_date": "2025-06-10",
+      "topics": [
+        "filings"
+      ],
+      "fetched_at": "2026-05-26T14:50:41+09:00",
+      "source_url": "https://webapi.yanoshin.jp/rd.php?https://www.release.tdnet.info/inbs/140120250610585816.pdf"
+    },
+    {
+      "path": "tickers/7203/raw/filings/tdnet/2026-04-28_1243043.json",
+      "doc_type": "filings",
+      "title": "2026-04-28_1243043",
+      "pub_date": "2026-04-28",
+      "topics": [
+        "filings"
+      ],
+      "fetched_at": "2026-05-26T14:50:39+09:00",
+      "source_url": "https://webapi.yanoshin.jp/rd.php?https://www.release.tdnet.info/inbs/140120260428513263.pdf"
+    },
+    {
+      "path": "tickers/7203/raw/filings/tdnet/2025-08-07_1180167.json",
+      "doc_type": "filings",
+      "title": "2025-08-07_1180167",
+      "pub_date": "2025-08-07",
+      "topics": [
+        "filings"
+      ],
+      "fetched_at": "2026-05-26T14:50:41+09:00",
+      "source_url": "https://webapi.yanoshin.jp/rd.php?https://www.release.tdnet.info/inbs/140120250729522887.pdf"
+    },
+    {
+      "path": "tickers/7203/raw/filings/tdnet/2026-03-05_1230342.json",
+      "doc_type": "filings",
+      "title": "2026-03-05_1230342",
+      "pub_date": "2026-03-05",
+      "topics": [
+        "filings"
+      ],
+      "fetched_at": "2026-05-26T14:50:40+09:00",
+      "source_url": "https://webapi.yanoshin.jp/rd.php?https://www.release.tdnet.info/inbs/140120260305576641.pdf"
+    },
+    {
+      "path": "tickers/7203/raw/filings/tdnet/2026-02-06_1220652.json",
+      "doc_type": "filings",
+      "title": "2026-02-06_1220652",
+      "pub_date": "2026-02-06",
+      "topics": [
+        "filings"
+      ],
+      "fetched_at": "2026-05-26T14:50:40+09:00",
+      "source_url": "https://webapi.yanoshin.jp/rd.php?https://www.release.tdnet.info/inbs/140120260206550107.pdf"
+    },
+    {
+      "path": "tickers/7203/raw/filings/tdnet/2025-06-03_1159827.json",
+      "doc_type": "filings",
+      "title": "2025-06-03_1159827",
+      "pub_date": "2025-06-03",
+      "topics": [
+        "filings"
+      ],
+      "fetched_at": "2026-05-26T14:50:41+09:00",
+      "source_url": "https://webapi.yanoshin.jp/rd.php?https://www.release.tdnet.info/inbs/140120250603578436.pdf"
+    },
+    {
+      "path": "tickers/7203/raw/filings/tdnet/2025-08-07_1180168.json",
+      "doc_type": "filings",
+      "title": "2025-08-07_1180168",
+      "pub_date": "2025-08-07",
+      "topics": [
+        "filings"
+      ],
+      "fetched_at": "2026-05-26T14:50:41+09:00",
+      "source_url": "https://webapi.yanoshin.jp/rd.php?https://www.release.tdnet.info/inbs/140120250807534245.pdf"
+    },
+    {
+      "path": "tickers/7203/raw/filings/tdnet/2025-11-05_1200434.json",
+      "doc_type": "filings",
+      "title": "2025-11-05_1200434",
+      "pub_date": "2025-11-05",
+      "topics": [
+        "filings"
+      ],
+      "fetched_at": "2026-05-26T14:50:40+09:00",
+      "source_url": "https://webapi.yanoshin.jp/rd.php?https://www.release.tdnet.info/inbs/140120251029581373.pdf"
+    },
+    {
+      "path": "tickers/7203/raw/filings/tdnet/2026-02-06_1220651.json",
+      "doc_type": "filings",
+      "title": "2026-02-06_1220651",
+      "pub_date": "2026-02-06",
+      "topics": [
+        "filings"
+      ],
+      "fetched_at": "2026-05-26T14:50:40+09:00",
+      "source_url": "https://webapi.yanoshin.jp/rd.php?https://www.release.tdnet.info/inbs/140120260205548941.pdf"
+    },
+    {
+      "path": "tickers/7203/raw/filings/tdnet/2025-07-25_1183969.json",
+      "doc_type": "filings",
+      "title": "2025-07-25_1183969",
+      "pub_date": "2025-07-25",
+      "topics": [
+        "filings"
+      ],
+      "fetched_at": "2026-05-26T14:50:41+09:00",
+      "source_url": "https://webapi.yanoshin.jp/rd.php?https://www.release.tdnet.info/inbs/140120250725520526.pdf"
+    },
+    {
+      "path": "tickers/7203/raw/filings/tdnet/2026-02-06_1220650.json",
+      "doc_type": "filings",
+      "title": "2026-02-06_1220650",
+      "pub_date": "2026-02-06",
+      "topics": [
+        "filings"
+      ],
+      "fetched_at": "2026-05-26T14:50:40+09:00",
+      "source_url": "https://webapi.yanoshin.jp/rd.php?https://www.release.tdnet.info/inbs/140120260202545049.pdf"
+    },
+    {
+      "path": "tickers/7203/raw/filings/tdnet/2026-03-06_1230694.json",
+      "doc_type": "filings",
+      "title": "2026-03-06_1230694",
+      "pub_date": "2026-03-06",
+      "topics": [
+        "filings"
+      ],
+      "fetched_at": "2026-05-26T14:50:40+09:00",
+      "source_url": "https://webapi.yanoshin.jp/rd.php?https://www.release.tdnet.info/inbs/140120260306577638.pdf"
+    },
+    {
+      "path": "tickers/7203/raw/filings/tdnet/2025-11-05_1200435.json",
+      "doc_type": "filings",
+      "title": "2025-11-05_1200435",
+      "pub_date": "2025-11-05",
+      "topics": [
+        "filings"
+      ],
+      "fetched_at": "2026-05-26T14:50:40+09:00",
+      "source_url": "https://webapi.yanoshin.jp/rd.php?https://www.release.tdnet.info/inbs/140120251105587596.pdf"
+    },
+    {
+      "path": "tickers/7203/raw/filings/tdnet/2026-05-08_1244729.json",
+      "doc_type": "filings",
+      "title": "2026-05-08_1244729",
+      "pub_date": "2026-05-08",
+      "topics": [
+        "filings"
+      ],
+      "fetched_at": "2026-05-26T14:50:39+09:00",
+      "source_url": "https://webapi.yanoshin.jp/rd.php?https://www.release.tdnet.info/inbs/140120260508519105.pdf"
+    },
+    {
+      "path": "tickers/7203/raw/filings/tdnet/2026-03-30_1235413.json",
+      "doc_type": "filings",
+      "title": "2026-03-30_1235413",
+      "pub_date": "2026-03-30",
+      "topics": [
+        "filings"
+      ],
+      "fetched_at": "2026-05-26T14:50:39+09:00",
+      "source_url": "https://webapi.yanoshin.jp/rd.php?https://www.release.tdnet.info/inbs/140120260330592169.pdf"
+    },
+    {
+      "path": "tickers/7203/raw/filings/tdnet/2026-05-08_1244728.json",
+      "doc_type": "filings",
+      "title": "2026-05-08_1244728",
+      "pub_date": "2026-05-08",
+      "topics": [
+        "filings"
+      ],
+      "fetched_at": "2026-05-26T14:50:39+09:00",
+      "source_url": "https://webapi.yanoshin.jp/rd.php?https://www.release.tdnet.info/inbs/140120260506517369.pdf"
+    },
+    {
+      "path": "tickers/7203/raw/filings/tdnet/2025-05-30_1158296.json",
+      "doc_type": "filings",
+      "title": "2025-05-30_1158296",
+      "pub_date": "2025-05-30",
+      "topics": [
+        "filings"
+      ],
+      "fetched_at": "2026-05-26T14:50:42+09:00",
+      "source_url": "https://webapi.yanoshin.jp/rd.php?https://www.release.tdnet.info/inbs/140120250530573735.pdf"
+    },
+    {
+      "path": "tickers/7203/raw/filings/tdnet/2026-01-14_1216034.json",
+      "doc_type": "filings",
+      "title": "2026-01-14_1216034",
+      "pub_date": "2026-01-14",
+      "topics": [
+        "filings"
+      ],
+      "fetched_at": "2026-05-26T14:50:40+09:00",
+      "source_url": "https://webapi.yanoshin.jp/rd.php?https://www.release.tdnet.info/inbs/140120260114534012.pdf"
+    },
+    {
+      "path": "tickers/7203/raw/filings/tdnet/2025-08-07_1179911.json",
+      "doc_type": "filings",
+      "title": "2025-08-07_1179911",
+      "pub_date": "2025-08-07",
+      "topics": [
+        "filings"
+      ],
+      "fetched_at": "2026-05-26T14:50:41+09:00",
+      "source_url": "https://webapi.yanoshin.jp/rd.php?https://www.release.tdnet.info/inbs/140120250807533721.pdf"
+    },
+    {
+      "path": "tickers/7203/raw/press_releases/.gitkeep",
+      "doc_type": "press_releases",
+      "title": ".gitkeep",
+      "pub_date": "",
+      "topics": [
+        "press_releases"
+      ],
+      "fetched_at": "",
+      "source_url": ""
+    }
+  ],
+  "topics": {
+    "transcripts": [
+      "tickers/7203/raw/transcripts/.gitkeep"
+    ],
+    "ir": [
+      "tickers/7203/raw/ir/.gitkeep"
+    ],
+    "news": [
+      "tickers/7203/raw/news/.gitkeep",
+      "tickers/7203/raw/news/2026-05-11/トヨタ自動車株式会社_公式企業サイト_スパークス_グループ_未来創生4号ファンド_設立_トヨタ自動車_三井住友銀行_三菱UFJ銀行_みずほ銀行が出資_目標額1_9304ce8a.md",
+      "tickers/7203/raw/news/2026-05-18/FNNプライムオンライン_16年ぶり新型_逆輸入_新車公開_日産とトヨタ自動車が夏に販売へ_-_FNNプライムオンライン_0ee23389.md",
+      "tickers/7203/raw/news/2026-05-21/Yahoo_ニュース_トヨタ自動車が自動運転技術やAI_エネルギーなどを連携させた実証実験を行うために建設している実験都市_ウーブン_シティ__18185c8f.md",
+      "tickers/7203/raw/news/2026-05-21/埼玉新聞_トヨタミニバン２車種_逆輸入_-_埼玉新聞_978ce010.md",
+      "tickers/7203/raw/news/2026-05-21/nhk_or_jp_トヨタ自動車陸上長距離部_強さの秘密は_吉居兄弟に直撃_小学生時代のエピソードも_-_nhk_or_jp_4bbe244f.md",
+      "tickers/7203/raw/news/2026-05-21/時事ドットコム_台湾で日本向け主力車生産へ_１０月_逆輸入で納期短縮_トヨタ_-_時事ドットコム_89ef2106.md",
+      "tickers/7203/raw/news/2026-05-21/西日本新聞me_トヨタ自動車のミニバン_ノア_-_トヨタミニバン2車種_逆輸入_納期短縮へ台湾から_-_写真_画像_1_1_-_西日本新_dcb15886.md",
+      "tickers/7203/raw/news/2026-05-26/Yahoo_ファイナンス_トヨタ自動車_株_7203_今の株価の理由は_値動きの背景をAIが解説_-_Yahoo_ファイナンス_ab186318.md",
+      "tickers/7203/raw/news/2026-05-03/ig_com_トヨタ自動車_株価急落の加速も_8日決算_通期業績見通し保守的か_-_ig_com_ad857536.md",
+      "tickers/7203/raw/news/2026-05-23/沖縄タイムス社_トヨタ自動車がインドに新工場_29年からSUV生産_-_沖縄タイムス社_ee28cae1.md",
+      "tickers/7203/raw/news/2026-05-23/au_Webポータル_アジア大会7連覇へ_一瞬の判断が勝敗分ける_女子ソフトボール_の魅力に迫る_トヨタ自動車の注目3選手_アジア大会_愛知__96050e53.md",
+      "tickers/7203/raw/news/2026-05-24/locipo_jp_トヨタ自動車_海外生産を8万3000台ほどまで減産_中東情勢の緊迫化で物流が停滞_-_locipo_jp_a95a699c.md",
+      "tickers/7203/raw/news/2026-05-24/日刊工業新聞_トヨタ自動車_ランクルFJ_コンパクトサイズ追加_-_日刊工業新聞_17f707cb.md",
+      "tickers/7203/raw/news/2026-05-25/Yahoo_ファイナンス_アナリスト予想_トヨタ自動車_27年3月期経常予想_対前週0_5_下降_アイフィス株予報_-_Yahoo_ファイナンス_b8f2aceb.md",
+      "tickers/7203/raw/news/2026-05-25/au_Webポータル_トヨタ自動車が海外生産数をさらに減産へ_中東情勢の影響受け_主要部品メーカーに修正伝える_-_au_Webポータル_1432a69e.md",
+      "tickers/7203/raw/news/2026-05-25/wjbl_org_インタビュー_Wリーグ2025-26表彰者_オコンクウォ_スーザン_アマカ_トヨタ自動車_-_wjbl_org_3e576200.md",
+      "tickers/7203/raw/news/2026-05-25/日本経済新聞_トヨタ自動車など自動車の株価が高い_TOPIX最高値圏で買い戻し_-_日本経済新聞_fe132667.md",
+      "tickers/7203/raw/news/2026-05-25/ライブドアニュース_トヨタ自動車_今泉颯太_入社3年目で手にした新たな引き出し_チームの中心にならないといけない_2026年5月26日掲載__27ed1eb6.md",
+      "tickers/7203/raw/news/2026-05-25/Yahoo_ニュース_トヨタ自動車が海外生産数をさらに減産へ_中東情勢の影響受け_主要部品メーカーに修正伝える_メ_テレ_名古屋テレビ_-_Y_cb4adbec.md",
+      "tickers/7203/raw/news/2026-05-25/スポニチ_Sponichi_Annex_定位置獲得を狙うトヨタ自動車_今泉_-_スポニチ_Sponichi_Annex_0f8b05b9.md",
+      "tickers/7203/raw/news/2026-05-25/ニュースイッチ_by_日刊工業新聞社_トヨタ自動車が投入_SUV_ランクルFJ_の特徴_-_ニュースイッチ_by_日刊工業新聞社_13c04342.md",
+      "tickers/7203/raw/news/2026-05-22/Deep_Edge_Plus_速報_本田真凜_宇野昌磨組は_トヨタ自動車_所属で現役復帰_3月に所属登録済み_アイスダンスでオリンピック目標_-_De_1cdf61f7.md",
+      "tickers/7203/raw/news/2026-05-22/日テレNEWS_NNN_トヨタ自動車_ゴールデンウイーク期間などの_トヨタカレンダー_見直しへ_２０２７年度から_-_日テレNEWS_NNN_0cf76a35.md",
+      "tickers/7203/raw/news/2026-05-22/東スポWEB_フィギュア_宇野昌磨_本田真凜を多くの大手企業が支援_トヨタ自動車に所属_ＡＮＡなどもサポート_-_東スポWEB_57f17107.md",
+      "tickers/7203/raw/news/2026-05-22/日本経済新聞_トヨタ自動車株価伸び悩む_台湾で日本向け生産_報道に反応限定_-_日本経済新聞_015158a2.md",
+      "tickers/7203/raw/news/2026-05-22/スポニチ_Sponichi_Annex_アイスダンスチーム結成_宇野昌磨さん_本田真凜さん_ともにトヨタ自動車と所属契約_3月に選手登録済み_-_スポニチ_Sp_6fcd74e1.md",
+      "tickers/7203/raw/news/2026-05-22/LOGI-BIZ_online_トヨタ自動車が完全子会社のOneStreamへ会社分割により物流効率化システム事業を承継へ_-_LOGI-BIZ_onl_d656dd5e.md",
+      "tickers/7203/raw/news/2026-05-22/物流ニュースのLNEWS_トヨタ自動車_コンテナの物流効率化システムを子会社へ事業承継_-_物流ニュースのLNEWS_7ddc533e.md",
+      "tickers/7203/raw/news/2026-05-22/wjbl_org_インタビュー_Wリーグ2025-26表彰者_山本_麻衣_トヨタ自動車_-_wjbl_org_bbe71b7d.md",
+      "tickers/7203/raw/news/2026-05-22/Excite_エキサイト_トヨタ自動車_ゴールデンウイーク期間などの_トヨタカレンダー_見直しへ_２０２７年度から_-_Excite_エキサイト_1b217277.md",
+      "tickers/7203/raw/news/2026-05-22/ｄメニューニュース_宇野昌磨さん_本田真凜さん_しょまりん_アイスダンスチーム結成_ともにトヨタ自動車所属に_-_ｄメニューニュース_ce68bbef.md",
+      "tickers/7203/raw/news/2026-05-13/ZEEKSTAR_TOKYO_観戦案内_5_14_ホーム最終戦_トヨタ自動車東日本レガロッソ宮城戦_5_13更新_-_ZEEKSTAR_TOKYO_b5c6c727.md",
+      "tickers/7203/raw/news/2026-05-13/日本経済新聞_トヨタ自動車_7203_変更報告書_提出者_トヨタ自動車株式会社_日経会社情報DIGITAL_-_日本経済新聞_096fa54d.md",
+      "tickers/7203/raw/news/2026-05-07/トヨタ自動車株式会社_公式企業サイト_トヨタ自動車_もっといいクルマづくり_を支える研究施設_Toyota_Technical_Center_Shimoyam_67e638ba.md",
+      "tickers/7203/raw/news/2026-05-08/Yahoo_ファイナンス_決算速報_トヨタ自動車_税引前19_7_減益_アナリスト予想を下回る_アイフィス株予報_-_Yahoo_ファイナンス_494475aa.md",
+      "tickers/7203/raw/news/2026-05-08/株探_トヨタ自動車_7203_今期最終は22_減益_5円増配へ_決算速報_-_株探ニュース_-_株探_fb651bc4.md",
+      "tickers/7203/raw/news/2026-05-08/Yahoo_ファイナンス_トヨタ自動車_株_7203_決算情報_-_Yahoo_ファイナンス_1ac3ea17.md"
+    ],
+    "filings": [
+      "tickers/7203/raw/filings/.gitkeep",
+      "tickers/7203/raw/filings/tdnet/2025-09-09_1190841.json",
+      "tickers/7203/raw/filings/tdnet/2025-06-12_1161627.json",
+      "tickers/7203/raw/filings/tdnet/2026-02-25_1228475.json",
+      "tickers/7203/raw/filings/tdnet/2025-06-03_1159944.json",
+      "tickers/7203/raw/filings/tdnet/2025-10-06_1194780.json",
+      "tickers/7203/raw/filings/tdnet/2026-05-20_1254444.json",
+      "tickers/7203/raw/filings/tdnet/2026-05-08_1244730.json",
+      "tickers/7203/raw/filings/tdnet/2025-06-10_1160843.json",
+      "tickers/7203/raw/filings/tdnet/2026-04-28_1243043.json",
+      "tickers/7203/raw/filings/tdnet/2025-08-07_1180167.json",
+      "tickers/7203/raw/filings/tdnet/2026-03-05_1230342.json",
+      "tickers/7203/raw/filings/tdnet/2026-02-06_1220652.json",
+      "tickers/7203/raw/filings/tdnet/2025-06-03_1159827.json",
+      "tickers/7203/raw/filings/tdnet/2025-08-07_1180168.json",
+      "tickers/7203/raw/filings/tdnet/2025-11-05_1200434.json",
+      "tickers/7203/raw/filings/tdnet/2026-02-06_1220651.json",
+      "tickers/7203/raw/filings/tdnet/2025-07-25_1183969.json",
+      "tickers/7203/raw/filings/tdnet/2026-02-06_1220650.json",
+      "tickers/7203/raw/filings/tdnet/2026-03-06_1230694.json",
+      "tickers/7203/raw/filings/tdnet/2025-11-05_1200435.json",
+      "tickers/7203/raw/filings/tdnet/2026-05-08_1244729.json",
+      "tickers/7203/raw/filings/tdnet/2026-03-30_1235413.json",
+      "tickers/7203/raw/filings/tdnet/2026-05-08_1244728.json",
+      "tickers/7203/raw/filings/tdnet/2025-05-30_1158296.json",
+      "tickers/7203/raw/filings/tdnet/2026-01-14_1216034.json",
+      "tickers/7203/raw/filings/tdnet/2025-08-07_1179911.json"
+    ],
+    "press_releases": [
+      "tickers/7203/raw/press_releases/.gitkeep"
+    ]
+  }
+}

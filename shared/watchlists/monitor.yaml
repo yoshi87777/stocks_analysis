@@ -1,0 +1,5 @@
+# Light watch — price only, less frequent refresh.
+# Add tickers here that you want to monitor but not deeply analyze yet.
+name: monitor
+description: "軽くウォッチ。価格のみ追跡。"
+tickers: []

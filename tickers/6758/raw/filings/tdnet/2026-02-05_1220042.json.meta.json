@@ -1,0 +1,14 @@
+{
+  "fetched_at": "2026-05-26T14:50:32+09:00",
+  "fetcher": "scripts.fetchers.tdnet",
+  "fetcher_version": "0.1.0",
+  "source_url": "https://webapi.yanoshin.jp/rd.php?https://www.release.tdnet.info/inbs/140120260204547773.pdf",
+  "params": {
+    "ticker": "6758",
+    "id": "1220042",
+    "title": "代表執行役の異動に関するお知らせ"
+  },
+  "sha256": "39a5c7b307ac1a1ea9daae21e3a861fc6188054451c292d83a9ae1f0d3ca3061",
+  "bytes": 337,
+  "notes": ""
+}

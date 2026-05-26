@@ -1,0 +1,14 @@
+{
+  "fetched_at": "2026-05-26T14:50:34+09:00",
+  "fetcher": "scripts.fetchers.tdnet",
+  "fetcher_version": "0.1.0",
+  "source_url": "https://webapi.yanoshin.jp/rd.php?https://www.release.tdnet.info/inbs/140120250806532128.pdf",
+  "params": {
+    "ticker": "6503",
+    "id": "1180223",
+    "title": "2026年3月期 第1四半期連結決算〔IFRS〕（連結）（公認会計士等による期中レビューの完了）"
+  },
+  "sha256": "6960d90c7032f951ab6c6ad0e77dac907e17021c9f0fbda80a68392392413ebd",
+  "bytes": 399,
+  "notes": ""
+}

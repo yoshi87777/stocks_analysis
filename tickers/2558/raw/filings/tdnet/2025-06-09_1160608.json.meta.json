@@ -1,0 +1,14 @@
+{
+  "fetched_at": "2026-05-26T14:50:20+09:00",
+  "fetcher": "scripts.fetchers.tdnet",
+  "fetcher_version": "0.1.0",
+  "source_url": "https://webapi.yanoshin.jp/rd.php?https://www.release.tdnet.info/inbs/140120250609585120.pdf",
+  "params": {
+    "ticker": "2558",
+    "id": "1160608",
+    "title": "ＭＡＸＩＳ ＥＴＦの収益分配のお知らせ"
+  },
+  "sha256": "5f80d884e7cb3cdc8d7b3478c63fd61240ecbe30e1ff2e541cdbd4674f8ee265",
+  "bytes": 353,
+  "notes": ""
+}

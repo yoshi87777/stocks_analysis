@@ -1,0 +1,198 @@
+{
+  "ticker": "2558",
+  "updated_at": "2026-05-26T14:54:52+09:00",
+  "entries": [
+    {
+      "path": "tickers/2558/raw/transcripts/.gitkeep",
+      "doc_type": "transcripts",
+      "title": ".gitkeep",
+      "pub_date": "",
+      "topics": [
+        "transcripts"
+      ],
+      "fetched_at": "",
+      "source_url": ""
+    },
+    {
+      "path": "tickers/2558/raw/ir/.gitkeep",
+      "doc_type": "ir",
+      "title": ".gitkeep",
+      "pub_date": "",
+      "topics": [
+        "ir"
+      ],
+      "fetched_at": "",
+      "source_url": ""
+    },
+    {
+      "path": "tickers/2558/raw/news/.gitkeep",
+      "doc_type": "news",
+      "title": ".gitkeep",
+      "pub_date": "",
+      "topics": [
+        "news"
+      ],
+      "fetched_at": "",
+      "source_url": ""
+    },
+    {
+      "path": "tickers/2558/raw/news/2026-05-21/PR_TIMES_TOYNOVA_6月24日にオンラインカンファレンス_B2B_Business_Breakthrough_を開催_前回__66979299.md",
+      "doc_type": "news",
+      "title": "PR_TIMES_TOYNOVA_6月24日にオンラインカンファレンス_B2B_Business_Breakthrough_を開催_前回__66979299",
+      "pub_date": "",
+      "topics": [
+        "news"
+      ],
+      "fetched_at": "2026-05-26T14:46:48+09:00",
+      "source_url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE8xbWVFWnd6dGJ0LV9pWG5VeHJaTzZ5ME11NnZKWHhDSFBLb1pyand1RE9uSzB5MHViREVQSXlfd19kbzdLRkxjbkZfMGktLVBnQ3N3UC1kZ1RkOHlCeVNZZXBtbjNxcnZnWHc?oc=5"
+    },
+    {
+      "path": "tickers/2558/raw/news/2026-05-21/STRAIGHT_PRESS_TOYNOVA_6月24日にオンラインカンファレンス_B2B_Business_Breakthrough_を開催_前回__283881c4.md",
+      "doc_type": "news",
+      "title": "STRAIGHT_PRESS_TOYNOVA_6月24日にオンラインカンファレンス_B2B_Business_Breakthrough_を開催_前回__283881c4",
+      "pub_date": "",
+      "topics": [
+        "news"
+      ],
+      "fetched_at": "2026-05-26T14:46:48+09:00",
+      "source_url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE05cWUxZmdFNGxqN0RmQ1YybEVSYWlLM0VaVGxNQkJ6bkp3T00yUFAyenJRREhYUHlsY2RBS3ZjcUsxalBudlljUjNmYmdUcjEwQmxDTDg5azd5TWV1aWRwZEgxMGQ5aGUtOUtrazlQeUVZUTlUT3c?oc=5"
+    },
+    {
+      "path": "tickers/2558/raw/filings/.gitkeep",
+      "doc_type": "filings",
+      "title": ".gitkeep",
+      "pub_date": "",
+      "topics": [
+        "filings"
+      ],
+      "fetched_at": "",
+      "source_url": ""
+    },
+    {
+      "path": "tickers/2558/raw/filings/tdnet/2025-12-04_1210073.json",
+      "doc_type": "filings",
+      "title": "2025-12-04_1210073",
+      "pub_date": "2025-12-04",
+      "topics": [
+        "filings"
+      ],
+      "fetched_at": "2026-05-26T14:50:20+09:00",
+      "source_url": "https://webapi.yanoshin.jp/rd.php?https://www.release.tdnet.info/inbs/140120251204514590.pdf"
+    },
+    {
+      "path": "tickers/2558/raw/filings/tdnet/2025-07-28_1183613.json",
+      "doc_type": "filings",
+      "title": "2025-07-28_1183613",
+      "pub_date": "2025-07-28",
+      "topics": [
+        "filings"
+      ],
+      "fetched_at": "2026-05-26T14:50:20+09:00",
+      "source_url": "https://webapi.yanoshin.jp/rd.php?https://www.release.tdnet.info/inbs/140120250728521540.pdf"
+    },
+    {
+      "path": "tickers/2558/raw/filings/tdnet/2025-12-26_1213619.json",
+      "doc_type": "filings",
+      "title": "2025-12-26_1213619",
+      "pub_date": "2025-12-26",
+      "topics": [
+        "filings"
+      ],
+      "fetched_at": "2026-05-26T14:50:20+09:00",
+      "source_url": "https://webapi.yanoshin.jp/rd.php?https://www.release.tdnet.info/inbs/140120251226527419.pdf"
+    },
+    {
+      "path": "tickers/2558/raw/filings/tdnet/2025-06-09_1160608.json",
+      "doc_type": "filings",
+      "title": "2025-06-09_1160608",
+      "pub_date": "2025-06-09",
+      "topics": [
+        "filings"
+      ],
+      "fetched_at": "2026-05-26T14:50:20+09:00",
+      "source_url": "https://webapi.yanoshin.jp/rd.php?https://www.release.tdnet.info/inbs/140120250609585120.pdf"
+    },
+    {
+      "path": "tickers/2558/raw/filings/tdnet/2026-01-16_1216269.json",
+      "doc_type": "filings",
+      "title": "2026-01-16_1216269",
+      "pub_date": "2026-01-16",
+      "topics": [
+        "filings"
+      ],
+      "fetched_at": "2026-05-26T14:50:20+09:00",
+      "source_url": "https://webapi.yanoshin.jp/rd.php?https://www.release.tdnet.info/inbs/140120260116534828.pdf"
+    },
+    {
+      "path": "tickers/2558/raw/filings/tdnet/2025-12-08_1210546.json",
+      "doc_type": "filings",
+      "title": "2025-12-08_1210546",
+      "pub_date": "2025-12-08",
+      "topics": [
+        "filings"
+      ],
+      "fetched_at": "2026-05-26T14:50:20+09:00",
+      "source_url": "https://webapi.yanoshin.jp/rd.php?https://www.release.tdnet.info/inbs/140120251208516344.pdf"
+    },
+    {
+      "path": "tickers/2558/raw/filings/tdnet/2025-06-04_1160033.json",
+      "doc_type": "filings",
+      "title": "2025-06-04_1160033",
+      "pub_date": "2025-06-04",
+      "topics": [
+        "filings"
+      ],
+      "fetched_at": "2026-05-26T14:50:20+09:00",
+      "source_url": "https://webapi.yanoshin.jp/rd.php?https://www.release.tdnet.info/inbs/140120250604580721.pdf"
+    },
+    {
+      "path": "tickers/2558/raw/filings/tdnet/2025-07-14_1167915.json",
+      "doc_type": "filings",
+      "title": "2025-07-14_1167915",
+      "pub_date": "2025-07-14",
+      "topics": [
+        "filings"
+      ],
+      "fetched_at": "2026-05-26T14:50:20+09:00",
+      "source_url": "https://webapi.yanoshin.jp/rd.php?https://www.release.tdnet.info/inbs/140120250714513933.pdf"
+    },
+    {
+      "path": "tickers/2558/raw/press_releases/.gitkeep",
+      "doc_type": "press_releases",
+      "title": ".gitkeep",
+      "pub_date": "",
+      "topics": [
+        "press_releases"
+      ],
+      "fetched_at": "",
+      "source_url": ""
+    }
+  ],
+  "topics": {
+    "transcripts": [
+      "tickers/2558/raw/transcripts/.gitkeep"
+    ],
+    "ir": [
+      "tickers/2558/raw/ir/.gitkeep"
+    ],
+    "news": [
+      "tickers/2558/raw/news/.gitkeep",
+      "tickers/2558/raw/news/2026-05-21/PR_TIMES_TOYNOVA_6月24日にオンラインカンファレンス_B2B_Business_Breakthrough_を開催_前回__66979299.md",
+      "tickers/2558/raw/news/2026-05-21/STRAIGHT_PRESS_TOYNOVA_6月24日にオンラインカンファレンス_B2B_Business_Breakthrough_を開催_前回__283881c4.md"
+    ],
+    "filings": [
+      "tickers/2558/raw/filings/.gitkeep",
+      "tickers/2558/raw/filings/tdnet/2025-12-04_1210073.json",
+      "tickers/2558/raw/filings/tdnet/2025-07-28_1183613.json",
+      "tickers/2558/raw/filings/tdnet/2025-12-26_1213619.json",
+      "tickers/2558/raw/filings/tdnet/2025-06-09_1160608.json",
+      "tickers/2558/raw/filings/tdnet/2026-01-16_1216269.json",
+      "tickers/2558/raw/filings/tdnet/2025-12-08_1210546.json",
+      "tickers/2558/raw/filings/tdnet/2025-06-04_1160033.json",
+      "tickers/2558/raw/filings/tdnet/2025-07-14_1167915.json"
+    ],
+    "press_releases": [
+      "tickers/2558/raw/press_releases/.gitkeep"
+    ]
+  }
+}

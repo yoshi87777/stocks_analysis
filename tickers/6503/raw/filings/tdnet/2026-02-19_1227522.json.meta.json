@@ -1,0 +1,14 @@
+{
+  "fetched_at": "2026-05-26T14:50:33+09:00",
+  "fetcher": "scripts.fetchers.tdnet",
+  "fetcher_version": "0.1.0",
+  "source_url": "https://webapi.yanoshin.jp/rd.php?https://www.release.tdnet.info/inbs/140120260219565310.pdf",
+  "params": {
+    "ticker": "6503",
+    "id": "1227522",
+    "title": "4月1日付組織改編、執行役・上席執行役員人事のお知らせ"
+  },
+  "sha256": "3b249bfdcd5285e3b225647544fc027f64243b9b1f11577198d98d7be59ffd38",
+  "bytes": 354,
+  "notes": ""
+}

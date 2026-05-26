@@ -1,0 +1,11 @@
+# Earnings calendar — manually maintained until automated.
+# Add entries as you learn the date from IR or TDnet.
+# Format: code, date (YYYY-MM-DD), session (before|after|unknown), Q (e.g. CY2025Q4)
+entries: []
+# Example:
+# entries:
+#   - code: "7203"
+#     date: "2026-08-07"
+#     session: after
+#     Q: "CY2026Q2"
+#     notes: "通期ガイダンス更新の可能性"

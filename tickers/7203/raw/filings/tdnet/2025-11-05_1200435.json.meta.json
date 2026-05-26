@@ -1,0 +1,14 @@
+{
+  "fetched_at": "2026-05-26T14:50:40+09:00",
+  "fetcher": "scripts.fetchers.tdnet",
+  "fetcher_version": "0.1.0",
+  "source_url": "https://webapi.yanoshin.jp/rd.php?https://www.release.tdnet.info/inbs/140120251105587596.pdf",
+  "params": {
+    "ticker": "7203",
+    "id": "1200435",
+    "title": "2026年3月期第２四半期決算報告プレゼンテーション資料"
+  },
+  "sha256": "0b6c2bc5c43d82a367b2f48295ceccce52d4a64588695b0255914e16e5a94bd3",
+  "bytes": 354,
+  "notes": ""
+}

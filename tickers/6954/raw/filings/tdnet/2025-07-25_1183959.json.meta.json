@@ -1,0 +1,14 @@
+{
+  "fetched_at": "2026-05-26T14:50:39+09:00",
+  "fetcher": "scripts.fetchers.tdnet",
+  "fetcher_version": "0.1.0",
+  "source_url": "https://webapi.yanoshin.jp/rd.php?https://www.release.tdnet.info/inbs/140120250725520348.pdf",
+  "params": {
+    "ticker": "6954",
+    "id": "1183959",
+    "title": "2025年度第1四半期 決算説明会資料"
+  },
+  "sha256": "d87e18d20d2da983074780e21a0e72440710cd699f7d3565db30864ca0c1c8c1",
+  "bytes": 328,
+  "notes": ""
+}

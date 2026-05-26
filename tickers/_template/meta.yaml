@@ -1,0 +1,21 @@
+code: "0000"
+name: "(template — replace)"
+exchange: TSE
+market: JP
+currency: JPY
+timezone: Asia/Tokyo
+fiscal_year_end: "03-31"
+asset_class: EQUITY
+sector: ""
+sub_sector: ""
+industry: ""
+peers: []
+tags: []
+data_sources:
+  prices: yfinance
+  filings: edinet
+  disclosures: tdnet
+  news: google_news_rss
+price_adjustment: split_and_dividend_adjusted
+irurl: ""
+edinet_code: ""

@@ -1,0 +1,1134 @@
+{
+  "ticker": "9984",
+  "updated_at": "2026-05-26T14:54:59+09:00",
+  "entries": [
+    {
+      "path": "tickers/9984/raw/transcripts/.gitkeep",
+      "doc_type": "transcripts",
+      "title": ".gitkeep",
+      "pub_date": "",
+      "topics": [
+        "transcripts"
+      ],
+      "fetched_at": "",
+      "source_url": ""
+    },
+    {
+      "path": "tickers/9984/raw/ir/.gitkeep",
+      "doc_type": "ir",
+      "title": ".gitkeep",
+      "pub_date": "",
+      "topics": [
+        "ir"
+      ],
+      "fetched_at": "",
+      "source_url": ""
+    },
+    {
+      "path": "tickers/9984/raw/news/.gitkeep",
+      "doc_type": "news",
+      "title": ".gitkeep",
+      "pub_date": "",
+      "topics": [
+        "news"
+      ],
+      "fetched_at": "",
+      "source_url": ""
+    },
+    {
+      "path": "tickers/9984/raw/news/2026-05-21/Yahoo_ファイナンス_ソフトバンクグループの一段高を見極め_オープニングコメント_フィスコ_-_Yahoo_ファイナンス_2a0ed601.md",
+      "doc_type": "news",
+      "title": "Yahoo_ファイナンス_ソフトバンクグループの一段高を見極め_オープニングコメント_フィスコ_-_Yahoo_ファイナンス_2a0ed601",
+      "pub_date": "",
+      "topics": [
+        "news"
+      ],
+      "fetched_at": "2026-05-26T14:47:24+09:00",
+      "source_url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQQ3ZZU3pVUXB6cGp5VjdDSDZYN3U3dUNpVVNKT3RkVnJoOE1Da3d0cm5OT1RnWndrWFREenJhSGpWaXJIZ1hCN054NGprYmxKQlNqV3hGUkRDX0QyRmx4ODFIWkVxWDJ4aUVRejR3blhIVlVrbFBaalAxTG1oTXcwR0xDaHVsUHc?oc=5"
+    },
+    {
+      "path": "tickers/9984/raw/news/2026-05-21/finance_biggo_jp_ソフトバンクグループ株が20_急騰_OpenAIやSBエナジーの大型IPO計画とエヌビディアの好決算が寄与_-_fina_bb89668e.md",
+      "doc_type": "news",
+      "title": "finance_biggo_jp_ソフトバンクグループ株が20_急騰_OpenAIやSBエナジーの大型IPO計画とエヌビディアの好決算が寄与_-_fina_bb89668e",
+      "pub_date": "",
+      "topics": [
+        "news"
+      ],
+      "fetched_at": "2026-05-26T14:47:24+09:00",
+      "source_url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE0wQnY1aU00Y1NhUW8tRDNDVlBrd210TXZ1S3Brd2IzY0FTYmg3Y3hUV0xRWXItQUpxczVOUi1zNG03UVVjSmlvQjhmTUhlREQ2X1Y1RDFwOXVaVVVlRFEw?oc=5"
+    },
+    {
+      "path": "tickers/9984/raw/news/2026-05-21/株探_前日に動いた銘柄_part1ソフトバンクグループ_TENTIAL_FIGなど_-_株探_7af1c589.md",
+      "doc_type": "news",
+      "title": "株探_前日に動いた銘柄_part1ソフトバンクグループ_TENTIAL_FIGなど_-_株探_7af1c589",
+      "pub_date": "",
+      "topics": [
+        "news"
+      ],
+      "fetched_at": "2026-05-26T14:47:24+09:00",
+      "source_url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9OcWM0Um1ZYlVoTHFqV056aUs3SGhsTU53UzBNWFRwSmsyMFd6ZXJfM1J2Ym40dEctNXFRbE9XcTVaclJXaEpJcDgwTEFwT29qdENQVVpOZy1QZlBZVUpJZ3Z2NU5Vdw?oc=5"
+    },
+    {
+      "path": "tickers/9984/raw/news/2026-05-21/株探_市況_前場に注目すべき3つのポイント_ソフトバンクグループの一段高を見極め_-_株探_78969513.md",
+      "doc_type": "news",
+      "title": "株探_市況_前場に注目すべき3つのポイント_ソフトバンクグループの一段高を見極め_-_株探_78969513",
+      "pub_date": "",
+      "topics": [
+        "news"
+      ],
+      "fetched_at": "2026-05-26T14:47:24+09:00",
+      "source_url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBGbjRsWWlTZDFWZGNyR3VFUUdYWjFzTWtVd0dRdTVXbFBFX0lmcloyczZjVHdLOFFFWDRzOGF5Q3RWaUJLOXFycmhHZTQyMVFIREQzUlp0bENuaHNfbmoxMA?oc=5"
+    },
+    {
+      "path": "tickers/9984/raw/news/2026-05-21/Yahoo_ファイナンス_動いた株_出来た株_前場_part1_FIG_ソフトバンクグループなど14社_フィスコ_-_Yahoo_ファイナンス_f1c58191.md",
+      "doc_type": "news",
+      "title": "Yahoo_ファイナンス_動いた株_出来た株_前場_part1_FIG_ソフトバンクグループなど14社_フィスコ_-_Yahoo_ファイナンス_f1c58191",
+      "pub_date": "",
+      "topics": [
+        "news"
+      ],
+      "fetched_at": "2026-05-26T14:47:24+09:00",
+      "source_url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQZlFzdnZ6ZklGbDIyNzdfeFhDWWQ4WGhsdzFlTGEyRi1jcUdERVVFbFItRWlrQTB0R1lFV3lFYTFpVy00NGQ2RGlZbmVSNjltbWNlelRGaGJDZmJOcHZBdzd4T21GTGRVd3Q4S29tNjduRXFRQ3BRWmVMcE5DX0ZsOVN0WWRiWG8?oc=5"
+    },
+    {
+      "path": "tickers/9984/raw/news/2026-05-21/産経ニュース_ソフトバンクグループが大幅高_東証大幅反発1879円高_米イラン交渉進展期待で_-_産経ニュース_6bffbc15.md",
+      "doc_type": "news",
+      "title": "産経ニュース_ソフトバンクグループが大幅高_東証大幅反発1879円高_米イラン交渉進展期待で_-_産経ニュース_6bffbc15",
+      "pub_date": "",
+      "topics": [
+        "news"
+      ],
+      "fetched_at": "2026-05-26T14:47:24+09:00",
+      "source_url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1MSFlhSVVpZjVETkFKZEhib3dXWEtCVW1FZjZHYVp2cTB0VFZOVVdZa3c3NjJtVTFRQk5KanhyOVQ1X2hxN18tVmhJcHhMRjJQT0pnem5LNkR5RnlNNDF3UGJhdWNmMWU4WTBtZXJ4ZFFSbEdySVE?oc=5"
+    },
+    {
+      "path": "tickers/9984/raw/news/2026-05-21/日経CNBC_online_ソフトバンクグループ急反発_米オープンAIが22日にもIPO申請_米報道_-_日経CNBC_online_61dbc1e6.md",
+      "doc_type": "news",
+      "title": "日経CNBC_online_ソフトバンクグループ急反発_米オープンAIが22日にもIPO申請_米報道_-_日経CNBC_online_61dbc1e6",
+      "pub_date": "",
+      "topics": [
+        "news"
+      ],
+      "fetched_at": "2026-05-26T14:47:24+09:00",
+      "source_url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBNQU5aeGFwejh6d0VUODhpSUJtWWlMN21pZWlHZ2xCWThzU0ZCNnV2djRNRFVQNHV6UDdvaThaYV8wWUNHTERfM3lzTkNIT2pFUzYxbA?oc=5"
+    },
+    {
+      "path": "tickers/9984/raw/news/2026-05-21/Yahoo_ファイナンス_ソフトバンクＧ_9984_一時ストップ高_トレーダーズ_ウェブ_-_Yahoo_ファイナンス_7511991d.md",
+      "doc_type": "news",
+      "title": "Yahoo_ファイナンス_ソフトバンクＧ_9984_一時ストップ高_トレーダーズ_ウェブ_-_Yahoo_ファイナンス_7511991d",
+      "pub_date": "",
+      "topics": [
+        "news"
+      ],
+      "fetched_at": "2026-05-26T14:47:24+09:00",
+      "source_url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOeVlVSGltZk1KMWUzeklqSFZILWk5WkIwRmJLY2xxRFd6UjI0ejRzRzNlckV3VmtyNTNmdnV3T1hsLXRsWFhmWU9fODUtY1Ezd2lZbXJNcDhTVlJkRFdKVmN0VVN5eXRoaEgwRTZzRmdvdV9VczROS2NmRFVXYzY0RVc5MmRGYm8?oc=5"
+    },
+    {
+      "path": "tickers/9984/raw/news/2026-05-21/Yahoo_ファイナンス_前日に動いた銘柄_part1ソフトバンクグループ_TENTIAL_FIGなど_フィスコ_-_Yahoo_ファイナンス_159f7c7d.md",
+      "doc_type": "news",
+      "title": "Yahoo_ファイナンス_前日に動いた銘柄_part1ソフトバンクグループ_TENTIAL_FIGなど_フィスコ_-_Yahoo_ファイナンス_159f7c7d",
+      "pub_date": "",
+      "topics": [
+        "news"
+      ],
+      "fetched_at": "2026-05-26T14:47:24+09:00",
+      "source_url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNSkMzMWo0d200RS04ZUdOVGxJYTNTR0F1V2hiV2ZoNDBSZEN5VlYwd21Bb21yaFk1TUVZSXZyQUU3cTN2MGhJNGlYVS10MXVkbnNCMlllQ2phX2ljSldUMUpfQXlic0dSY05OMnZTc0NHc2tESWFzRGR6RjFvTGlCUjlrb3pzTkE?oc=5"
+    },
+    {
+      "path": "tickers/9984/raw/news/2026-05-26/トレーダーズ_ウェブ_寄り付き概況_日経平均は4日ぶり反落_ソフトバンクグループが大幅上昇_個別記事_ニュース_-_トレーダーズ_ウェブ_eddc29a0.md",
+      "doc_type": "news",
+      "title": "トレーダーズ_ウェブ_寄り付き概況_日経平均は4日ぶり反落_ソフトバンクグループが大幅上昇_個別記事_ニュース_-_トレーダーズ_ウェブ_eddc29a0",
+      "pub_date": "",
+      "topics": [
+        "news"
+      ],
+      "fetched_at": "2026-05-26T14:47:24+09:00",
+      "source_url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5iOEppdjFvUE1Pd2N4LWx0cjhiWlBPLUQ5Nl9FS2s3TFFOSlBySlFCdTdBVGZJd2ZDNUI5eW50LTZ6TEpYc2ZUdTliQlZfRXBZMV9iN0RJZk1LZTRR?oc=5"
+    },
+    {
+      "path": "tickers/9984/raw/news/2026-05-26/finance_biggo_jp_ソフトバンクグループ_AI投資拡大で16億ドル_約2_544億円_の社債発行へ_-_finance_biggo_jp_f14dc18c.md",
+      "doc_type": "news",
+      "title": "finance_biggo_jp_ソフトバンクグループ_AI投資拡大で16億ドル_約2_544億円_の社債発行へ_-_finance_biggo_jp_f14dc18c",
+      "pub_date": "",
+      "topics": [
+        "news"
+      ],
+      "fetched_at": "2026-05-26T14:47:24+09:00",
+      "source_url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBzNEJ3bjROeXpHVGhBYTlGX0g3ajJ4UTUwbEpzTTFtMXJiRUVVUV9zaWFhb1ZiWDlXSll5NWplS1FmbXFNZHpZZFUtemNzdUVYdW9PMzlaUFVNZ2JPNklN?oc=5"
+    },
+    {
+      "path": "tickers/9984/raw/news/2026-05-26/Yahoo_ファイナンス_ソフトバンクグループ_株_9984_今の株価の理由は_値動きの背景をAIが解説_-_Yahoo_ファイナンス_992a21f7.md",
+      "doc_type": "news",
+      "title": "Yahoo_ファイナンス_ソフトバンクグループ_株_9984_今の株価の理由は_値動きの背景をAIが解説_-_Yahoo_ファイナンス_992a21f7",
+      "pub_date": "",
+      "topics": [
+        "news"
+      ],
+      "fetched_at": "2026-05-26T14:47:24+09:00",
+      "source_url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9DZkVwWjE1QUxJT001ekM0SkZLSDQwRTZ3c2JJU1VocDJuQTFoU1Fsb25ySWJWRHpSbHc2a19vdEhnS3NtdkVfeGVTc3FxWVZqbDhENmRGZFB5X1puX24w?oc=5"
+    },
+    {
+      "path": "tickers/9984/raw/news/2026-05-26/日本経済新聞_ソフトバンクグループの株価_連日最高値_OpenAI巡り期待続く_-_日本経済新聞_cabea706.md",
+      "doc_type": "news",
+      "title": "日本経済新聞_ソフトバンクグループの株価_連日最高値_OpenAI巡り期待続く_-_日本経済新聞_cabea706",
+      "pub_date": "",
+      "topics": [
+        "news"
+      ],
+      "fetched_at": "2026-05-26T14:47:24+09:00",
+      "source_url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNWklTZ21EWWYxX3dfRkY0ZU1WSVZlXzF5QkxkUWQ4YnhMakUwQlRBZUZKQ1J4RWU5bmRUSWFXWG9CaGRPLTdKaUdCVkpYU0JJcUI2ZzFjN3c4dWxmSnpScTBmTDdraklmZzRENWc5cHd4VGJmLUtUVHVkdDdYUWcwOVRVa3NDVjFueDR4MFZHQXlkcTROa29sM3RkU014TGJnSFE?oc=5"
+    },
+    {
+      "path": "tickers/9984/raw/news/2026-05-26/やさしい株のはじめ方_ソフトバンクグループ劣後債_第9回ハイブリッド社債は危険_買うべきか_高利回りの理由と注意点を解説_2026年5月_-__3f9876c5.md",
+      "doc_type": "news",
+      "title": "やさしい株のはじめ方_ソフトバンクグループ劣後債_第9回ハイブリッド社債は危険_買うべきか_高利回りの理由と注意点を解説_2026年5月_-__3f9876c5",
+      "pub_date": "",
+      "topics": [
+        "news"
+      ],
+      "fetched_at": "2026-05-26T14:47:24+09:00",
+      "source_url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE0wNlBZTFVUMmt5WU15Y0JYQjdiako4MjZvRTdDZGhBX2ljWDJ3VkdMM1dLbm9SZEVDcVFWUG1kUXdvdk9SMGJnVWNGSGlHRzg4SzdOZlFtR3oyNkNLZVhWZU9hQkQ2VXhCR0E?oc=5"
+    },
+    {
+      "path": "tickers/9984/raw/news/2026-05-26/Yahoo_ファイナンス_ソフトバンクグループ_株_SFTBY_株価_株式情報_-_Yahoo_ファイナンス_10f04f28.md",
+      "doc_type": "news",
+      "title": "Yahoo_ファイナンス_ソフトバンクグループ_株_SFTBY_株価_株式情報_-_Yahoo_ファイナンス_10f04f28",
+      "pub_date": "",
+      "topics": [
+        "news"
+      ],
+      "fetched_at": "2026-05-26T14:47:24+09:00",
+      "source_url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9PS0JwdDRlRjRxb1VMWkhNNTEwcUtyQkN0SVdKbk1ZVEN2VkZYZFhkVktRdVlLNUhBdm45Q1ZxY0xZSUtsTDktcWhXNjFPSU5s?oc=5"
+    },
+    {
+      "path": "tickers/9984/raw/news/2026-04-28/トウシル_ソフトバンクグループ_買い_中立_に引き下げ_ソフトバンクは_買い_継続_窪田真之_-_トウシル_51dc32ea.md",
+      "doc_type": "news",
+      "title": "トウシル_ソフトバンクグループ_買い_中立_に引き下げ_ソフトバンクは_買い_継続_窪田真之_-_トウシル_51dc32ea",
+      "pub_date": "",
+      "topics": [
+        "news"
+      ],
+      "fetched_at": "2026-05-26T14:47:24+09:00",
+      "source_url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE02bi10aFNWTGs4NlhKUWpOcGNSbFNNMWduQWg5bmZVRG5McXNrS2g5NWJYUlpKQ29WVUZKbHpVT1g4aWtEZzk0UFJHNFJPT0ViZ29ERUJRb1hkUQ?oc=5"
+    },
+    {
+      "path": "tickers/9984/raw/news/2026-04-28/トウシル_動画_ソフトバンクグループ_買い_中立_引き下げ_ソフトバンクは_買い_継続_-_トウシル_d1659eb6.md",
+      "doc_type": "news",
+      "title": "トウシル_動画_ソフトバンクグループ_買い_中立_引き下げ_ソフトバンクは_買い_継続_-_トウシル_d1659eb6",
+      "pub_date": "",
+      "topics": [
+        "news"
+      ],
+      "fetched_at": "2026-05-26T14:47:24+09:00",
+      "source_url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE8zSklaRFlvZmxhX2dIODRlLWlEaks0Sm9lNW5Fb2NvNmkwRkUtRDBSREFvNHZ0X2NWRlQ5cEF3Yy1kTi1CODYyOVp5MEZMdmRWTE1Zd1F6Qkhxdw?oc=5"
+    },
+    {
+      "path": "tickers/9984/raw/news/2026-05-12/株探_市況_株価指数先物_引け後_ソフトバンクグループとの連動性高まる_-_株探_88117792.md",
+      "doc_type": "news",
+      "title": "株探_市況_株価指数先物_引け後_ソフトバンクグループとの連動性高まる_-_株探_88117792",
+      "pub_date": "",
+      "topics": [
+        "news"
+      ],
+      "fetched_at": "2026-05-26T14:47:24+09:00",
+      "source_url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5yMVpTWHlEd0gxUzY4LWdQNjFIVnB2anFyV0VVbnZKdURsV1pkdWEtOE0teERET2lRb2V3Tk83VjRKdXluQjE2T3hOeFdSN3NGXzhPdEdnYzRzZGU5SmFWdg?oc=5"
+    },
+    {
+      "path": "tickers/9984/raw/news/2026-05-15/日本経済新聞_ソフトバンクグループ_9984_訂正_数値データ訂正_2026年３月期_決算短信_ＩＦＲＳ_連結_の一部訂正について_2_9a5e3c5e.md",
+      "doc_type": "news",
+      "title": "日本経済新聞_ソフトバンクグループ_9984_訂正_数値データ訂正_2026年３月期_決算短信_ＩＦＲＳ_連結_の一部訂正について_2_9a5e3c5e",
+      "pub_date": "",
+      "topics": [
+        "news"
+      ],
+      "fetched_at": "2026-05-26T14:47:24+09:00",
+      "source_url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBvdlV5VkNfVHBjamZHSXJjNDdqVDVDUjRIdkNGSnRTdHJEeTlFMGRldDBsQ2VIT0NlUjFwZUJoLXdvVmlhMXpyQ2FQQ2Q2dmRZZHZPVmd3azQ3dmNVNWY5OW44OGdrT2d6Y1E?oc=5"
+    },
+    {
+      "path": "tickers/9984/raw/news/2026-05-23/産経ニュース_トランプ氏の_大統領図書館_と関連財団に80億円_ソフトバンクグループが寄付と報道_-_産経ニュース_24b71fe5.md",
+      "doc_type": "news",
+      "title": "産経ニュース_トランプ氏の_大統領図書館_と関連財団に80億円_ソフトバンクグループが寄付と報道_-_産経ニュース_24b71fe5",
+      "pub_date": "",
+      "topics": [
+        "news"
+      ],
+      "fetched_at": "2026-05-26T14:47:24+09:00",
+      "source_url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBKWDVNUnFkYzNsU3p6RnFfeVZHM3RmSDNCZHJPWEdhbDZUX1pyZlFUT0ZxQlpGV2Y3WGRkbTVCTTRVajFYRG9UQngxb2VaLXdZV0V4Sk85T3d5X1pwbjh6Q0UySzdGdEZGSEtYejh0V1oyLXNmSGc?oc=5"
+    },
+    {
+      "path": "tickers/9984/raw/news/2026-05-23/Yahoo_ファイナンス_ソフトバンクグループ_株_9984_ニュース_最新情報_-_Yahoo_ファイナンス_40b058ae.md",
+      "doc_type": "news",
+      "title": "Yahoo_ファイナンス_ソフトバンクグループ_株_9984_ニュース_最新情報_-_Yahoo_ファイナンス_40b058ae",
+      "pub_date": "",
+      "topics": [
+        "news"
+      ],
+      "fetched_at": "2026-05-26T14:47:24+09:00",
+      "source_url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFB5NllKN2pnLWFQQnQ2azE0aWNjNk5HWTY3MWJOcGs1bUE4UEItNTdicDlYWlBlbHBodlkxTjFyMFU4Zm94Q1hoYkd6LXR4dVFOa1U2S2lIcXE?oc=5"
+    },
+    {
+      "path": "tickers/9984/raw/news/2026-05-24/Investing_com_-_FX_株式市場_ファイナンス_金融ニュース_前日に動いた銘柄_part1太陽誘電_ソフトバンクグループ_フィックスターズなど_執筆_Fisco_-_Investin_19a94e8b.md",
+      "doc_type": "news",
+      "title": "Investing_com_-_FX_株式市場_ファイナンス_金融ニュース_前日に動いた銘柄_part1太陽誘電_ソフトバンクグループ_フィックスターズなど_執筆_Fisco_-_Investin_19a94e8b",
+      "pub_date": "",
+      "topics": [
+        "news"
+      ],
+      "fetched_at": "2026-05-26T14:47:24+09:00",
+      "source_url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBnQkMxR0dKT0pnajJ1QzdDZkwzVTBWNlkwb2RNQ0gxUU43SVZXRjBjY1FwY0k1UTdRWEM4eGl1QUNxY3dqRXBuY0ZXMFhqQ1A5N3J0b3BCeG03VHNXbTNYSHE5bHExWnNtU3ZqSHdZZXc?oc=5"
+    },
+    {
+      "path": "tickers/9984/raw/news/2026-05-25/Yahoo_ファイナンス_アナリスト評価_ソフトバンクＧ_レーティング強気を継続_目標株価8_500円_日系大手証券_アイフィス株予報_-_Yah_f2c86ca6.md",
+      "doc_type": "news",
+      "title": "Yahoo_ファイナンス_アナリスト評価_ソフトバンクＧ_レーティング強気を継続_目標株価8_500円_日系大手証券_アイフィス株予報_-_Yah_f2c86ca6",
+      "pub_date": "",
+      "topics": [
+        "news"
+      ],
+      "fetched_at": "2026-05-26T14:47:24+09:00",
+      "source_url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxORHY5dlhsUEtNN0VEQ1I4UEk5M1BrOXZESzdkYW1RR0hVcmY4M3dfZTRYNExKRUNYYU0xOTNBU2ZnS0RyZ2c0aTZvUFVrTXJobVhJUXY2NXM1a3J0SURtSWU2QmdEMHF4bzlzM0ZibWdHbHlwTENvbmJLOXltN25WTktscTIyZFE?oc=5"
+    },
+    {
+      "path": "tickers/9984/raw/news/2026-05-25/日本経済新聞_ソフトバンクグループ_9984_国内ハイブリッド社債_利払繰延条項付_の発行に関するお知らせ_2026年5月25日_適時_ffd84dc9.md",
+      "doc_type": "news",
+      "title": "日本経済新聞_ソフトバンクグループ_9984_国内ハイブリッド社債_利払繰延条項付_の発行に関するお知らせ_2026年5月25日_適時_ffd84dc9",
+      "pub_date": "",
+      "topics": [
+        "news"
+      ],
+      "fetched_at": "2026-05-26T14:47:24+09:00",
+      "source_url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQYkhfUzZnVDRpV3p5ZDFyMHM0aFJZU09FQlRQVHBIcTV1QXNXVHNuLTFOMHlwOHRDTGRGMTBxWk5DcVB2aEliS2p1SkRSSGV3SDZqODBzZi1ubUN3bEtoM3Q4SWVreUxXeTF3OVpLOXFaYng1YlNhd2JOMDNWYzI5aVcyaGhmTDBMc0EzOHliTFBvbjJuZGo3eTNBbHZSSXNlU3Q1VTQ1cTBRa0lXbnUyYXMwdWIxdnJPc3dxNnFBVF9NemkyRWlBNlZmUkw?oc=5"
+    },
+    {
+      "path": "tickers/9984/raw/news/2026-05-25/매일경제_ソフトバンクグループがドナルド_トランプ米大統領の_大統領図書館_建設と関連財団に5000万ドル_約760億ウォン_を寄_4cd12811.md",
+      "doc_type": "news",
+      "title": "매일경제_ソフトバンクグループがドナルド_トランプ米大統領の_大統領図書館_建設と関連財団に5000万ドル_約760億ウォン_を寄_4cd12811",
+      "pub_date": "",
+      "topics": [
+        "news"
+      ],
+      "fetched_at": "2026-05-26T14:47:24+09:00",
+      "source_url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE93YUZmZVBiYlZZNGlCYzdZSWpnYnZJLTY0T0hNNlRLUTNRcWlIWF9TSkdfWWxaYXZNMTEwMkJ6MUVNNXZCd191bi1jSlMzMTA?oc=5"
+    },
+    {
+      "path": "tickers/9984/raw/news/2026-05-25/finance_biggo_jp_AI期待感が高騰_ソフトバンクグループの時価総額が一時トヨタを追い抜く_24年ぶりの快挙_-_finance_biggo_aefddbde.md",
+      "doc_type": "news",
+      "title": "finance_biggo_jp_AI期待感が高騰_ソフトバンクグループの時価総額が一時トヨタを追い抜く_24年ぶりの快挙_-_finance_biggo_aefddbde",
+      "pub_date": "",
+      "topics": [
+        "news"
+      ],
+      "fetched_at": "2026-05-26T14:47:24+09:00",
+      "source_url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE8zeUJFUFFxSUNnYk1TSkJTOGx1MzlRWFYwMFVLa2Y2VnRoekZBZHQwVWRNOVI5eDlMNkh2VlRQUXVMcDgtS3Q5d3pBS0l0NHFzLUNlMW53Yk4wVGdQWHN3?oc=5"
+    },
+    {
+      "path": "tickers/9984/raw/news/2026-05-25/PR_TIMES_導入事例_ソフトバンクグループのSB_Intuitions_国産LLM開発を担うエンジニアの採用を_Findy_で加速__90600fae.md",
+      "doc_type": "news",
+      "title": "PR_TIMES_導入事例_ソフトバンクグループのSB_Intuitions_国産LLM開発を担うエンジニアの採用を_Findy_で加速__90600fae",
+      "pub_date": "",
+      "topics": [
+        "news"
+      ],
+      "fetched_at": "2026-05-26T14:47:24+09:00",
+      "source_url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5SaXUwZzFTeTVnZnNlenBKN3ZyRXFOZy13SC1QdGU4Vm85YmZlR2VMcjktWW1XbVJ3V0xYNGxJa0ZzNHRwczhLSUcwSzdONW0yTnlvZVpxeHpPT2V2a29sblAtN3lFYm81Z2c?oc=5"
+    },
+    {
+      "path": "tickers/9984/raw/news/2026-05-22/Moomoo_動いた日本株トップ_ソフトバンクグループは11_89_上昇し_日経225の構成銘柄の中で値上がり率トップとなった_キオク_a30e056f.md",
+      "doc_type": "news",
+      "title": "Moomoo_動いた日本株トップ_ソフトバンクグループは11_89_上昇し_日経225の構成銘柄の中で値上がり率トップとなった_キオク_a30e056f",
+      "pub_date": "",
+      "topics": [
+        "news"
+      ],
+      "fetched_at": "2026-05-26T14:47:24+09:00",
+      "source_url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNOXhGNDNHT195MnBFX0o0aF9IS0xFTlcyVDlVdHNzLTVJZ0tnSGd4SWdDeVI4MlF3RG5fQ2otWjM4UFY1d3oxaU9OQUpsUUQ4VTJmX29nWGdvR1J6ekc1RFVxUENvRDhDbU5uQUdyX0t6cW9qdU1CVDdIdzJSVjFrV0NRem5wVUtUVzJTZWVRT0txZExjUGpELXRmdzd2Nk5f?oc=5"
+    },
+    {
+      "path": "tickers/9984/raw/news/2026-05-22/ゴールドオンライン_日経平均株価を_1社で804円押し上げた_超値がさ株_ソフトバンクグループが_ストップ高_まで買われた理由_昨日動いた個_d8356a60.md",
+      "doc_type": "news",
+      "title": "ゴールドオンライン_日経平均株価を_1社で804円押し上げた_超値がさ株_ソフトバンクグループが_ストップ高_まで買われた理由_昨日動いた個_d8356a60",
+      "pub_date": "",
+      "topics": [
+        "news"
+      ],
+      "fetched_at": "2026-05-26T14:47:24+09:00",
+      "source_url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9oaVJGV0dZQWh4cUZmQ0RvVUpsaWRtMzNxZVdsblVPUjZlU0lRdy1obmhzRlNsMkJ5eVNZX2R1bzVUbTRPMDZZX3JBc3NjM0JyaXc?oc=5"
+    },
+    {
+      "path": "tickers/9984/raw/news/2026-05-22/Yahoo_ファイナンス_アナリスト評価_ソフトバンクＧ_レーティングやや強気を据置き_目標株価7_970円_日系大手証券_アイフィス株予報_-__206cdc40.md",
+      "doc_type": "news",
+      "title": "Yahoo_ファイナンス_アナリスト評価_ソフトバンクＧ_レーティングやや強気を据置き_目標株価7_970円_日系大手証券_アイフィス株予報_-__206cdc40",
+      "pub_date": "",
+      "topics": [
+        "news"
+      ],
+      "fetched_at": "2026-05-26T14:47:24+09:00",
+      "source_url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxONGE0a2pYelB2RmhnY2x2bF93QUNJS3c1eTdBMnNWMFlMYzdIbHZlUjhsd0FQWVZ3dUdjODFrM1JJVzUyUEp1MXNYamxXMDZPQXMxclhJUHhfSlJzYzAwWEowNF9tbEtJMm5rTldGM2xLekUxMUhTU0NLRnVyOUM2c2t3SW9VZzA?oc=5"
+    },
+    {
+      "path": "tickers/9984/raw/news/2026-05-22/ITmedia_孫正義は_知能の石油_を独占するか_ソフトバンクグループが挑む日米データセンター構想_-_ITmedia_ea0ffcdf.md",
+      "doc_type": "news",
+      "title": "ITmedia_孫正義は_知能の石油_を独占するか_ソフトバンクグループが挑む日米データセンター構想_-_ITmedia_ea0ffcdf",
+      "pub_date": "",
+      "topics": [
+        "news"
+      ],
+      "fetched_at": "2026-05-26T14:47:24+09:00",
+      "source_url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBzTUdIVzN3QTVJTG9LNHM4cDF2aEFpYmhaSUNrcHZ0UG44elRoekJnMVFlb1dnWW9KWEdTS2x3Q1BKVjJPamtoZGNINzByLXBhbDFVamhaM1ROOXIzdTNLN2pnTWFsZlRtcUZTM04zN3NXZw?oc=5"
+    },
+    {
+      "path": "tickers/9984/raw/news/2026-05-22/株探_前日に動いた銘柄_part1太陽誘電_ソフトバンクグループ_フィックスターズなど_-_株探_c69d9c6d.md",
+      "doc_type": "news",
+      "title": "株探_前日に動いた銘柄_part1太陽誘電_ソフトバンクグループ_フィックスターズなど_-_株探_c69d9c6d",
+      "pub_date": "",
+      "topics": [
+        "news"
+      ],
+      "fetched_at": "2026-05-26T14:47:24+09:00",
+      "source_url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5rME9aVHFHN1IxUHczcU81b3lCcHdVcDF6SERwc2YyUlVFZTJkMmR3bHdkQ0RlM21hNFdURnEyWER6QkNmRWFmcFlOTFhBS2dVY2RGUmNRUERNR1hHNjR3MWxlNDlUdw?oc=5"
+    },
+    {
+      "path": "tickers/9984/raw/news/2026-05-22/Yahoo_ファイナンス_前日に動いた銘柄_part1太陽誘電_ソフトバンクグループ_フィックスターズなど_フィスコ_-_Yahoo_ファイナンス_c48179d8.md",
+      "doc_type": "news",
+      "title": "Yahoo_ファイナンス_前日に動いた銘柄_part1太陽誘電_ソフトバンクグループ_フィックスターズなど_フィスコ_-_Yahoo_ファイナンス_c48179d8",
+      "pub_date": "",
+      "topics": [
+        "news"
+      ],
+      "fetched_at": "2026-05-26T14:47:24+09:00",
+      "source_url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNM241SGM5aVpnTkJWSU1yQ2pzd2hiS2NYWVJZSS10Y1ZLb2gwT2IxNzFndGZuVWF5dTJlM0xqYklqWXpMV2YtZUFtckE2VmpsSkJONDRRdnB5dHB5Z3JveHFKcVYxUmJZR0wtMWh1dDgxWWRseDI4SlF4ZGZpeGdKUHR6eHJocEU?oc=5"
+    },
+    {
+      "path": "tickers/9984/raw/news/2026-05-22/finance_biggo_jp_ソフトバンクグループ株が急騰_Arm_OpenAI_SpaceXのAIインフラ戦略が好感_-_finance_biggo_d2774a80.md",
+      "doc_type": "news",
+      "title": "finance_biggo_jp_ソフトバンクグループ株が急騰_Arm_OpenAI_SpaceXのAIインフラ戦略が好感_-_finance_biggo_d2774a80",
+      "pub_date": "",
+      "topics": [
+        "news"
+      ],
+      "fetched_at": "2026-05-26T14:47:24+09:00",
+      "source_url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5jelpiWUpxTmFzd2VlcE5Vb3NLY29KbG0ycFQxMmtpQzBqUlRBanBBX1ozUURHOFJaRVhyU0cwa3VEbl9FQUcwRlJQaVFNUUJib19DYkN0eE5LbmJwYkVj?oc=5"
+    },
+    {
+      "path": "tickers/9984/raw/news/2026-05-14/ソフトバンク_動画公開_過去最高の純利益を達成_新たな中期経営計画を発表_ー_ソフトバンク株式会社_2026年3月期_決算説明会_-__091d2cc6.md",
+      "doc_type": "news",
+      "title": "ソフトバンク_動画公開_過去最高の純利益を達成_新たな中期経営計画を発表_ー_ソフトバンク株式会社_2026年3月期_決算説明会_-__091d2cc6",
+      "pub_date": "",
+      "topics": [
+        "news"
+      ],
+      "fetched_at": "2026-05-26T14:47:24+09:00",
+      "source_url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5LUktqUzBad19iYldmdU9pMEpVaGZvRXBhSWtyUVp2UTFkTVdDQWtuU25BamxQaTgwZGZXSEJheFR2SEJ3aDJBOTBBUW05ZVVoVzJaUEkxS0VBOXpf?oc=5"
+    },
+    {
+      "path": "tickers/9984/raw/news/2026-05-14/ソフトバンク_動画公開_ソフトバンクグループ株式会社の2026年3月期_決算説明会が開催されました_-_ソフトバンク_956d77ce.md",
+      "doc_type": "news",
+      "title": "ソフトバンク_動画公開_ソフトバンクグループ株式会社の2026年3月期_決算説明会が開催されました_-_ソフトバンク_956d77ce",
+      "pub_date": "",
+      "topics": [
+        "news"
+      ],
+      "fetched_at": "2026-05-26T14:47:24+09:00",
+      "source_url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBycGZEMXNRVl96Vmg0X3dHR2tyaGRsMnRtal9KczZnUHF3aDE5WWd4Tkx0RWwtQUpVemRBS3BHNnlZMkFtLWpWYXp4bVIxZS12QVBPMjFoVERJT1dr?oc=5"
+    },
+    {
+      "path": "tickers/9984/raw/news/2026-05-14/株探_市況_株価指数先物_昼_ロング優勢もソフトバンクグループが重荷_-_株探_c626555e.md",
+      "doc_type": "news",
+      "title": "株探_市況_株価指数先物_昼_ロング優勢もソフトバンクグループが重荷_-_株探_c626555e",
+      "pub_date": "",
+      "topics": [
+        "news"
+      ],
+      "fetched_at": "2026-05-26T14:47:24+09:00",
+      "source_url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1QTEtYYWgxR3FQXzQ1R3RSSEI0Y1UwUlBHMlZ6R0U4dU1fRW5TYWh3THJyZFBFRnJ5TWdxcC1kaWsyQnBuUzZrNEZUTXRrOWJkLWxLdkt6SGtFbkd5WnpFMA?oc=5"
+    },
+    {
+      "path": "tickers/9984/raw/news/2026-05-13/ソフトバンクグループ株式会社_2026年3月期_決算説明会_-_ソフトバンクグループ株式会社_87e0ce54.md",
+      "doc_type": "news",
+      "title": "ソフトバンクグループ株式会社_2026年3月期_決算説明会_-_ソフトバンクグループ株式会社_87e0ce54",
+      "pub_date": "",
+      "topics": [
+        "news"
+      ],
+      "fetched_at": "2026-05-26T14:47:24+09:00",
+      "source_url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9veVVrM0VJZnZWSlZNM3JCQnNBbzZrcGVtekZNZ3QzWUNZX2tBWXdObk5wU0xhRXIxLVowT1BCaDVESk15X1BvcUxZcmc2WF9zcUQ4dDBPOXEyaWc?oc=5"
+    },
+    {
+      "path": "tickers/9984/raw/news/2026-05-13/日本経済新聞_ソフトバンクグループ_9984_2026年３月期_決算短信_ＩＦＲＳ_連結_2026年5月13日_適時開示_日経会社情報_ee3cf79a.md",
+      "doc_type": "news",
+      "title": "日本経済新聞_ソフトバンクグループ_9984_2026年３月期_決算短信_ＩＦＲＳ_連結_2026年5月13日_適時開示_日経会社情報_ee3cf79a",
+      "pub_date": "",
+      "topics": [
+        "news"
+      ],
+      "fetched_at": "2026-05-26T14:47:24+09:00",
+      "source_url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9ocUcwZGhJUldRNGFWVGk0cENwaXpFTV9jckN1NGtpRXA3X3ZOUzBhRG80NHItSXZiRF9IRlpqRnNWeC1oY2lpSnVDY2pIdWVBZ3hwSTR1OVlCTWg0cTROWk5uQlJkU2tTX0E?oc=5"
+    },
+    {
+      "path": "tickers/9984/raw/news/2026-05-13/株探_市況_前場に注目すべき3つのポイント_ソフトバンクグループにらみの相場展開_-_株探_2852439d.md",
+      "doc_type": "news",
+      "title": "株探_市況_前場に注目すべき3つのポイント_ソフトバンクグループにらみの相場展開_-_株探_2852439d",
+      "pub_date": "",
+      "topics": [
+        "news"
+      ],
+      "fetched_at": "2026-05-26T14:47:24+09:00",
+      "source_url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE82UzUtdmpMWnpqWEdlOFZ4WTg5cy1GdGtZb3c2VkV5c0dRaTZVeUJBN3JTSjBOTGM5TDdiQ0l6ZldRUEpXSGNYUWJZcXlyeEFIMkNnVDBoWnVFWm04aWtfag?oc=5"
+    },
+    {
+      "path": "tickers/9984/raw/news/2026-05-13/時事ドットコム_速報_ソフトバンクグループの２６年３月期純利益は過去最高の５兆２２億円となった_-_時事ドットコム_14662bd8.md",
+      "doc_type": "news",
+      "title": "時事ドットコム_速報_ソフトバンクグループの２６年３月期純利益は過去最高の５兆２２億円となった_-_時事ドットコム_14662bd8",
+      "pub_date": "",
+      "topics": [
+        "news"
+      ],
+      "fetched_at": "2026-05-26T14:47:24+09:00",
+      "source_url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9IeWxKOVhTV3d0U0VUeml2RDVVRHB3dmRpaVZxSTdoZk9WZ3ZKNXIzOGJfZlNzcXNtV0I5eXBwNVB5YUcyVjRCZU0zUXIzOGlPYS1IR2xKVGpHWnAxZXQ2RDgtMzhkZw?oc=5"
+    },
+    {
+      "path": "tickers/9984/raw/news/2026-05-13/Yahoo_ファイナンス_ソフトバンクグループ_株_9984_決算情報_-_Yahoo_ファイナンス_96ed93bf.md",
+      "doc_type": "news",
+      "title": "Yahoo_ファイナンス_ソフトバンクグループ_株_9984_決算情報_-_Yahoo_ファイナンス_96ed93bf",
+      "pub_date": "",
+      "topics": [
+        "news"
+      ],
+      "fetched_at": "2026-05-26T14:47:24+09:00",
+      "source_url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9rYy14X2h5RFNGUmdNeGY2amZhdDBDSUNZWGFacEtfQU4xWFV1bUxpQVFBZkt2bENBZnpabFJPaHhVdkw0eVUtdm5hZVZ0TDhhYlNYTlZRUlpTTzNZUi1WSg?oc=5"
+    },
+    {
+      "path": "tickers/9984/raw/news/2026-05-13/時事ドットコム_速報_ソフトバンクグループの２６年３月期の純利益５兆２２億円は_日本企業として過去最高だった_-_時事ドットコム_60d9259e.md",
+      "doc_type": "news",
+      "title": "時事ドットコム_速報_ソフトバンクグループの２６年３月期の純利益５兆２２億円は_日本企業として過去最高だった_-_時事ドットコム_60d9259e",
+      "pub_date": "",
+      "topics": [
+        "news"
+      ],
+      "fetched_at": "2026-05-26T14:47:24+09:00",
+      "source_url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1iVW9STUpvTU1RN09HaXRuVHowOWc0QkQ2dVJ2bUtjWnBwdF8xM0N6R0xYdGtUeHdjUXF3VXhsdm5TUkdnS1JiZnBpdHI5bWw3akVpUkFrNldEOEJlMlA1blFUVm9YUQ?oc=5"
+    },
+    {
+      "path": "tickers/9984/raw/news/2026-05-13/株探_市況_株価指数先物_昼_ソフトバンクグループの底堅さがショートカバーを誘う_-_株探_70738282.md",
+      "doc_type": "news",
+      "title": "株探_市況_株価指数先物_昼_ソフトバンクグループの底堅さがショートカバーを誘う_-_株探_70738282",
+      "pub_date": "",
+      "topics": [
+        "news"
+      ],
+      "fetched_at": "2026-05-26T14:47:24+09:00",
+      "source_url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5fdk1oTmlJYlBJTG51SWdNcTUydXBSdjJjWE5PSEt0ekh0d1NaU1FUOWFOU1FaRnJkU29mYkhWV3VxV3BzUW9pbkUwanA2LTBoZEtEbS01YnJ1WFRFWjBEQg?oc=5"
+    },
+    {
+      "path": "tickers/9984/raw/news/2026-05-13/株探_ソフトバンクグループ_9984_前期最終は4_3倍増で5期ぶり最高益_今期業績は非開示_決算速報_-_株探ニュース_-__bd7fda94.md",
+      "doc_type": "news",
+      "title": "株探_ソフトバンクグループ_9984_前期最終は4_3倍増で5期ぶり最高益_今期業績は非開示_決算速報_-_株探ニュース_-__bd7fda94",
+      "pub_date": "",
+      "topics": [
+        "news"
+      ],
+      "fetched_at": "2026-05-26T14:47:24+09:00",
+      "source_url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE53RHlBQ0l1dThyV2xlNmw5dUgzT1RLWV9nc3p1djVWUFZzeDBodU9vamRsTjV0X1lfWVFoMTJIYkxoWGw5Q0hBbTcydXpYUDNQSlE?oc=5"
+    },
+    {
+      "path": "tickers/9984/raw/news/2026-04-30/ダイヤモンド_オンライン_ソフトバンクG_KDDI_野村総研_NTTデータ_NTT_年収の浮沈で_損をした世代_は_KDDIは横並び_NTTデータ_f6c4829d.md",
+      "doc_type": "news",
+      "title": "ダイヤモンド_オンライン_ソフトバンクG_KDDI_野村総研_NTTデータ_NTT_年収の浮沈で_損をした世代_は_KDDIは横並び_NTTデータ_f6c4829d",
+      "pub_date": "",
+      "topics": [
+        "news"
+      ],
+      "fetched_at": "2026-05-26T14:47:24+09:00",
+      "source_url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFAxeGFPQ0Y0WFZTRFJ2Ujh4a00xaklDelRUVjNjVEZ0T01yM3MzWUhzeWV6Y2lvRkpiTFpfS29Td2kwbXdRMU5TUWlSN2_SAU9BVV95cUxPT2tnTkFKM3QzSkxjUWpzZmVSWWs3Q19paXJXenRENWMtd25ObEIzaXRKVGNoU2ZKTlhjTlVtRzE0bmNxV0E4MWxGYjdMZzE0?oc=5"
+    },
+    {
+      "path": "tickers/9984/raw/news/2026-05-07/Bloomberg_com_ソフトバンクG株に試金石_OpenAI投資と財務懸念が交錯_決算で検証_-_Bloomberg_com_818996ab.md",
+      "doc_type": "news",
+      "title": "Bloomberg_com_ソフトバンクG株に試金石_OpenAI投資と財務懸念が交錯_決算で検証_-_Bloomberg_com_818996ab",
+      "pub_date": "",
+      "topics": [
+        "news"
+      ],
+      "fetched_at": "2026-05-26T14:47:24+09:00",
+      "source_url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE42R3lkR0IybHYwM0xGeUpPVnJGUFRvYXhQNlBUdjN0ZkQ5Q3dmUUdHU0lwV2lEdUw5WktsMEJkMU1zOUFWdDQzeVdCWjB4bVo5aXl5VEpSbG1zTGZtOEFTTURQMkpHT0pWLUk5WmZIZ2xKckpZR25R?oc=5"
+    },
+    {
+      "path": "tickers/9984/raw/filings/.gitkeep",
+      "doc_type": "filings",
+      "title": ".gitkeep",
+      "pub_date": "",
+      "topics": [
+        "filings"
+      ],
+      "fetched_at": "",
+      "source_url": ""
+    },
+    {
+      "path": "tickers/9984/raw/filings/tdnet/2026-03-27_1235243.json",
+      "doc_type": "filings",
+      "title": "2026-03-27_1235243",
+      "pub_date": "2026-03-27",
+      "topics": [
+        "filings"
+      ],
+      "fetched_at": "2026-05-26T14:50:46+09:00",
+      "source_url": "https://webapi.yanoshin.jp/rd.php?https://www.release.tdnet.info/inbs/140120260327589345.pdf"
+    },
+    {
+      "path": "tickers/9984/raw/filings/tdnet/2025-08-07_1179482.json",
+      "doc_type": "filings",
+      "title": "2025-08-07_1179482",
+      "pub_date": "2025-08-07",
+      "topics": [
+        "filings"
+      ],
+      "fetched_at": "2026-05-26T14:50:49+09:00",
+      "source_url": "https://webapi.yanoshin.jp/rd.php?https://www.release.tdnet.info/inbs/140120250805530529.pdf"
+    },
+    {
+      "path": "tickers/9984/raw/filings/tdnet/2026-04-28_1243100.json",
+      "doc_type": "filings",
+      "title": "2026-04-28_1243100",
+      "pub_date": "2026-04-28",
+      "topics": [
+        "filings"
+      ],
+      "fetched_at": "2026-05-26T14:50:46+09:00",
+      "source_url": "https://webapi.yanoshin.jp/rd.php?https://www.release.tdnet.info/inbs/140120260428513427.pdf"
+    },
+    {
+      "path": "tickers/9984/raw/filings/tdnet/2025-08-15_1187627.json",
+      "doc_type": "filings",
+      "title": "2025-08-15_1187627",
+      "pub_date": "2025-08-15",
+      "topics": [
+        "filings"
+      ],
+      "fetched_at": "2026-05-26T14:50:48+09:00",
+      "source_url": "https://webapi.yanoshin.jp/rd.php?https://www.release.tdnet.info/inbs/140120250815542940.pdf"
+    },
+    {
+      "path": "tickers/9984/raw/filings/tdnet/2025-08-13_1185932.json",
+      "doc_type": "filings",
+      "title": "2025-08-13_1185932",
+      "pub_date": "2025-08-13",
+      "topics": [
+        "filings"
+      ],
+      "fetched_at": "2026-05-26T14:50:48+09:00",
+      "source_url": "https://webapi.yanoshin.jp/rd.php?https://www.release.tdnet.info/inbs/140120250813540122.pdf"
+    },
+    {
+      "path": "tickers/9984/raw/filings/tdnet/2025-10-22_1197354.json",
+      "doc_type": "filings",
+      "title": "2025-10-22_1197354",
+      "pub_date": "2025-10-22",
+      "topics": [
+        "filings"
+      ],
+      "fetched_at": "2026-05-26T14:50:48+09:00",
+      "source_url": "https://webapi.yanoshin.jp/rd.php?https://www.release.tdnet.info/inbs/140120251022576935.pdf"
+    },
+    {
+      "path": "tickers/9984/raw/filings/tdnet/2026-03-30_1235257.json",
+      "doc_type": "filings",
+      "title": "2026-03-30_1235257",
+      "pub_date": "2026-03-30",
+      "topics": [
+        "filings"
+      ],
+      "fetched_at": "2026-05-26T14:50:46+09:00",
+      "source_url": "https://webapi.yanoshin.jp/rd.php?https://www.release.tdnet.info/inbs/140120260329592141.pdf"
+    },
+    {
+      "path": "tickers/9984/raw/filings/tdnet/2026-05-13_1248433.json",
+      "doc_type": "filings",
+      "title": "2026-05-13_1248433",
+      "pub_date": "2026-05-13",
+      "topics": [
+        "filings"
+      ],
+      "fetched_at": "2026-05-26T14:50:45+09:00",
+      "source_url": "https://webapi.yanoshin.jp/rd.php?https://www.release.tdnet.info/inbs/140120260507517661.pdf"
+    },
+    {
+      "path": "tickers/9984/raw/filings/tdnet/2026-03-03_1229943.json",
+      "doc_type": "filings",
+      "title": "2026-03-03_1229943",
+      "pub_date": "2026-03-03",
+      "topics": [
+        "filings"
+      ],
+      "fetched_at": "2026-05-26T14:50:47+09:00",
+      "source_url": "https://webapi.yanoshin.jp/rd.php?https://www.release.tdnet.info/inbs/140120260302574007.pdf"
+    },
+    {
+      "path": "tickers/9984/raw/filings/tdnet/2025-06-06_1160523.json",
+      "doc_type": "filings",
+      "title": "2025-06-06_1160523",
+      "pub_date": "2025-06-06",
+      "topics": [
+        "filings"
+      ],
+      "fetched_at": "2026-05-26T14:50:49+09:00",
+      "source_url": "https://webapi.yanoshin.jp/rd.php?https://www.release.tdnet.info/inbs/140120250606583511.pdf"
+    },
+    {
+      "path": "tickers/9984/raw/filings/tdnet/2025-10-22_1197353.json",
+      "doc_type": "filings",
+      "title": "2025-10-22_1197353",
+      "pub_date": "2025-10-22",
+      "topics": [
+        "filings"
+      ],
+      "fetched_at": "2026-05-26T14:50:48+09:00",
+      "source_url": "https://webapi.yanoshin.jp/rd.php?https://www.release.tdnet.info/inbs/140120251022576932.pdf"
+    },
+    {
+      "path": "tickers/9984/raw/filings/tdnet/2025-11-10_1202885.json",
+      "doc_type": "filings",
+      "title": "2025-11-10_1202885",
+      "pub_date": "2025-11-10",
+      "topics": [
+        "filings"
+      ],
+      "fetched_at": "2026-05-26T14:50:47+09:00",
+      "source_url": "https://webapi.yanoshin.jp/rd.php?https://www.release.tdnet.info/inbs/140120251110593119.pdf"
+    },
+    {
+      "path": "tickers/9984/raw/filings/tdnet/2026-04-16_1239046.json",
+      "doc_type": "filings",
+      "title": "2026-04-16_1239046",
+      "pub_date": "2026-04-16",
+      "topics": [
+        "filings"
+      ],
+      "fetched_at": "2026-05-26T14:50:46+09:00",
+      "source_url": "https://webapi.yanoshin.jp/rd.php?https://www.release.tdnet.info/inbs/140120260415504680.pdf"
+    },
+    {
+      "path": "tickers/9984/raw/filings/tdnet/2025-09-26_1193332.json",
+      "doc_type": "filings",
+      "title": "2025-09-26_1193332",
+      "pub_date": "2025-09-26",
+      "topics": [
+        "filings"
+      ],
+      "fetched_at": "2026-05-26T14:50:48+09:00",
+      "source_url": "https://webapi.yanoshin.jp/rd.php?https://www.release.tdnet.info/inbs/140120250926563314.pdf"
+    },
+    {
+      "path": "tickers/9984/raw/filings/tdnet/2025-07-04_1166050.json",
+      "doc_type": "filings",
+      "title": "2025-07-04_1166050",
+      "pub_date": "2025-07-04",
+      "topics": [
+        "filings"
+      ],
+      "fetched_at": "2026-05-26T14:50:49+09:00",
+      "source_url": "https://webapi.yanoshin.jp/rd.php?https://www.release.tdnet.info/inbs/140120250704508232.pdf"
+    },
+    {
+      "path": "tickers/9984/raw/filings/tdnet/2025-11-26_1208656.json",
+      "doc_type": "filings",
+      "title": "2025-11-26_1208656",
+      "pub_date": "2025-11-26",
+      "topics": [
+        "filings"
+      ],
+      "fetched_at": "2026-05-26T14:50:47+09:00",
+      "source_url": "https://webapi.yanoshin.jp/rd.php?https://www.release.tdnet.info/inbs/140120251120507192.pdf"
+    },
+    {
+      "path": "tickers/9984/raw/filings/tdnet/2025-07-03_1166400.json",
+      "doc_type": "filings",
+      "title": "2025-07-03_1166400",
+      "pub_date": "2025-07-03",
+      "topics": [
+        "filings"
+      ],
+      "fetched_at": "2026-05-26T14:50:49+09:00",
+      "source_url": "https://webapi.yanoshin.jp/rd.php?https://www.release.tdnet.info/inbs/140120250702507149.pdf"
+    },
+    {
+      "path": "tickers/9984/raw/filings/tdnet/2026-03-30_1235251.json",
+      "doc_type": "filings",
+      "title": "2026-03-30_1235251",
+      "pub_date": "2026-03-30",
+      "topics": [
+        "filings"
+      ],
+      "fetched_at": "2026-05-26T14:50:46+09:00",
+      "source_url": "https://webapi.yanoshin.jp/rd.php?https://www.release.tdnet.info/inbs/140120260329592119.pdf"
+    },
+    {
+      "path": "tickers/9984/raw/filings/tdnet/2026-05-15_1253447.json",
+      "doc_type": "filings",
+      "title": "2026-05-15_1253447",
+      "pub_date": "2026-05-15",
+      "topics": [
+        "filings"
+      ],
+      "fetched_at": "2026-05-26T14:50:45+09:00",
+      "source_url": "https://webapi.yanoshin.jp/rd.php?https://www.release.tdnet.info/inbs/140120260515538975.pdf"
+    },
+    {
+      "path": "tickers/9984/raw/filings/tdnet/2026-03-12_1231292.json",
+      "doc_type": "filings",
+      "title": "2026-03-12_1231292",
+      "pub_date": "2026-03-12",
+      "topics": [
+        "filings"
+      ],
+      "fetched_at": "2026-05-26T14:50:46+09:00",
+      "source_url": "https://webapi.yanoshin.jp/rd.php?https://www.release.tdnet.info/inbs/140120260312579393.pdf"
+    },
+    {
+      "path": "tickers/9984/raw/filings/tdnet/2026-04-28_1243098.json",
+      "doc_type": "filings",
+      "title": "2026-04-28_1243098",
+      "pub_date": "2026-04-28",
+      "topics": [
+        "filings"
+      ],
+      "fetched_at": "2026-05-26T14:50:46+09:00",
+      "source_url": "https://webapi.yanoshin.jp/rd.php?https://www.release.tdnet.info/inbs/140120260420506577.pdf"
+    },
+    {
+      "path": "tickers/9984/raw/filings/tdnet/2025-06-05_1160302.json",
+      "doc_type": "filings",
+      "title": "2025-06-05_1160302",
+      "pub_date": "2025-06-05",
+      "topics": [
+        "filings"
+      ],
+      "fetched_at": "2026-05-26T14:50:49+09:00",
+      "source_url": "https://webapi.yanoshin.jp/rd.php?https://www.release.tdnet.info/inbs/140120250605582282.pdf"
+    },
+    {
+      "path": "tickers/9984/raw/filings/tdnet/2026-02-13_1223991.json",
+      "doc_type": "filings",
+      "title": "2026-02-13_1223991",
+      "pub_date": "2026-02-13",
+      "topics": [
+        "filings"
+      ],
+      "fetched_at": "2026-05-26T14:50:47+09:00",
+      "source_url": "https://webapi.yanoshin.jp/rd.php?https://www.release.tdnet.info/inbs/140120260212558210.pdf"
+    },
+    {
+      "path": "tickers/9984/raw/filings/tdnet/2026-04-10_1237485.json",
+      "doc_type": "filings",
+      "title": "2026-04-10_1237485",
+      "pub_date": "2026-04-10",
+      "topics": [
+        "filings"
+      ],
+      "fetched_at": "2026-05-26T14:50:46+09:00",
+      "source_url": "https://webapi.yanoshin.jp/rd.php?https://www.release.tdnet.info/inbs/140120260410501319.pdf"
+    },
+    {
+      "path": "tickers/9984/raw/filings/tdnet/2025-11-26_1208678.json",
+      "doc_type": "filings",
+      "title": "2025-11-26_1208678",
+      "pub_date": "2025-11-26",
+      "topics": [
+        "filings"
+      ],
+      "fetched_at": "2026-05-26T14:50:47+09:00",
+      "source_url": "https://webapi.yanoshin.jp/rd.php?https://www.release.tdnet.info/inbs/140120251126509064.pdf"
+    },
+    {
+      "path": "tickers/9984/raw/filings/tdnet/2026-03-02_1229458.json",
+      "doc_type": "filings",
+      "title": "2026-03-02_1229458",
+      "pub_date": "2026-03-02",
+      "topics": [
+        "filings"
+      ],
+      "fetched_at": "2026-05-26T14:50:47+09:00",
+      "source_url": "https://webapi.yanoshin.jp/rd.php?https://www.release.tdnet.info/inbs/140120260301572397.pdf"
+    },
+    {
+      "path": "tickers/9984/raw/filings/tdnet/2026-04-28_1243099.json",
+      "doc_type": "filings",
+      "title": "2026-04-28_1243099",
+      "pub_date": "2026-04-28",
+      "topics": [
+        "filings"
+      ],
+      "fetched_at": "2026-05-26T14:50:46+09:00",
+      "source_url": "https://webapi.yanoshin.jp/rd.php?https://www.release.tdnet.info/inbs/140120260428513422.pdf"
+    },
+    {
+      "path": "tickers/9984/raw/filings/tdnet/2025-08-29_1189288.json",
+      "doc_type": "filings",
+      "title": "2025-08-29_1189288",
+      "pub_date": "2025-08-29",
+      "topics": [
+        "filings"
+      ],
+      "fetched_at": "2026-05-26T14:50:48+09:00",
+      "source_url": "https://webapi.yanoshin.jp/rd.php?https://www.release.tdnet.info/inbs/140120250828549184.pdf"
+    },
+    {
+      "path": "tickers/9984/raw/filings/tdnet/2025-07-30_1182925.json",
+      "doc_type": "filings",
+      "title": "2025-07-30_1182925",
+      "pub_date": "2025-07-30",
+      "topics": [
+        "filings"
+      ],
+      "fetched_at": "2026-05-26T14:50:49+09:00",
+      "source_url": "https://webapi.yanoshin.jp/rd.php?https://www.release.tdnet.info/inbs/140120250730524361.pdf"
+    },
+    {
+      "path": "tickers/9984/raw/filings/tdnet/2025-08-07_1180016.json",
+      "doc_type": "filings",
+      "title": "2025-08-07_1180016",
+      "pub_date": "2025-08-07",
+      "topics": [
+        "filings"
+      ],
+      "fetched_at": "2026-05-26T14:50:49+09:00",
+      "source_url": "https://webapi.yanoshin.jp/rd.php?https://www.release.tdnet.info/inbs/140120250805531214.pdf"
+    },
+    {
+      "path": "tickers/9984/raw/filings/tdnet/2026-02-12_1223616.json",
+      "doc_type": "filings",
+      "title": "2026-02-12_1223616",
+      "pub_date": "2026-02-12",
+      "topics": [
+        "filings"
+      ],
+      "fetched_at": "2026-05-26T14:50:47+09:00",
+      "source_url": "https://webapi.yanoshin.jp/rd.php?https://www.release.tdnet.info/inbs/140120260108530946.pdf"
+    },
+    {
+      "path": "tickers/9984/raw/filings/tdnet/2025-09-11_1191287.json",
+      "doc_type": "filings",
+      "title": "2025-09-11_1191287",
+      "pub_date": "2025-09-11",
+      "topics": [
+        "filings"
+      ],
+      "fetched_at": "2026-05-26T14:50:48+09:00",
+      "source_url": "https://webapi.yanoshin.jp/rd.php?https://www.release.tdnet.info/inbs/140120250911556557.pdf"
+    },
+    {
+      "path": "tickers/9984/raw/filings/tdnet/2026-03-30_1235258.json",
+      "doc_type": "filings",
+      "title": "2026-03-30_1235258",
+      "pub_date": "2026-03-30",
+      "topics": [
+        "filings"
+      ],
+      "fetched_at": "2026-05-26T14:50:46+09:00",
+      "source_url": "https://webapi.yanoshin.jp/rd.php?https://www.release.tdnet.info/inbs/140120260330592165.pdf"
+    },
+    {
+      "path": "tickers/9984/raw/filings/tdnet/2026-05-25_1255184.json",
+      "doc_type": "filings",
+      "title": "2026-05-25_1255184",
+      "pub_date": "2026-05-25",
+      "topics": [
+        "filings"
+      ],
+      "fetched_at": "2026-05-26T14:50:45+09:00",
+      "source_url": "https://webapi.yanoshin.jp/rd.php?https://www.release.tdnet.info/inbs/140120260525545847.pdf"
+    },
+    {
+      "path": "tickers/9984/raw/filings/tdnet/2025-11-11_1203479.json",
+      "doc_type": "filings",
+      "title": "2025-11-11_1203479",
+      "pub_date": "2025-11-11",
+      "topics": [
+        "filings"
+      ],
+      "fetched_at": "2026-05-26T14:50:47+09:00",
+      "source_url": "https://webapi.yanoshin.jp/rd.php?https://www.release.tdnet.info/inbs/140120251110594227.pdf"
+    },
+    {
+      "path": "tickers/9984/raw/filings/tdnet/2025-11-11_1203480.json",
+      "doc_type": "filings",
+      "title": "2025-11-11_1203480",
+      "pub_date": "2025-11-11",
+      "topics": [
+        "filings"
+      ],
+      "fetched_at": "2026-05-26T14:50:47+09:00",
+      "source_url": "https://webapi.yanoshin.jp/rd.php?https://www.release.tdnet.info/inbs/140120251111595843.pdf"
+    },
+    {
+      "path": "tickers/9984/raw/filings/tdnet/2025-07-07_1166703.json",
+      "doc_type": "filings",
+      "title": "2025-07-07_1166703",
+      "pub_date": "2025-07-07",
+      "topics": [
+        "filings"
+      ],
+      "fetched_at": "2026-05-26T14:50:49+09:00",
+      "source_url": "https://webapi.yanoshin.jp/rd.php?https://www.release.tdnet.info/inbs/140120250707509004.pdf"
+    },
+    {
+      "path": "tickers/9984/raw/filings/tdnet/2025-10-23_1197402.json",
+      "doc_type": "filings",
+      "title": "2025-10-23_1197402",
+      "pub_date": "2025-10-23",
+      "topics": [
+        "filings"
+      ],
+      "fetched_at": "2026-05-26T14:50:48+09:00",
+      "source_url": "https://webapi.yanoshin.jp/rd.php?https://www.release.tdnet.info/inbs/140120251022576765.pdf"
+    },
+    {
+      "path": "tickers/9984/raw/filings/tdnet/2025-06-27_1164520.json",
+      "doc_type": "filings",
+      "title": "2025-06-27_1164520",
+      "pub_date": "2025-06-27",
+      "topics": [
+        "filings"
+      ],
+      "fetched_at": "2026-05-26T14:50:49+09:00",
+      "source_url": "https://webapi.yanoshin.jp/rd.php?https://www.release.tdnet.info/inbs/140120250626501347.pdf"
+    },
+    {
+      "path": "tickers/9984/raw/filings/tdnet/2025-10-08_1195030.json",
+      "doc_type": "filings",
+      "title": "2025-10-08_1195030",
+      "pub_date": "2025-10-08",
+      "topics": [
+        "filings"
+      ],
+      "fetched_at": "2026-05-26T14:50:48+09:00",
+      "source_url": "https://webapi.yanoshin.jp/rd.php?https://www.release.tdnet.info/inbs/140120251006569118.pdf"
+    },
+    {
+      "path": "tickers/9984/raw/filings/tdnet/2025-06-30_1165328.json",
+      "doc_type": "filings",
+      "title": "2025-06-30_1165328",
+      "pub_date": "2025-06-30",
+      "topics": [
+        "filings"
+      ],
+      "fetched_at": "2026-05-26T14:50:49+09:00",
+      "source_url": "https://webapi.yanoshin.jp/rd.php?https://www.release.tdnet.info/inbs/140120250630504237.pdf"
+    },
+    {
+      "path": "tickers/9984/raw/press_releases/.gitkeep",
+      "doc_type": "press_releases",
+      "title": ".gitkeep",
+      "pub_date": "",
+      "topics": [
+        "press_releases"
+      ],
+      "fetched_at": "",
+      "source_url": ""
+    }
+  ],
+  "topics": {
+    "transcripts": [
+      "tickers/9984/raw/transcripts/.gitkeep"
+    ],
+    "ir": [
+      "tickers/9984/raw/ir/.gitkeep"
+    ],
+    "news": [
+      "tickers/9984/raw/news/.gitkeep",
+      "tickers/9984/raw/news/2026-05-21/Yahoo_ファイナンス_ソフトバンクグループの一段高を見極め_オープニングコメント_フィスコ_-_Yahoo_ファイナンス_2a0ed601.md",
+      "tickers/9984/raw/news/2026-05-21/finance_biggo_jp_ソフトバンクグループ株が20_急騰_OpenAIやSBエナジーの大型IPO計画とエヌビディアの好決算が寄与_-_fina_bb89668e.md",
+      "tickers/9984/raw/news/2026-05-21/株探_前日に動いた銘柄_part1ソフトバンクグループ_TENTIAL_FIGなど_-_株探_7af1c589.md",
+      "tickers/9984/raw/news/2026-05-21/株探_市況_前場に注目すべき3つのポイント_ソフトバンクグループの一段高を見極め_-_株探_78969513.md",
+      "tickers/9984/raw/news/2026-05-21/Yahoo_ファイナンス_動いた株_出来た株_前場_part1_FIG_ソフトバンクグループなど14社_フィスコ_-_Yahoo_ファイナンス_f1c58191.md",
+      "tickers/9984/raw/news/2026-05-21/産経ニュース_ソフトバンクグループが大幅高_東証大幅反発1879円高_米イラン交渉進展期待で_-_産経ニュース_6bffbc15.md",
+      "tickers/9984/raw/news/2026-05-21/日経CNBC_online_ソフトバンクグループ急反発_米オープンAIが22日にもIPO申請_米報道_-_日経CNBC_online_61dbc1e6.md",
+      "tickers/9984/raw/news/2026-05-21/Yahoo_ファイナンス_ソフトバンクＧ_9984_一時ストップ高_トレーダーズ_ウェブ_-_Yahoo_ファイナンス_7511991d.md",
+      "tickers/9984/raw/news/2026-05-21/Yahoo_ファイナンス_前日に動いた銘柄_part1ソフトバンクグループ_TENTIAL_FIGなど_フィスコ_-_Yahoo_ファイナンス_159f7c7d.md",
+      "tickers/9984/raw/news/2026-05-26/トレーダーズ_ウェブ_寄り付き概況_日経平均は4日ぶり反落_ソフトバンクグループが大幅上昇_個別記事_ニュース_-_トレーダーズ_ウェブ_eddc29a0.md",
+      "tickers/9984/raw/news/2026-05-26/finance_biggo_jp_ソフトバンクグループ_AI投資拡大で16億ドル_約2_544億円_の社債発行へ_-_finance_biggo_jp_f14dc18c.md",
+      "tickers/9984/raw/news/2026-05-26/Yahoo_ファイナンス_ソフトバンクグループ_株_9984_今の株価の理由は_値動きの背景をAIが解説_-_Yahoo_ファイナンス_992a21f7.md",
+      "tickers/9984/raw/news/2026-05-26/日本経済新聞_ソフトバンクグループの株価_連日最高値_OpenAI巡り期待続く_-_日本経済新聞_cabea706.md",
+      "tickers/9984/raw/news/2026-05-26/やさしい株のはじめ方_ソフトバンクグループ劣後債_第9回ハイブリッド社債は危険_買うべきか_高利回りの理由と注意点を解説_2026年5月_-__3f9876c5.md",
+      "tickers/9984/raw/news/2026-05-26/Yahoo_ファイナンス_ソフトバンクグループ_株_SFTBY_株価_株式情報_-_Yahoo_ファイナンス_10f04f28.md",
+      "tickers/9984/raw/news/2026-04-28/トウシル_ソフトバンクグループ_買い_中立_に引き下げ_ソフトバンクは_買い_継続_窪田真之_-_トウシル_51dc32ea.md",
+      "tickers/9984/raw/news/2026-04-28/トウシル_動画_ソフトバンクグループ_買い_中立_引き下げ_ソフトバンクは_買い_継続_-_トウシル_d1659eb6.md",
+      "tickers/9984/raw/news/2026-05-12/株探_市況_株価指数先物_引け後_ソフトバンクグループとの連動性高まる_-_株探_88117792.md",
+      "tickers/9984/raw/news/2026-05-15/日本経済新聞_ソフトバンクグループ_9984_訂正_数値データ訂正_2026年３月期_決算短信_ＩＦＲＳ_連結_の一部訂正について_2_9a5e3c5e.md",
+      "tickers/9984/raw/news/2026-05-23/産経ニュース_トランプ氏の_大統領図書館_と関連財団に80億円_ソフトバンクグループが寄付と報道_-_産経ニュース_24b71fe5.md",
+      "tickers/9984/raw/news/2026-05-23/Yahoo_ファイナンス_ソフトバンクグループ_株_9984_ニュース_最新情報_-_Yahoo_ファイナンス_40b058ae.md",
+      "tickers/9984/raw/news/2026-05-24/Investing_com_-_FX_株式市場_ファイナンス_金融ニュース_前日に動いた銘柄_part1太陽誘電_ソフトバンクグループ_フィックスターズなど_執筆_Fisco_-_Investin_19a94e8b.md",
+      "tickers/9984/raw/news/2026-05-25/Yahoo_ファイナンス_アナリスト評価_ソフトバンクＧ_レーティング強気を継続_目標株価8_500円_日系大手証券_アイフィス株予報_-_Yah_f2c86ca6.md",
+      "tickers/9984/raw/news/2026-05-25/日本経済新聞_ソフトバンクグループ_9984_国内ハイブリッド社債_利払繰延条項付_の発行に関するお知らせ_2026年5月25日_適時_ffd84dc9.md",
+      "tickers/9984/raw/news/2026-05-25/매일경제_ソフトバンクグループがドナルド_トランプ米大統領の_大統領図書館_建設と関連財団に5000万ドル_約760億ウォン_を寄_4cd12811.md",
+      "tickers/9984/raw/news/2026-05-25/finance_biggo_jp_AI期待感が高騰_ソフトバンクグループの時価総額が一時トヨタを追い抜く_24年ぶりの快挙_-_finance_biggo_aefddbde.md",
+      "tickers/9984/raw/news/2026-05-25/PR_TIMES_導入事例_ソフトバンクグループのSB_Intuitions_国産LLM開発を担うエンジニアの採用を_Findy_で加速__90600fae.md",
+      "tickers/9984/raw/news/2026-05-22/Moomoo_動いた日本株トップ_ソフトバンクグループは11_89_上昇し_日経225の構成銘柄の中で値上がり率トップとなった_キオク_a30e056f.md",
+      "tickers/9984/raw/news/2026-05-22/ゴールドオンライン_日経平均株価を_1社で804円押し上げた_超値がさ株_ソフトバンクグループが_ストップ高_まで買われた理由_昨日動いた個_d8356a60.md",
+      "tickers/9984/raw/news/2026-05-22/Yahoo_ファイナンス_アナリスト評価_ソフトバンクＧ_レーティングやや強気を据置き_目標株価7_970円_日系大手証券_アイフィス株予報_-__206cdc40.md",
+      "tickers/9984/raw/news/2026-05-22/ITmedia_孫正義は_知能の石油_を独占するか_ソフトバンクグループが挑む日米データセンター構想_-_ITmedia_ea0ffcdf.md",
+      "tickers/9984/raw/news/2026-05-22/株探_前日に動いた銘柄_part1太陽誘電_ソフトバンクグループ_フィックスターズなど_-_株探_c69d9c6d.md",
+      "tickers/9984/raw/news/2026-05-22/Yahoo_ファイナンス_前日に動いた銘柄_part1太陽誘電_ソフトバンクグループ_フィックスターズなど_フィスコ_-_Yahoo_ファイナンス_c48179d8.md",
+      "tickers/9984/raw/news/2026-05-22/finance_biggo_jp_ソフトバンクグループ株が急騰_Arm_OpenAI_SpaceXのAIインフラ戦略が好感_-_finance_biggo_d2774a80.md",
+      "tickers/9984/raw/news/2026-05-14/ソフトバンク_動画公開_過去最高の純利益を達成_新たな中期経営計画を発表_ー_ソフトバンク株式会社_2026年3月期_決算説明会_-__091d2cc6.md",
+      "tickers/9984/raw/news/2026-05-14/ソフトバンク_動画公開_ソフトバンクグループ株式会社の2026年3月期_決算説明会が開催されました_-_ソフトバンク_956d77ce.md",
+      "tickers/9984/raw/news/2026-05-14/株探_市況_株価指数先物_昼_ロング優勢もソフトバンクグループが重荷_-_株探_c626555e.md",
+      "tickers/9984/raw/news/2026-05-13/ソフトバンクグループ株式会社_2026年3月期_決算説明会_-_ソフトバンクグループ株式会社_87e0ce54.md",
+      "tickers/9984/raw/news/2026-05-13/日本経済新聞_ソフトバンクグループ_9984_2026年３月期_決算短信_ＩＦＲＳ_連結_2026年5月13日_適時開示_日経会社情報_ee3cf79a.md",
+      "tickers/9984/raw/news/2026-05-13/株探_市況_前場に注目すべき3つのポイント_ソフトバンクグループにらみの相場展開_-_株探_2852439d.md",
+      "tickers/9984/raw/news/2026-05-13/時事ドットコム_速報_ソフトバンクグループの２６年３月期純利益は過去最高の５兆２２億円となった_-_時事ドットコム_14662bd8.md",
+      "tickers/9984/raw/news/2026-05-13/Yahoo_ファイナンス_ソフトバンクグループ_株_9984_決算情報_-_Yahoo_ファイナンス_96ed93bf.md",
+      "tickers/9984/raw/news/2026-05-13/時事ドットコム_速報_ソフトバンクグループの２６年３月期の純利益５兆２２億円は_日本企業として過去最高だった_-_時事ドットコム_60d9259e.md",
+      "tickers/9984/raw/news/2026-05-13/株探_市況_株価指数先物_昼_ソフトバンクグループの底堅さがショートカバーを誘う_-_株探_70738282.md",
+      "tickers/9984/raw/news/2026-05-13/株探_ソフトバンクグループ_9984_前期最終は4_3倍増で5期ぶり最高益_今期業績は非開示_決算速報_-_株探ニュース_-__bd7fda94.md",
+      "tickers/9984/raw/news/2026-04-30/ダイヤモンド_オンライン_ソフトバンクG_KDDI_野村総研_NTTデータ_NTT_年収の浮沈で_損をした世代_は_KDDIは横並び_NTTデータ_f6c4829d.md",
+      "tickers/9984/raw/news/2026-05-07/Bloomberg_com_ソフトバンクG株に試金石_OpenAI投資と財務懸念が交錯_決算で検証_-_Bloomberg_com_818996ab.md"
+    ],
+    "filings": [
+      "tickers/9984/raw/filings/.gitkeep",
+      "tickers/9984/raw/filings/tdnet/2026-03-27_1235243.json",
+      "tickers/9984/raw/filings/tdnet/2025-08-07_1179482.json",
+      "tickers/9984/raw/filings/tdnet/2026-04-28_1243100.json",
+      "tickers/9984/raw/filings/tdnet/2025-08-15_1187627.json",
+      "tickers/9984/raw/filings/tdnet/2025-08-13_1185932.json",
+      "tickers/9984/raw/filings/tdnet/2025-10-22_1197354.json",
+      "tickers/9984/raw/filings/tdnet/2026-03-30_1235257.json",
+      "tickers/9984/raw/filings/tdnet/2026-05-13_1248433.json",
+      "tickers/9984/raw/filings/tdnet/2026-03-03_1229943.json",
+      "tickers/9984/raw/filings/tdnet/2025-06-06_1160523.json",
+      "tickers/9984/raw/filings/tdnet/2025-10-22_1197353.json",
+      "tickers/9984/raw/filings/tdnet/2025-11-10_1202885.json",
+      "tickers/9984/raw/filings/tdnet/2026-04-16_1239046.json",
+      "tickers/9984/raw/filings/tdnet/2025-09-26_1193332.json",
+      "tickers/9984/raw/filings/tdnet/2025-07-04_1166050.json",
+      "tickers/9984/raw/filings/tdnet/2025-11-26_1208656.json",
+      "tickers/9984/raw/filings/tdnet/2025-07-03_1166400.json",
+      "tickers/9984/raw/filings/tdnet/2026-03-30_1235251.json",
+      "tickers/9984/raw/filings/tdnet/2026-05-15_1253447.json",
+      "tickers/9984/raw/filings/tdnet/2026-03-12_1231292.json",
+      "tickers/9984/raw/filings/tdnet/2026-04-28_1243098.json",
+      "tickers/9984/raw/filings/tdnet/2025-06-05_1160302.json",
+      "tickers/9984/raw/filings/tdnet/2026-02-13_1223991.json",
+      "tickers/9984/raw/filings/tdnet/2026-04-10_1237485.json",
+      "tickers/9984/raw/filings/tdnet/2025-11-26_1208678.json",
+      "tickers/9984/raw/filings/tdnet/2026-03-02_1229458.json",
+      "tickers/9984/raw/filings/tdnet/2026-04-28_1243099.json",
+      "tickers/9984/raw/filings/tdnet/2025-08-29_1189288.json",
+      "tickers/9984/raw/filings/tdnet/2025-07-30_1182925.json",
+      "tickers/9984/raw/filings/tdnet/2025-08-07_1180016.json",
+      "tickers/9984/raw/filings/tdnet/2026-02-12_1223616.json",
+      "tickers/9984/raw/filings/tdnet/2025-09-11_1191287.json",
+      "tickers/9984/raw/filings/tdnet/2026-03-30_1235258.json",
+      "tickers/9984/raw/filings/tdnet/2026-05-25_1255184.json",
+      "tickers/9984/raw/filings/tdnet/2025-11-11_1203479.json",
+      "tickers/9984/raw/filings/tdnet/2025-11-11_1203480.json",
+      "tickers/9984/raw/filings/tdnet/2025-07-07_1166703.json",
+      "tickers/9984/raw/filings/tdnet/2025-10-23_1197402.json",
+      "tickers/9984/raw/filings/tdnet/2025-06-27_1164520.json",
+      "tickers/9984/raw/filings/tdnet/2025-10-08_1195030.json",
+      "tickers/9984/raw/filings/tdnet/2025-06-30_1165328.json"
+    ],
+    "press_releases": [
+      "tickers/9984/raw/press_releases/.gitkeep"
+    ]
+  }
+}

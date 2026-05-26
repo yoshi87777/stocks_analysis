@@ -1,0 +1,14 @@
+{
+  "fetched_at": "2026-05-26T14:50:33+09:00",
+  "fetcher": "scripts.fetchers.tdnet",
+  "fetcher_version": "0.1.0",
+  "source_url": "https://webapi.yanoshin.jp/rd.php?https://www.release.tdnet.info/inbs/140120251125508321.pdf",
+  "params": {
+    "ticker": "6758",
+    "id": "1208643",
+    "title": "新株予約権を用いたストック・オプションの行使価額等確定に関するお知らせ"
+  },
+  "sha256": "1b17684fcdae4d1af1758178053ae45faa953d3c57d6faf9696371f75eec7744",
+  "bytes": 394,
+  "notes": ""
+}

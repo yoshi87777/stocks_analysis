@@ -1,0 +1,14 @@
+{
+  "fetched_at": "2026-05-26T14:50:46+09:00",
+  "fetcher": "scripts.fetchers.tdnet",
+  "fetcher_version": "0.1.0",
+  "source_url": "https://webapi.yanoshin.jp/rd.php?https://www.release.tdnet.info/inbs/140120260203546185.pdf",
+  "params": {
+    "ticker": "7261",
+    "id": "1221960",
+    "title": "2026年３月期 第3四半期決算短信〔日本基準〕(連結)"
+  },
+  "sha256": "7a03f7304d0d889df79f9208787fdee452780f7852b1d322ca6188f7d67d73a8",
+  "bytes": 345,
+  "notes": ""
+}

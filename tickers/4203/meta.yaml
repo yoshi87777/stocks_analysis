@@ -1,0 +1,26 @@
+code: "4203"
+name: "住友ベークライト"
+exchange: TSE
+market: JP
+currency: JPY
+timezone: Asia/Tokyo
+fiscal_year_end: "03-31"
+asset_class: EQUITY
+sector: "化学"
+sub_sector: "機能性樹脂 / 半導体封止材"
+industry: "Specialty Chemicals / Engineering Plastics"
+peers:
+  - "4004"  # レゾナックHD
+  - "4202"  # ダイセル
+  - "4061"  # デンカ
+  - "4204"  # 積水化学工業
+  - "4045"  # 東亞合成
+tags: ["chemicals", "semicon_packaging", "engineering_plastics"]
+data_sources:
+  prices: yfinance
+  filings: edinet
+  disclosures: tdnet
+  news: google_news_rss
+price_adjustment: split_and_dividend_adjusted
+irurl: "https://www.sumibe.co.jp/ir/"
+edinet_code: ""

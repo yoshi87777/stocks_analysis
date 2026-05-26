@@ -1,0 +1,14 @@
+{
+  "fetched_at": "2026-05-26T14:50:35+09:00",
+  "fetcher": "scripts.fetchers.tdnet",
+  "fetcher_version": "0.1.0",
+  "source_url": "https://webapi.yanoshin.jp/rd.php?https://www.release.tdnet.info/inbs/140120250902552328.pdf",
+  "params": {
+    "ticker": "6758",
+    "id": "1190233",
+    "title": "金融事業のパーシャル・スピンオフの実行に関する決議のお知らせ（子会社株式の現物配当及び子会社の異動）"
+  },
+  "sha256": "93ebe241fb26727862edc43e3981060931db124f4e5e4a4cc9b828eb0cdd3125",
+  "bytes": 439,
+  "notes": ""
+}

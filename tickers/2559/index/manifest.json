@@ -1,0 +1,198 @@
+{
+  "ticker": "2559",
+  "updated_at": "2026-05-26T14:54:53+09:00",
+  "entries": [
+    {
+      "path": "tickers/2559/raw/transcripts/.gitkeep",
+      "doc_type": "transcripts",
+      "title": ".gitkeep",
+      "pub_date": "",
+      "topics": [
+        "transcripts"
+      ],
+      "fetched_at": "",
+      "source_url": ""
+    },
+    {
+      "path": "tickers/2559/raw/ir/.gitkeep",
+      "doc_type": "ir",
+      "title": ".gitkeep",
+      "pub_date": "",
+      "topics": [
+        "ir"
+      ],
+      "fetched_at": "",
+      "source_url": ""
+    },
+    {
+      "path": "tickers/2559/raw/news/.gitkeep",
+      "doc_type": "news",
+      "title": ".gitkeep",
+      "pub_date": "",
+      "topics": [
+        "news"
+      ],
+      "fetched_at": "",
+      "source_url": ""
+    },
+    {
+      "path": "tickers/2559/raw/news/2026-05-12/ITmedia_ふるさと納税_仲介サイトへの支払い1379億円_総務省が実態調査_手数料引き下げを要請_-_ITmedia_d630d0ce.md",
+      "doc_type": "news",
+      "title": "ITmedia_ふるさと納税_仲介サイトへの支払い1379億円_総務省が実態調査_手数料引き下げを要請_-_ITmedia_d630d0ce",
+      "pub_date": "",
+      "topics": [
+        "news"
+      ],
+      "fetched_at": "2026-05-26T14:46:53+09:00",
+      "source_url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE53ZTBYSzM3c2xLNDhxanl2Qjl6RzdRbjRKVGNPaWJTVHh3MUVUNEVpRVlrQndpalRhZm41cGtLaTZjWTNDakZ5S0x5RTVEcC1ya3dMRU45bHc1enNtVmx0TEFYZXNWUEtFVm9BRA?oc=5"
+    },
+    {
+      "path": "tickers/2559/raw/news/2026-05-24/storyweb_jp_40代の旅のかたちについて考えてみた_ホテルインディゴ軽井沢_別荘で過ごすような究極のリトリート体験_前編_-_stor_4041c407.md",
+      "doc_type": "news",
+      "title": "storyweb_jp_40代の旅のかたちについて考えてみた_ホテルインディゴ軽井沢_別荘で過ごすような究極のリトリート体験_前編_-_stor_4041c407",
+      "pub_date": "",
+      "topics": [
+        "news"
+      ],
+      "fetched_at": "2026-05-26T14:46:53+09:00",
+      "source_url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE4zZWQyRFlZSVN3OU41WXpUTVJWdS1NUk5qYnlONFFZWVkyZllwVGx6RUMwODlWZVQyd0Y5WktLNERjUnpGdkk5YjZaMFFrdXkxWXo3eg?oc=5"
+    },
+    {
+      "path": "tickers/2559/raw/news/2026-05-13/Moomoo_EPSN_イプシロンエナジー_1Q増収営業増益_売上高58_増2559万ドル_営業益51_増1080万ドル_EPS0_0_31ef5c7d.md",
+      "doc_type": "news",
+      "title": "Moomoo_EPSN_イプシロンエナジー_1Q増収営業増益_売上高58_増2559万ドル_営業益51_増1080万ドル_EPS0_0_31ef5c7d",
+      "pub_date": "",
+      "topics": [
+        "news"
+      ],
+      "fetched_at": "2026-05-26T14:46:53+09:00",
+      "source_url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5za1RoQ2Jnb0hMUjhZbXJmdURZNUNmUHJoQU5FTnFORjJ6ODZaRnVzSko3dV8wQkItRFhISk9YeHlJTG1WUkwxUG1RSUxwS1FBSENR?oc=5"
+    },
+    {
+      "path": "tickers/2559/raw/filings/.gitkeep",
+      "doc_type": "filings",
+      "title": ".gitkeep",
+      "pub_date": "",
+      "topics": [
+        "filings"
+      ],
+      "fetched_at": "",
+      "source_url": ""
+    },
+    {
+      "path": "tickers/2559/raw/filings/tdnet/2025-06-04_1160034.json",
+      "doc_type": "filings",
+      "title": "2025-06-04_1160034",
+      "pub_date": "2025-06-04",
+      "topics": [
+        "filings"
+      ],
+      "fetched_at": "2026-05-26T14:50:28+09:00",
+      "source_url": "https://webapi.yanoshin.jp/rd.php?https://www.release.tdnet.info/inbs/140120250604580722.pdf"
+    },
+    {
+      "path": "tickers/2559/raw/filings/tdnet/2025-07-14_1167916.json",
+      "doc_type": "filings",
+      "title": "2025-07-14_1167916",
+      "pub_date": "2025-07-14",
+      "topics": [
+        "filings"
+      ],
+      "fetched_at": "2026-05-26T14:50:28+09:00",
+      "source_url": "https://webapi.yanoshin.jp/rd.php?https://www.release.tdnet.info/inbs/140120250714513477.pdf"
+    },
+    {
+      "path": "tickers/2559/raw/filings/tdnet/2025-12-08_1210547.json",
+      "doc_type": "filings",
+      "title": "2025-12-08_1210547",
+      "pub_date": "2025-12-08",
+      "topics": [
+        "filings"
+      ],
+      "fetched_at": "2026-05-26T14:50:28+09:00",
+      "source_url": "https://webapi.yanoshin.jp/rd.php?https://www.release.tdnet.info/inbs/140120251208516345.pdf"
+    },
+    {
+      "path": "tickers/2559/raw/filings/tdnet/2025-06-09_1160609.json",
+      "doc_type": "filings",
+      "title": "2025-06-09_1160609",
+      "pub_date": "2025-06-09",
+      "topics": [
+        "filings"
+      ],
+      "fetched_at": "2026-05-26T14:50:28+09:00",
+      "source_url": "https://webapi.yanoshin.jp/rd.php?https://www.release.tdnet.info/inbs/140120250609585141.pdf"
+    },
+    {
+      "path": "tickers/2559/raw/filings/tdnet/2025-12-04_1210074.json",
+      "doc_type": "filings",
+      "title": "2025-12-04_1210074",
+      "pub_date": "2025-12-04",
+      "topics": [
+        "filings"
+      ],
+      "fetched_at": "2026-05-26T14:50:28+09:00",
+      "source_url": "https://webapi.yanoshin.jp/rd.php?https://www.release.tdnet.info/inbs/140120251204514591.pdf"
+    },
+    {
+      "path": "tickers/2559/raw/filings/tdnet/2026-01-16_1216270.json",
+      "doc_type": "filings",
+      "title": "2026-01-16_1216270",
+      "pub_date": "2026-01-16",
+      "topics": [
+        "filings"
+      ],
+      "fetched_at": "2026-05-26T14:50:28+09:00",
+      "source_url": "https://webapi.yanoshin.jp/rd.php?https://www.release.tdnet.info/inbs/140120260116534832.pdf"
+    },
+    {
+      "path": "tickers/2559/raw/filings/tdnet/2025-12-26_1213620.json",
+      "doc_type": "filings",
+      "title": "2025-12-26_1213620",
+      "pub_date": "2025-12-26",
+      "topics": [
+        "filings"
+      ],
+      "fetched_at": "2026-05-26T14:50:28+09:00",
+      "source_url": "https://webapi.yanoshin.jp/rd.php?https://www.release.tdnet.info/inbs/140120251226527420.pdf"
+    },
+    {
+      "path": "tickers/2559/raw/press_releases/.gitkeep",
+      "doc_type": "press_releases",
+      "title": ".gitkeep",
+      "pub_date": "",
+      "topics": [
+        "press_releases"
+      ],
+      "fetched_at": "",
+      "source_url": ""
+    }
+  ],
+  "topics": {
+    "transcripts": [
+      "tickers/2559/raw/transcripts/.gitkeep"
+    ],
+    "ir": [
+      "tickers/2559/raw/ir/.gitkeep"
+    ],
+    "news": [
+      "tickers/2559/raw/news/.gitkeep",
+      "tickers/2559/raw/news/2026-05-12/ITmedia_ふるさと納税_仲介サイトへの支払い1379億円_総務省が実態調査_手数料引き下げを要請_-_ITmedia_d630d0ce.md",
+      "tickers/2559/raw/news/2026-05-24/storyweb_jp_40代の旅のかたちについて考えてみた_ホテルインディゴ軽井沢_別荘で過ごすような究極のリトリート体験_前編_-_stor_4041c407.md",
+      "tickers/2559/raw/news/2026-05-13/Moomoo_EPSN_イプシロンエナジー_1Q増収営業増益_売上高58_増2559万ドル_営業益51_増1080万ドル_EPS0_0_31ef5c7d.md"
+    ],
+    "filings": [
+      "tickers/2559/raw/filings/.gitkeep",
+      "tickers/2559/raw/filings/tdnet/2025-06-04_1160034.json",
+      "tickers/2559/raw/filings/tdnet/2025-07-14_1167916.json",
+      "tickers/2559/raw/filings/tdnet/2025-12-08_1210547.json",
+      "tickers/2559/raw/filings/tdnet/2025-06-09_1160609.json",
+      "tickers/2559/raw/filings/tdnet/2025-12-04_1210074.json",
+      "tickers/2559/raw/filings/tdnet/2026-01-16_1216270.json",
+      "tickers/2559/raw/filings/tdnet/2025-12-26_1213620.json"
+    ],
+    "press_releases": [
+      "tickers/2559/raw/press_releases/.gitkeep"
+    ]
+  }
+}

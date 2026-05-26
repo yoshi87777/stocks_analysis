@@ -1,0 +1,14 @@
+{
+  "fetched_at": "2026-05-26T14:50:35+09:00",
+  "fetcher": "scripts.fetchers.tdnet",
+  "fetcher_version": "0.1.0",
+  "source_url": "https://webapi.yanoshin.jp/rd.php?https://www.release.tdnet.info/inbs/140120250903552660.pdf",
+  "params": {
+    "ticker": "6758",
+    "id": "1190788",
+    "title": "ソニーフィナンシャルグループ株式会社に対する東京証券取引所からの上場承認に関するお知らせ"
+  },
+  "sha256": "d412ee305e1408443ae4186d2b6a0fe3517448671fec8457715831a8dc506364",
+  "bytes": 421,
+  "notes": ""
+}

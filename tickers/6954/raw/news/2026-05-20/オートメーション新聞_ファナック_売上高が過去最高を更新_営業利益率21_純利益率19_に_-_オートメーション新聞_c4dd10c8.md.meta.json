@@ -1,0 +1,14 @@
+{
+  "fetched_at": "2026-05-26T14:47:12+09:00",
+  "fetcher": "scripts.fetchers.news",
+  "fetcher_version": "0.1.0",
+  "source_url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5WMW9lNmcwZy1XS0Vpa0xkZXFlTUFwN2k1NVVWOUNTN1ItUnBuMkkydkRyczZsZk0wLWtLZnhUdVRaMW9MbnI3U0hLenQ4NVc0cmN5Nk02NFFaUQ?oc=5",
+  "params": {
+    "ticker": "6954",
+    "query": "\"ファナック\" OR \"6954\"",
+    "max_age_days": 30
+  },
+  "sha256": "53e2dea95923fd1b61b3d2b6f80f43c879b4087c7ede3500a333c0a7e1433c11",
+  "bytes": 753,
+  "notes": ""
+}

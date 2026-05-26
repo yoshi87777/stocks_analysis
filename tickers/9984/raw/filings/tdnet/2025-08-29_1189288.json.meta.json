@@ -1,0 +1,14 @@
+{
+  "fetched_at": "2026-05-26T14:50:48+09:00",
+  "fetcher": "scripts.fetchers.tdnet",
+  "fetcher_version": "0.1.0",
+  "source_url": "https://webapi.yanoshin.jp/rd.php?https://www.release.tdnet.info/inbs/140120250828549184.pdf",
+  "params": {
+    "ticker": "9984",
+    "id": "1189288",
+    "title": "国内ハイブリッド社債（利払繰延条項付）の条件決定に関するお知らせ"
+  },
+  "sha256": "f3417d3425e5413c79db2ca6d334b0a29b6ad920c181a530ddb3050e463a96b6",
+  "bytes": 394,
+  "notes": ""
+}

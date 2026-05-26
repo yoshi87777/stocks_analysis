@@ -1,0 +1,14 @@
+{
+  "fetched_at": "2026-05-26T14:47:09+09:00",
+  "fetcher": "scripts.fetchers.news",
+  "fetcher_version": "0.1.0",
+  "source_url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9CTmZmcFB2alBfeGhkNmxHbGFrVjJlUHIwZEp3bzhLcFRFRkZhWDdBTkQ3bEp3SXVFNEJ1b3NkN3kzaU90VEVWempyQThJeGFJZXpObVJtbEtlQ2JpWmx1dlRxTHZpcGVSTGhPZHJBY05Sb0tINi1oQjQ3RE5YQQ?oc=5",
+  "params": {
+    "ticker": "1306",
+    "query": "\"NEXT FUNDS TOPIX連動型上場投信\" OR \"1306\"",
+    "max_age_days": 30
+  },
+  "sha256": "682abd1ae7d3b0703ea401b2954ddb330e78873fc332a74ad174ef812c375682",
+  "bytes": 646,
+  "notes": ""
+}

@@ -1,0 +1,14 @@
+{
+  "fetched_at": "2026-05-26T14:50:33+09:00",
+  "fetcher": "scripts.fetchers.tdnet",
+  "fetcher_version": "0.1.0",
+  "source_url": "https://webapi.yanoshin.jp/rd.php?https://www.release.tdnet.info/inbs/140120251114503175.pdf",
+  "params": {
+    "ticker": "6758",
+    "id": "1207387",
+    "title": "譲渡制限付株式ユニット（RSU）の権利確定に伴う自己株式処分に関するお知らせ"
+  },
+  "sha256": "2c866b57c13ed1d3739fa4c7a34af5fa97aa3be4dd0b522e6d7fee1b300b6742",
+  "bytes": 397,
+  "notes": ""
+}

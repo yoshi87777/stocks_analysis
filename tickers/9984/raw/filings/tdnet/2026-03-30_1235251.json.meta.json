@@ -1,0 +1,14 @@
+{
+  "fetched_at": "2026-05-26T14:50:46+09:00",
+  "fetcher": "scripts.fetchers.tdnet",
+  "fetcher_version": "0.1.0",
+  "source_url": "https://webapi.yanoshin.jp/rd.php?https://www.release.tdnet.info/inbs/140120260329592119.pdf",
+  "params": {
+    "ticker": "9984",
+    "id": "1235251",
+    "title": "PayPay株式会社による米国預託株式の米国内での新規公開の完了、および引受人に付与された米国預託株式の追加購入オプションの全部行使に関するお知らせ"
+  },
+  "sha256": "15ff25410c07967913076c6d938210f90d27db6e21a9f789d6f38d1ccf1e360c",
+  "bytes": 508,
+  "notes": ""
+}

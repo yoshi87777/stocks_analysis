@@ -1,0 +1,24 @@
+code: "1306"
+name: "NEXT FUNDS TOPIX連動型上場投信"
+exchange: TSE
+market: JP
+currency: JPY
+timezone: Asia/Tokyo
+fiscal_year_end: "07-10"
+asset_class: ETF
+sector: "指数連動"
+sub_sector: "TOPIX (JP)"
+industry: "ETF / Index Fund"
+peers:
+  - "1305"  # iShares Core TOPIX
+  - "1308"  # 上場インデックスファンドTOPIX
+  - "1475"  # iShares Core TOPIX
+tags: ["index", "topix", "broad_jp"]
+data_sources:
+  prices: yfinance
+  filings: edinet
+  disclosures: tdnet
+  news: google_news_rss
+price_adjustment: split_and_dividend_adjusted
+irurl: "https://nextfunds.jp/lineup/1306/"
+edinet_code: ""

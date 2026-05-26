@@ -1,0 +1,26 @@
+code: "6981"
+name: "村田製作所"
+exchange: TSE
+market: JP
+currency: JPY
+timezone: Asia/Tokyo
+fiscal_year_end: "03-31"
+asset_class: EQUITY
+sector: "電気機器"
+sub_sector: "電子部品 / MLCC / 高周波"
+industry: "Electronic Components (passive)"
+peers:
+  - "6770"  # アルプスアルパイン
+  - "6976"  # 太陽誘電
+  - "6779"  # 日本電子
+  - "6963"  # ローム
+  - "6701"  # NEC
+tags: ["passive_components", "mlcc", "smartphone_proxy", "ev_proxy"]
+data_sources:
+  prices: yfinance
+  filings: edinet
+  disclosures: tdnet
+  news: google_news_rss
+price_adjustment: split_and_dividend_adjusted
+irurl: "https://corporate.murata.com/ja-jp/ir"
+edinet_code: ""

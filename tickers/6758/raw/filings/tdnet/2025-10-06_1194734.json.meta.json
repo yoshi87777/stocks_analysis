@@ -1,0 +1,14 @@
+{
+  "fetched_at": "2026-05-26T14:50:34+09:00",
+  "fetcher": "scripts.fetchers.tdnet",
+  "fetcher_version": "0.1.0",
+  "source_url": "https://webapi.yanoshin.jp/rd.php?https://www.release.tdnet.info/inbs/140120251006568679.pdf",
+  "params": {
+    "ticker": "6758",
+    "id": "1194734",
+    "title": "金融事業のパーシャル・スピンオフに係る新株予約権の行使価額の調整に関するお知らせ"
+  },
+  "sha256": "c81f86ea89805026e58e2de6c114ca0eaeb180cbd8bf75af82f1cb0ebbb78e89",
+  "bytes": 409,
+  "notes": ""
+}

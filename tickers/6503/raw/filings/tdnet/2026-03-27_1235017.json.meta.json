@@ -1,0 +1,14 @@
+{
+  "fetched_at": "2026-05-26T14:50:32+09:00",
+  "fetcher": "scripts.fetchers.tdnet",
+  "fetcher_version": "0.1.0",
+  "source_url": "https://webapi.yanoshin.jp/rd.php?https://www.release.tdnet.info/inbs/140120260327591603.pdf",
+  "params": {
+    "ticker": "6503",
+    "id": "1235017",
+    "title": "三菱電機のパワーデバイス事業、ロームと東芝デバイス＆ストレージの半導体事業との事業・経営統合に関する協議開始に向けた基本合意書の締結に関するお知らせ"
+  },
+  "sha256": "674c063f29d09b9caf134df4b96c0a02c30761576b2a87e4fef7abbd72941d9c",
+  "bytes": 499,
+  "notes": ""
+}

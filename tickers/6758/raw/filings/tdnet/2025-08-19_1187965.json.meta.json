@@ -1,0 +1,14 @@
+{
+  "fetched_at": "2026-05-26T14:50:35+09:00",
+  "fetcher": "scripts.fetchers.tdnet",
+  "fetcher_version": "0.1.0",
+  "source_url": "https://webapi.yanoshin.jp/rd.php?https://www.release.tdnet.info/inbs/140120250819544266.pdf",
+  "params": {
+    "ticker": "6758",
+    "id": "1187965",
+    "title": "（訂正）「2025年度 第１四半期 連結業績概要（決算説明会資料）」の一部訂正について"
+  },
+  "sha256": "b5633d952950c4768ea68e13db364d5e2a62821eb9ee600f81c640785519492a",
+  "bytes": 406,
+  "notes": ""
+}

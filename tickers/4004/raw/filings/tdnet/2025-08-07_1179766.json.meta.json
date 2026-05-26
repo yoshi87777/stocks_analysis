@@ -1,0 +1,14 @@
+{
+  "fetched_at": "2026-05-26T14:50:26+09:00",
+  "fetcher": "scripts.fetchers.tdnet",
+  "fetcher_version": "0.1.0",
+  "source_url": "https://webapi.yanoshin.jp/rd.php?https://www.release.tdnet.info/inbs/140120250807534507.pdf",
+  "params": {
+    "ticker": "4004",
+    "id": "1179766",
+    "title": "上期連結業績予想と実績との差異に関するお知らせ"
+  },
+  "sha256": "cbb982e3a6b2c19270b8eb4aff142d421210dfaf38e7821fffa96d5859d0412f",
+  "bytes": 358,
+  "notes": ""
+}

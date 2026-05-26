@@ -1,0 +1,906 @@
+{
+  "ticker": "6981",
+  "updated_at": "2026-05-26T14:54:57+09:00",
+  "entries": [
+    {
+      "path": "tickers/6981/raw/transcripts/.gitkeep",
+      "doc_type": "transcripts",
+      "title": ".gitkeep",
+      "pub_date": "",
+      "topics": [
+        "transcripts"
+      ],
+      "fetched_at": "",
+      "source_url": ""
+    },
+    {
+      "path": "tickers/6981/raw/ir/.gitkeep",
+      "doc_type": "ir",
+      "title": ".gitkeep",
+      "pub_date": "",
+      "topics": [
+        "ir"
+      ],
+      "fetched_at": "",
+      "source_url": ""
+    },
+    {
+      "path": "tickers/6981/raw/news/.gitkeep",
+      "doc_type": "news",
+      "title": ".gitkeep",
+      "pub_date": "",
+      "topics": [
+        "news"
+      ],
+      "fetched_at": "",
+      "source_url": ""
+    },
+    {
+      "path": "tickers/6981/raw/news/2026-05-18/Yahoo_ニュース_村田製作所_八日市事業所に新生産棟_時事通信_-_Yahoo_ニュース_28967770.md",
+      "doc_type": "news",
+      "title": "Yahoo_ニュース_村田製作所_八日市事業所に新生産棟_時事通信_-_Yahoo_ニュース_28967770",
+      "pub_date": "",
+      "topics": [
+        "news"
+      ],
+      "fetched_at": "2026-05-26T14:47:13+09:00",
+      "source_url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1teUs1Q25VM3VnY2dMN1V3LWpNRThwT1hBN0w0cmFoVWZuM0JobHZTSWdORWlEUDhlbWNBeHJ4eXc3MXNMY3loYnRienBqNzF2VFF4Uk1ucEx4VnNYRjhROFpkWjl1RjJLTjNMNWtHWHl1UV91YjZNb0FzajZUYmc?oc=5"
+    },
+    {
+      "path": "tickers/6981/raw/news/2026-05-18/日本経済新聞_村田製作所_滋賀県で温度センサーの新生産棟_169億円投資_-_日本経済新聞_5387b413.md",
+      "doc_type": "news",
+      "title": "日本経済新聞_村田製作所_滋賀県で温度センサーの新生産棟_169億円投資_-_日本経済新聞_5387b413",
+      "pub_date": "",
+      "topics": [
+        "news"
+      ],
+      "fetched_at": "2026-05-26T14:47:13+09:00",
+      "source_url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBuWUdLblo5TldIelJqeDJYbGlDVkNhNXNLd2pYRXFEbmx2ZFV4Q0ZaY2VvbUtnWmVGbDIydXp0X0ZEdjBISHltbkdmSWNBSVN2Sm5EUWJmenA4ZW0tSTJ2YVQ4WjRGVDloUUhJMQ?oc=5"
+    },
+    {
+      "path": "tickers/6981/raw/news/2026-05-20/Yahoo_ファイナンス_村田製作所_丸三が目標株価引き上げ_潮目が変わった_DZH_個別株情報_時事通信_-_Yahoo_ファイナンス_91835f89.md",
+      "doc_type": "news",
+      "title": "Yahoo_ファイナンス_村田製作所_丸三が目標株価引き上げ_潮目が変わった_DZH_個別株情報_時事通信_-_Yahoo_ファイナンス_91835f89",
+      "pub_date": "",
+      "topics": [
+        "news"
+      ],
+      "fetched_at": "2026-05-26T14:47:13+09:00",
+      "source_url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNSVhfQXJEZXJXY0V3ektMWF9fSnpXNnJtM3p2ZjVzS2xKTXNRNlhDUGRHM1psMnF5X2s0X3hicEh6R3FNZDBlZFFvT1lQTE1CWnNJdTBCeG94S2ptTWJPdG9QUkhJOTk0T25kdjMzN0FaWWNNOGVnWmxkSG1fRndyS0pqelhFcVU?oc=5"
+    },
+    {
+      "path": "tickers/6981/raw/news/2026-05-20/EE_Times_Japan_村田製作所_滋賀にサーミスターの新生産棟_169億円投資_2028年8月に竣工予定_-_EE_Times_Japan_102887db.md",
+      "doc_type": "news",
+      "title": "EE_Times_Japan_村田製作所_滋賀にサーミスターの新生産棟_169億円投資_2028年8月に竣工予定_-_EE_Times_Japan_102887db",
+      "pub_date": "",
+      "topics": [
+        "news"
+      ],
+      "fetched_at": "2026-05-26T14:47:13+09:00",
+      "source_url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5vQnNvcDFzT2wtTDNPXzZlVlVNNThZVGFJNXUwNWxDUzROZjcwMGZSWWUxRmdnVkdVRkU4dnZuXzNwVEQ2WXpsM3NQVjN5R3pSTE4wS01yWjh6WU11RG9kQkkwdU1HblZhY1I0SGZpaw?oc=5"
+    },
+    {
+      "path": "tickers/6981/raw/news/2026-05-20/Yahoo_ニュース_決算で_増益率アップ_村田製作所_上方修正_F_LCに注目_日経平均続落_今日の注目株_日本株市場見通し_デイリーZAi_67c738a9.md",
+      "doc_type": "news",
+      "title": "Yahoo_ニュース_決算で_増益率アップ_村田製作所_上方修正_F_LCに注目_日経平均続落_今日の注目株_日本株市場見通し_デイリーZAi_67c738a9",
+      "pub_date": "",
+      "topics": [
+        "news"
+      ],
+      "fetched_at": "2026-05-26T14:47:13+09:00",
+      "source_url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9wZ3BGQndMVXhLUl9BS2p2T013VDAwUlhkQmxFZW1FbUc1QWFFVGNaTUJSVmRkZ0FvS3Jha0x1bFhGdWRXalc2ZVZoZmhHOENpaGZ5cFN3eVpTVG9acWZ3TnktdV9LMldRb19ZMTEwd0hXNTE1Ym9YZ3VIQlIwVDg?oc=5"
+    },
+    {
+      "path": "tickers/6981/raw/news/2026-05-20/korit_jp_日本の大手電子部品メーカー_村田製作所_協業する韓国ディープテックスタートアップを募集_-_korit_jp_37c0828c.md",
+      "doc_type": "news",
+      "title": "korit_jp_日本の大手電子部品メーカー_村田製作所_協業する韓国ディープテックスタートアップを募集_-_korit_jp_37c0828c",
+      "pub_date": "",
+      "topics": [
+        "news"
+      ],
+      "fetched_at": "2026-05-26T14:47:13+09:00",
+      "source_url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOQW8tLWFyaC1OVVZDVGFfelJ1N085YWNfYlJCYlM3SXpHOHl6MDRaSGN4eGEycGdhcl82RUp1cXhSd3EwVHBNTzRFQlZ6MlhnR1dOcXkzWWVxT0ZNS3BMbDFORG1sUmdlbVpBVHYzX3NhOHNIN1d4UnpSUDNtaW9HcVBPNDlzS2h3X1hqRmV1aDJud1pR?oc=5"
+    },
+    {
+      "path": "tickers/6981/raw/news/2026-05-21/日本経済新聞_村田製作所_6981_コーポレート_ガバナンスに関する報告書_2026_05_21_2026年5月21日_適時開示_日経_76b29a45.md",
+      "doc_type": "news",
+      "title": "日本経済新聞_村田製作所_6981_コーポレート_ガバナンスに関する報告書_2026_05_21_2026年5月21日_適時開示_日経_76b29a45",
+      "pub_date": "",
+      "topics": [
+        "news"
+      ],
+      "fetched_at": "2026-05-26T14:47:13+09:00",
+      "source_url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBhT0h5RnAwTWUxQllqVlAxWnplMmNPYlBoOEhUX0ZjTkQwT2t2Y3BHQkNCdU8zTFhybEZjLUVvV092RzZhcF9uQkJ2MEFQMUR4NHJtbE51S2JYVmNiaUJ4LUptMXFMeHQ2U1E?oc=5"
+    },
+    {
+      "path": "tickers/6981/raw/news/2026-05-21/レスポンス_Response_jp_村田製作所_滋賀県八日市事業所に新生産棟を着工_サーミスタ需要増に対応_-_レスポンス_Response_jp_d9b9631f.md",
+      "doc_type": "news",
+      "title": "レスポンス_Response_jp_村田製作所_滋賀県八日市事業所に新生産棟を着工_サーミスタ需要増に対応_-_レスポンス_Response_jp_d9b9631f",
+      "pub_date": "",
+      "topics": [
+        "news"
+      ],
+      "fetched_at": "2026-05-26T14:47:13+09:00",
+      "source_url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9YRFRTbGZRU0JJazRoQjh2SFV0VDBMQ0tVenN4VVZKNnRZM04wd3otWTVTcnRVQTBKQlgyX1pPVGhLQTFXM3ZSYjlKazQ2bmpjc0lTc2wzU3l1MUVnWmdj?oc=5"
+    },
+    {
+      "path": "tickers/6981/raw/news/2026-05-21/Investing_com_-_FX_株式市場_ファイナンス_金融ニュース_村田製作所_AI_データセンター向け売上高を前年比85_90_増の計画_執筆_-_Investing_com_-_FX__f59af5b3.md",
+      "doc_type": "news",
+      "title": "Investing_com_-_FX_株式市場_ファイナンス_金融ニュース_村田製作所_AI_データセンター向け売上高を前年比85_90_増の計画_執筆_-_Investing_com_-_FX__f59af5b3",
+      "pub_date": "",
+      "topics": [
+        "news"
+      ],
+      "fetched_at": "2026-05-26T14:47:13+09:00",
+      "source_url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5NeTJpZVd2dmZLalc0MHpnOEdyVTd5OHFjOEYwMThON3FDYWd0eEc2TkRGNEg1bkpiRlp0YTNUMDcwWUxOa091dFJha1N1N2x4cVZEMExJaVItc0JlN2lkbklobFB5cFRRZWt0TnlQTi0?oc=5"
+    },
+    {
+      "path": "tickers/6981/raw/news/2026-05-21/日本経済新聞_村田製作所_増収増益_-_日本経済新聞_4cd96f0b.md",
+      "doc_type": "news",
+      "title": "日本経済新聞_村田製作所_増収増益_-_日本経済新聞_4cd96f0b",
+      "pub_date": "",
+      "topics": [
+        "news"
+      ],
+      "fetched_at": "2026-05-26T14:47:13+09:00",
+      "source_url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPVmtSMDBtSEZGc2RVZl9NM0U5UVAzc21NeVl0dmFqUHk5THlPdmpTa2ZYU0swN2JCNFAzaXd5OTFiR0diSURBbGlYc2RITDhvdkxsNFNxQWdoeUxYLVVZc0NQYXhZd01DQ3FXaElPZk9tUGtiRHNkbHdnTzNaejM3M0dJOHA1LTdiZFN5aUV1SmdqbXAwUTZzZjgwOXpBSUNHdGJwVmd1QTI?oc=5"
+    },
+    {
+      "path": "tickers/6981/raw/news/2026-05-26/レスポンス_Response_jp_村田製作所_人事情報_2026年4月1日付_-_レスポンス_Response_jp_ce11b8d9.md",
+      "doc_type": "news",
+      "title": "レスポンス_Response_jp_村田製作所_人事情報_2026年4月1日付_-_レスポンス_Response_jp_ce11b8d9",
+      "pub_date": "",
+      "topics": [
+        "news"
+      ],
+      "fetched_at": "2026-05-26T14:47:13+09:00",
+      "source_url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1hMVliS1FNUm5XM1pOZFVyXzF2WDhvazBXX080WFlTcEJNd0dNblppSmNNaHpkRkhjV0ZsVVdfSTJCanBCbjBDdlhyUDBjeHBSZDRqalh2M3doOGhtVm1Z?oc=5"
+    },
+    {
+      "path": "tickers/6981/raw/news/2026-04-28/INTERNET_Watch_村田製作所_不正アクセスにより最大約8_8万件の個人情報が漏えいのおそれ_-_INTERNET_Watch_c56b7642.md",
+      "doc_type": "news",
+      "title": "INTERNET_Watch_村田製作所_不正アクセスにより最大約8_8万件の個人情報が漏えいのおそれ_-_INTERNET_Watch_c56b7642",
+      "pub_date": "",
+      "topics": [
+        "news"
+      ],
+      "fetched_at": "2026-05-26T14:47:13+09:00",
+      "source_url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE11ZGp2NWFLaThKODRFWGZVR1NuRDdPbzRqMmdfUERxS3JNNFFiTnNTQ2NzanJ5RDJ2a1phVzhBXy1rMl9PQnpjV29yaGtqWGhPMjlIaGtCZkQ2akE2bzZndGxhRDkzeWtObnZN?oc=5"
+    },
+    {
+      "path": "tickers/6981/raw/news/2026-04-29/Reuters_村田製_データセンター向け伸長で今期純利益25_増_5円増配_-_Reuters_a3be75fd.md",
+      "doc_type": "news",
+      "title": "Reuters_村田製_データセンター向け伸長で今期純利益25_増_5円増配_-_Reuters_a3be75fd",
+      "pub_date": "",
+      "topics": [
+        "news"
+      ],
+      "fetched_at": "2026-05-26T14:47:13+09:00",
+      "source_url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNWW96UGZjRWFoeVV3T1ZCTTMzYVJTWXFSaHg0RTdSbDJEczVlQmhzcWtBQ1VQamFOWE5rSDFiUjJyaGRDZzVFc2lFSGZEWGNxTDNncV8xOHI0SjgxT2pGekVza2ZkbUI0c29mMU4tc0FZRXBsb1BsSTZFWWRWb3VpbDhtbUR0MHRNMkNR?oc=5"
+    },
+    {
+      "path": "tickers/6981/raw/news/2026-04-27/日本経済新聞_村田製作所_不正アクセスでデータ流出8_8万件の可能性_顧客情報も_-_日本経済新聞_12636e94.md",
+      "doc_type": "news",
+      "title": "日本経済新聞_村田製作所_不正アクセスでデータ流出8_8万件の可能性_顧客情報も_-_日本経済新聞_12636e94",
+      "pub_date": "",
+      "topics": [
+        "news"
+      ],
+      "fetched_at": "2026-05-26T14:47:13+09:00",
+      "source_url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBJVzlvUUZwUzhYcVk1OEt5QzVGWkJuWXFydkdtMC1BNmZudm52SF9sOGtpZEdQdjVPZFA5emdLZHhKcUZXZE1GRjlVQ3ROc0llR1l2NjRadkFiYUtoUDNnaWZYUW1FNm1UOXdaNQ?oc=5"
+    },
+    {
+      "path": "tickers/6981/raw/news/2026-04-27/朝日新聞_村田製作所_不正アクセスでデータ約9万件流出の可能性_病歴情報も_-_朝日新聞_31484566.md",
+      "doc_type": "news",
+      "title": "朝日新聞_村田製作所_不正アクセスでデータ約9万件流出の可能性_病歴情報も_-_朝日新聞_31484566",
+      "pub_date": "",
+      "topics": [
+        "news"
+      ],
+      "fetched_at": "2026-05-26T14:47:13+09:00",
+      "source_url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9JdTNrR3gxZktWOURSOXN3dTU1LUxyZ3VySmdBRnU1ZmROUFZHbU8wT3AtTnh0Qk4xV012UGdKdTJBZjNRV1lIYndXbDU2THROU1JQZ2dMZTFFdDlqbHlVRTk4QUg1WDQ?oc=5"
+    },
+    {
+      "path": "tickers/6981/raw/news/2026-05-04/東京_大阪_都心上空ヘリコプター遊覧飛行_村田製作所_2026年3月期決算を発表_株価が最高値を更新して時価総額が１０兆円を突破_京都企業で_任天堂_を抜いてＮｏ_19914bef.md",
+      "doc_type": "news",
+      "title": "東京_大阪_都心上空ヘリコプター遊覧飛行_村田製作所_2026年3月期決算を発表_株価が最高値を更新して時価総額が１０兆円を突破_京都企業で_任天堂_を抜いてＮｏ_19914bef",
+      "pub_date": "",
+      "topics": [
+        "news"
+      ],
+      "fetched_at": "2026-05-26T14:47:13+09:00",
+      "source_url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9wZ3RwZFppend6U3FfODkxZGpoSk16aDA1NTB3bmdZS3pwU2V1ZnMtYlRyV2NaSWh1aUxwZmJBVGM4Yk82OThxNzFKc1JuNEpObXA3VzIzZ05zNXJQNXB6MS1Iak9XZkJYMllJYzVMSE5OMkk?oc=5"
+    },
+    {
+      "path": "tickers/6981/raw/news/2026-05-05/Murata_Manufacturing_Co_Ltd_ムラタのロボット_メディア_ブランド_村田製作所_-_Murata_Manufacturing_Co_Ltd_8482b5ca.md",
+      "doc_type": "news",
+      "title": "Murata_Manufacturing_Co_Ltd_ムラタのロボット_メディア_ブランド_村田製作所_-_Murata_Manufacturing_Co_Ltd_8482b5ca",
+      "pub_date": "",
+      "topics": [
+        "news"
+      ],
+      "fetched_at": "2026-05-26T14:47:13+09:00",
+      "source_url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQNzlmejRkbTE3dFFOYkhGckJuQ2J2akJlejFDaUZDX01jVmlsaDlOYVM1TGl2QkZLR0VMSDhsblk4WExFOUVidmFwRmQ4enczRGxFWnY4QkdZbGJKWUZZTm80RUNEdllhMGFXc29vLUoxUnVvU0I1dG9ndGZya1ZOSWs5VFBUYjNIV00tS2pjU0NaSEJH?oc=5"
+    },
+    {
+      "path": "tickers/6981/raw/news/2026-05-15/KSBニュース_岡山村田製作所のビオトープでホタル観賞会_6月6日_参加者募集_岡山_瀬戸内市_-_KSBニュース_88698caa.md",
+      "doc_type": "news",
+      "title": "KSBニュース_岡山村田製作所のビオトープでホタル観賞会_6月6日_参加者募集_岡山_瀬戸内市_-_KSBニュース_88698caa",
+      "pub_date": "",
+      "topics": [
+        "news"
+      ],
+      "fetched_at": "2026-05-26T14:47:13+09:00",
+      "source_url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1MWUpDdDBKY2pob2lYVUd1aGl4STVoSEFpMnhTWkZORHZRazUzTzhEZW1WMl9iUktOT2hNYTFXTlgtU0Ftd010eXNBZFAteXVT?oc=5"
+    },
+    {
+      "path": "tickers/6981/raw/news/2026-05-25/マネーポストWEB_後場の寄り付き概況_後場の日経平均は1804円高でスタート_フジクラや村田製作所などが上昇_-_マネーポストWEB_83ca24e6.md",
+      "doc_type": "news",
+      "title": "マネーポストWEB_後場の寄り付き概況_後場の日経平均は1804円高でスタート_フジクラや村田製作所などが上昇_-_マネーポストWEB_83ca24e6",
+      "pub_date": "",
+      "topics": [
+        "news"
+      ],
+      "fetched_at": "2026-05-26T14:47:13+09:00",
+      "source_url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE5lS1VxbGJTbVNGcTN0QU1qT2NZQThmNDNEMGgyV05iSThIcEhfWjhEaUFkTW9XSjdGNVJSTlpqYTQ5ekdYMUtF?oc=5"
+    },
+    {
+      "path": "tickers/6981/raw/news/2026-05-25/株探_材料_村田製作所---大幅続伸_MLCC関連銘柄が総じて人気化へ_-_株探_9ab47121.md",
+      "doc_type": "news",
+      "title": "株探_材料_村田製作所---大幅続伸_MLCC関連銘柄が総じて人気化へ_-_株探_9ab47121",
+      "pub_date": "",
+      "topics": [
+        "news"
+      ],
+      "fetched_at": "2026-05-26T14:47:13+09:00",
+      "source_url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9KYW9JaGhkWmJLbmRPMnpVODJ1SEkzTFVGWm9CaFRaMlE4ek1jdXFHd0ZoWXAtckhfSnZDaUdaM1ZyanowZ2xCT3NyRmhtMlpuQV9jc0RmeTlySE1oRFJTSg?oc=5"
+    },
+    {
+      "path": "tickers/6981/raw/news/2026-05-25/Yahoo_ファイナンス_株_村田製作所_6981_今の株価の理由は_値動きの背景をAIが解説_-_Yahoo_ファイナンス_21e514db.md",
+      "doc_type": "news",
+      "title": "Yahoo_ファイナンス_株_村田製作所_6981_今の株価の理由は_値動きの背景をAIが解説_-_Yahoo_ファイナンス_21e514db",
+      "pub_date": "",
+      "topics": [
+        "news"
+      ],
+      "fetched_at": "2026-05-26T14:47:13+09:00",
+      "source_url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9SRS1qWXhrSmhFQXhRWGxlbl9BMHhNd2sydVRUakZ0TVRKb19kY1UwQ0QzTzdfNmVLb2VucVhGa0ZtcXMtWEV0WUV4X3ZLRGVvMTBjOXFKZzlMcnZsTlpF?oc=5"
+    },
+    {
+      "path": "tickers/6981/raw/news/2026-05-25/Yahoo_ファイナンス_村田製作所---大幅続伸_MLCC関連銘柄が総じて人気化へ_フィスコ_-_Yahoo_ファイナンス_88c599d6.md",
+      "doc_type": "news",
+      "title": "Yahoo_ファイナンス_村田製作所---大幅続伸_MLCC関連銘柄が総じて人気化へ_フィスコ_-_Yahoo_ファイナンス_88c599d6",
+      "pub_date": "",
+      "topics": [
+        "news"
+      ],
+      "fetched_at": "2026-05-26T14:47:13+09:00",
+      "source_url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOUHZPN2ZvSmVFLTVoR0Z5eHlWemdadm84bGJFNFNfY19JVzZTVlZ6U2ZKT1NkY2hVMkp4UnNlWFZPVUhTazZuUDBYaktRQUJrR1FFM2hEMXByTlNtXy15d3FrQ3NLdk0zZlpBWFNLeFNBcFpLSENmQ2FvZk84a2hwYnNrNzlRd00?oc=5"
+    },
+    {
+      "path": "tickers/6981/raw/news/2026-05-25/finance_biggo_jp_日経平均_後場に1_800円超高の6万5_000円台を回復_フジクラや村田製作所が急伸_-_finance_biggo__8c7604c7.md",
+      "doc_type": "news",
+      "title": "finance_biggo_jp_日経平均_後場に1_800円超高の6万5_000円台を回復_フジクラや村田製作所が急伸_-_finance_biggo__8c7604c7",
+      "pub_date": "",
+      "topics": [
+        "news"
+      ],
+      "fetched_at": "2026-05-26T14:47:13+09:00",
+      "source_url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE15SXduNHRxTkFJWG1JNGRZZ2VzSWJ3MWg3clpIS29SXzRiRWptazhlQXZsUEk0anJMR05MMTY4Y3VYTTd1Q0ZyXzZlZi1ORXdrUjFHdEJOOTg5d1dvbHJJ?oc=5"
+    },
+    {
+      "path": "tickers/6981/raw/news/2026-05-25/note_時価総額わずか93億円_ニッカトー_5367_はなぜ村田製作所の_生命線_を握れるのか_99_の投資家が知らない_縁の下_7e38051d.md",
+      "doc_type": "news",
+      "title": "note_時価総額わずか93億円_ニッカトー_5367_はなぜ村田製作所の_生命線_を握れるのか_99_の投資家が知らない_縁の下_7e38051d",
+      "pub_date": "",
+      "topics": [
+        "news"
+      ],
+      "fetched_at": "2026-05-26T14:47:13+09:00",
+      "source_url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE0xRDdZZVRhUXpqWnBsX0lqTXBJQUhCdHlZSFVqcDl0eEZGMEJiYlZENGdnM2Q0ZV9DcHlISjF4aG5FUVp1ZTN2VnhwZTBuUkdWTm9NeDB4Vll6bms?oc=5"
+    },
+    {
+      "path": "tickers/6981/raw/news/2026-05-22/LOGISTICS_TODAY_村田製作所_八日市事業所に169億円の新生産棟_-_LOGISTICS_TODAY_15bb626b.md",
+      "doc_type": "news",
+      "title": "LOGISTICS_TODAY_村田製作所_八日市事業所に169億円の新生産棟_-_LOGISTICS_TODAY_15bb626b",
+      "pub_date": "",
+      "topics": [
+        "news"
+      ],
+      "fetched_at": "2026-05-26T14:47:13+09:00",
+      "source_url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTFBQY2xETHBDdllNdWtLTl90QVlmMDNnZHRVQm1aNVd6aDVVelF3aDd2MWVrM200NFBlYjZSOVdVOXNEbTNHd2JMSg?oc=5"
+    },
+    {
+      "path": "tickers/6981/raw/news/2026-05-22/東京_大阪_都心上空ヘリコプター遊覧飛行_村田製作所_生成_AIブームで世界シェアＮｏ１の_MLCC_積層セラミックコンデンサ_が活況_時価総額が一時１４兆円を突_5d349f80.md",
+      "doc_type": "news",
+      "title": "東京_大阪_都心上空ヘリコプター遊覧飛行_村田製作所_生成_AIブームで世界シェアＮｏ１の_MLCC_積層セラミックコンデンサ_が活況_時価総額が一時１４兆円を突_5d349f80",
+      "pub_date": "",
+      "topics": [
+        "news"
+      ],
+      "fetched_at": "2026-05-26T14:47:13+09:00",
+      "source_url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5fRThXOFc0cmxEZEc3TEVfUkwzRU5KQkltdlhIcEFXU3NheVV5Y3ZrajhVXzM3V0xpVktMRE1BVVVJc3VQczZNRm9sVnBRTmktSmNZQ1JOVGgwalNRd2lRWWh0TkFIaTQ0T2JBaTM0QVdZUUk?oc=5"
+    },
+    {
+      "path": "tickers/6981/raw/news/2026-05-22/日本経済新聞_村田製作所_6981_独立役員届出書_2026年5月22日_適時開示_日経会社情報DIGITAL_-_日本経済新聞_340f43ad.md",
+      "doc_type": "news",
+      "title": "日本経済新聞_村田製作所_6981_独立役員届出書_2026年5月22日_適時開示_日経会社情報DIGITAL_-_日本経済新聞_340f43ad",
+      "pub_date": "",
+      "topics": [
+        "news"
+      ],
+      "fetched_at": "2026-05-26T14:47:13+09:00",
+      "source_url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFB5ZENmTlpxTzcycVRuRTZGdnAwRUEyMUhBeWJqcU1YNk52MGxZUFMzdHM1TDE0UkEzR1pnSVo1TVlLbGpiT2x2OUV5bFF3UEpkZ1lZZk5naHBlOUNsaHlva2FrdlN0MUdtTVE?oc=5"
+    },
+    {
+      "path": "tickers/6981/raw/news/2026-05-13/日本経済新聞_村田製作所_社員の特許報奨10年で2_5倍_中韓に対抗で世界首位堅守_-_日本経済新聞_4ea120ed.md",
+      "doc_type": "news",
+      "title": "日本経済新聞_村田製作所_社員の特許報奨10年で2_5倍_中韓に対抗で世界首位堅守_-_日本経済新聞_4ea120ed",
+      "pub_date": "",
+      "topics": [
+        "news"
+      ],
+      "fetched_at": "2026-05-26T14:47:13+09:00",
+      "source_url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE83NHB1Ymlxd3BoN2hxNFAwM0pDcDRKYXNjdU9RWkFYWGdja2t4ZjJWRG1PX2MybzgtQmo3QUtzWHIyVUlhNmg3ZjhoYmFXenVUcWVoSkVvZU9pOHNZSUZOSGt0UFQzWUVERlBabQ?oc=5"
+    },
+    {
+      "path": "tickers/6981/raw/news/2026-04-30/日本経済新聞_村田製_-_日本経済新聞_18947d81.md",
+      "doc_type": "news",
+      "title": "日本経済新聞_村田製_-_日本経済新聞_18947d81",
+      "pub_date": "",
+      "topics": [
+        "news"
+      ],
+      "fetched_at": "2026-05-26T14:47:13+09:00",
+      "source_url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE02UWNnYnA0YmxpbUhUVHF2RU1pVU9RSUZTeVh0UzBORUdoY2VaZTdCQ1dqekJEOU43NjlXRWVSeUREN1BJV3oxWmIyd3M5bHdmemJmWkpDVnNMZVJBdGluSWtkWXg0N2MyeVE?oc=5"
+    },
+    {
+      "path": "tickers/6981/raw/news/2026-04-30/日本経済新聞_村田製作所_6981_配当予想の修正に関するお知らせ_2026年4月30日_適時開示_日経会社情報DIGITAL_-_日_56f3c130.md",
+      "doc_type": "news",
+      "title": "日本経済新聞_村田製作所_6981_配当予想の修正に関するお知らせ_2026年4月30日_適時開示_日経会社情報DIGITAL_-_日_56f3c130",
+      "pub_date": "",
+      "topics": [
+        "news"
+      ],
+      "fetched_at": "2026-05-26T14:47:13+09:00",
+      "source_url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9RZm9jdVZJdzAtWUdUdG9KdnFsR1pIMTdCY2ZXS0NndjBHQndFMjJjOWhybGFZUThBcGE3RG5QdXJwVDVnZVJGa0s3cG1RcWJzbWVlUVZNUkhMcnQxNDVKZW9waG11aVotWkE?oc=5"
+    },
+    {
+      "path": "tickers/6981/raw/news/2026-04-30/日本経済新聞_決算_村田製作所の純利益25_増_27年3月期_AI向け電子部品けん引_-_日本経済新聞_3b7f836c.md",
+      "doc_type": "news",
+      "title": "日本経済新聞_決算_村田製作所の純利益25_増_27年3月期_AI向け電子部品けん引_-_日本経済新聞_3b7f836c",
+      "pub_date": "",
+      "topics": [
+        "news"
+      ],
+      "fetched_at": "2026-05-26T14:47:13+09:00",
+      "source_url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE96Zzhxa1JxRU1RYm9BbzlOVXhkdERnTVNHV3hCZmRpb2o4OHFvUWt3UGhOQnYtczNHQmRYdjd6bFlzUnZsZTNOa0xUMmNhS3dpeVJBa0lUTzExa0Z5MkswTnJZcFpZaTVGeXJxYw?oc=5"
+    },
+    {
+      "path": "tickers/6981/raw/news/2026-04-30/株探_村田製_前期最終が一転増益で上振れ着地_今期は25_増益_前期配当を5円増額_今期は5円増配へ_-_株探_0a65c844.md",
+      "doc_type": "news",
+      "title": "株探_村田製_前期最終が一転増益で上振れ着地_今期は25_増益_前期配当を5円増額_今期は5円増配へ_-_株探_0a65c844",
+      "pub_date": "",
+      "topics": [
+        "news"
+      ],
+      "fetched_at": "2026-05-26T14:47:13+09:00",
+      "source_url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9mS19XR0JWczV5OV9kVEhIWHN2Z0JMSmxFVWc5Wk52dVVrQS1iMzBMOURncGd3ZjAwbTl2UFYtU0JQRDBKSUREZ3EtNTctVU9pQkE?oc=5"
+    },
+    {
+      "path": "tickers/6981/raw/news/2026-04-30/Bloomberg_com_村田製作所株が上場来高値更新_1500億円上限自己株買いや増配を好感_-_Bloomberg_com_c4478a43.md",
+      "doc_type": "news",
+      "title": "Bloomberg_com_村田製作所株が上場来高値更新_1500億円上限自己株買いや増配を好感_-_Bloomberg_com_c4478a43",
+      "pub_date": "",
+      "topics": [
+        "news"
+      ],
+      "fetched_at": "2026-05-26T14:47:13+09:00",
+      "source_url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE0xd203b1dkYm1Gcy04VEpXZmhmRTRVTFhPTDI0a2Vpd1FJbWk2WnRsSE9LSkIwR0hrYW13MlM1RHNadXBPMkV2RklpbExvRDE0ZF9Jb3czNFcwR2RldV9TUTBRd3JLRnR5dFBCbE05aGFqdWdKM0Y4?oc=5"
+    },
+    {
+      "path": "tickers/6981/raw/news/2026-04-30/日本経済新聞_村田製作所_6981_2026年３月期_決算短信_ＩＦＲＳ_連結_2026年4月30日_適時開示_日経会社情報DIGIT_df709de5.md",
+      "doc_type": "news",
+      "title": "日本経済新聞_村田製作所_6981_2026年３月期_決算短信_ＩＦＲＳ_連結_2026年4月30日_適時開示_日経会社情報DIGIT_df709de5",
+      "pub_date": "",
+      "topics": [
+        "news"
+      ],
+      "fetched_at": "2026-05-26T14:47:13+09:00",
+      "source_url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5HcDhyMkpsZ25aVEExZEJYNm8yTDBoeGdJWFdCZmFuZi13M1RJbFN0dW5RSXR1R1BSd0xnTjVwUExpWmY4YWhPdTBRUlFGTE5vLXVqSlJIZjNwRUhOZUZpUDJ0Wk5LQm1MWkE?oc=5"
+    },
+    {
+      "path": "tickers/6981/raw/news/2026-05-07/ニュースイッチ_by_日刊工業新聞社_TDK_京セラ_村田製作所_電子部品大手の通期見通し_AI関連の期待鮮明_-_ニュースイッチ_by_日刊工業新聞社_0dc83e88.md",
+      "doc_type": "news",
+      "title": "ニュースイッチ_by_日刊工業新聞社_TDK_京セラ_村田製作所_電子部品大手の通期見通し_AI関連の期待鮮明_-_ニュースイッチ_by_日刊工業新聞社_0dc83e88",
+      "pub_date": "",
+      "topics": [
+        "news"
+      ],
+      "fetched_at": "2026-05-26T14:47:13+09:00",
+      "source_url": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE84U1RNXzYtb0JSX3ZoX0pacjNVbjdyeTVxbk0xWG0xeFQ5R3V0Z1FaSWxJRlh6Q1lJLV9lVFZLRUFjZw?oc=5"
+    },
+    {
+      "path": "tickers/6981/raw/news/2026-05-06/ニュースイッチ_by_日刊工業新聞社_MLCCに800億円追加_村田製作所がDC向け需要対応_急ぎ設備投資を決めた_-_ニュースイッチ_by_日刊工業新聞社_a02f1bc2.md",
+      "doc_type": "news",
+      "title": "ニュースイッチ_by_日刊工業新聞社_MLCCに800億円追加_村田製作所がDC向け需要対応_急ぎ設備投資を決めた_-_ニュースイッチ_by_日刊工業新聞社_a02f1bc2",
+      "pub_date": "",
+      "topics": [
+        "news"
+      ],
+      "fetched_at": "2026-05-26T14:47:13+09:00",
+      "source_url": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE9IcHdxWGF6V2xUZV85d2pUa3N2OFpySmxQWmtIU3ljazhwaU5ld01JcU41cnhZX3VfSTR4bG9LNGczZw?oc=5"
+    },
+    {
+      "path": "tickers/6981/raw/news/2026-05-01/EE_Times_Japan_村田製作所_25年度は売上高が過去最高_データセンター向けは70_増_26年度もMLCCと電源で成長狙う_1_3_ページ_a15c255b.md",
+      "doc_type": "news",
+      "title": "EE_Times_Japan_村田製作所_25年度は売上高が過去最高_データセンター向けは70_増_26年度もMLCCと電源で成長狙う_1_3_ページ_a15c255b",
+      "pub_date": "",
+      "topics": [
+        "news"
+      ],
+      "fetched_at": "2026-05-26T14:47:13+09:00",
+      "source_url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5UaWJCMVpUZ21WSnZlRi1HazVsUmxnQVB6eDRQQzBxZFFZWXZuekZZMGJ1Rm9kTVhHeVowZTV3SFRhLXZBdnhiZmxYWHRiMnc1SFpaMDNHOFF3Yk5DejJsa1dZX3RMMWw5MmFtQmQ3QQ?oc=5"
+    },
+    {
+      "path": "tickers/6981/raw/filings/.gitkeep",
+      "doc_type": "filings",
+      "title": ".gitkeep",
+      "pub_date": "",
+      "topics": [
+        "filings"
+      ],
+      "fetched_at": "",
+      "source_url": ""
+    },
+    {
+      "path": "tickers/6981/raw/filings/tdnet/2025-10-07_1194831.json",
+      "doc_type": "filings",
+      "title": "2025-10-07_1194831",
+      "pub_date": "2025-10-07",
+      "topics": [
+        "filings"
+      ],
+      "fetched_at": "2026-05-26T14:50:39+09:00",
+      "source_url": "https://webapi.yanoshin.jp/rd.php?https://www.release.tdnet.info/inbs/140120251007569244.pdf"
+    },
+    {
+      "path": "tickers/6981/raw/filings/tdnet/2025-07-25_1184088.json",
+      "doc_type": "filings",
+      "title": "2025-07-25_1184088",
+      "pub_date": "2025-07-25",
+      "topics": [
+        "filings"
+      ],
+      "fetched_at": "2026-05-26T14:50:40+09:00",
+      "source_url": "https://webapi.yanoshin.jp/rd.php?https://www.release.tdnet.info/inbs/140120250725520324.pdf"
+    },
+    {
+      "path": "tickers/6981/raw/filings/tdnet/2025-10-31_1199203.json",
+      "doc_type": "filings",
+      "title": "2025-10-31_1199203",
+      "pub_date": "2025-10-31",
+      "topics": [
+        "filings"
+      ],
+      "fetched_at": "2026-05-26T14:50:39+09:00",
+      "source_url": "https://webapi.yanoshin.jp/rd.php?https://www.release.tdnet.info/inbs/140120251030582283.pdf"
+    },
+    {
+      "path": "tickers/6981/raw/filings/tdnet/2025-06-16_1161848.json",
+      "doc_type": "filings",
+      "title": "2025-06-16_1161848",
+      "pub_date": "2025-06-16",
+      "topics": [
+        "filings"
+      ],
+      "fetched_at": "2026-05-26T14:50:40+09:00",
+      "source_url": "https://webapi.yanoshin.jp/rd.php?https://www.release.tdnet.info/inbs/140120250616590684.pdf"
+    },
+    {
+      "path": "tickers/6981/raw/filings/tdnet/2025-10-31_1199202.json",
+      "doc_type": "filings",
+      "title": "2025-10-31_1199202",
+      "pub_date": "2025-10-31",
+      "topics": [
+        "filings"
+      ],
+      "fetched_at": "2026-05-26T14:50:39+09:00",
+      "source_url": "https://webapi.yanoshin.jp/rd.php?https://www.release.tdnet.info/inbs/140120251030582252.pdf"
+    },
+    {
+      "path": "tickers/6981/raw/filings/tdnet/2026-03-24_1233880.json",
+      "doc_type": "filings",
+      "title": "2026-03-24_1233880",
+      "pub_date": "2026-03-24",
+      "topics": [
+        "filings"
+      ],
+      "fetched_at": "2026-05-26T14:50:38+09:00",
+      "source_url": "https://webapi.yanoshin.jp/rd.php?https://www.release.tdnet.info/inbs/140120260323586915.pdf"
+    },
+    {
+      "path": "tickers/6981/raw/filings/tdnet/2025-09-05_1190503.json",
+      "doc_type": "filings",
+      "title": "2025-09-05_1190503",
+      "pub_date": "2025-09-05",
+      "topics": [
+        "filings"
+      ],
+      "fetched_at": "2026-05-26T14:50:39+09:00",
+      "source_url": "https://webapi.yanoshin.jp/rd.php?https://www.release.tdnet.info/inbs/140120250904553277.pdf"
+    },
+    {
+      "path": "tickers/6981/raw/filings/tdnet/2026-03-06_1230669.json",
+      "doc_type": "filings",
+      "title": "2026-03-06_1230669",
+      "pub_date": "2026-03-06",
+      "topics": [
+        "filings"
+      ],
+      "fetched_at": "2026-05-26T14:50:38+09:00",
+      "source_url": "https://webapi.yanoshin.jp/rd.php?https://www.release.tdnet.info/inbs/140120260306577274.pdf"
+    },
+    {
+      "path": "tickers/6981/raw/filings/tdnet/2025-12-01_1209446.json",
+      "doc_type": "filings",
+      "title": "2025-12-01_1209446",
+      "pub_date": "2025-12-01",
+      "topics": [
+        "filings"
+      ],
+      "fetched_at": "2026-05-26T14:50:38+09:00",
+      "source_url": "https://webapi.yanoshin.jp/rd.php?https://www.release.tdnet.info/inbs/140120251201512068.pdf"
+    },
+    {
+      "path": "tickers/6981/raw/filings/tdnet/2026-04-30_1243357.json",
+      "doc_type": "filings",
+      "title": "2026-04-30_1243357",
+      "pub_date": "2026-04-30",
+      "topics": [
+        "filings"
+      ],
+      "fetched_at": "2026-05-26T14:50:37+09:00",
+      "source_url": "https://webapi.yanoshin.jp/rd.php?https://www.release.tdnet.info/inbs/140120260429514093.pdf"
+    },
+    {
+      "path": "tickers/6981/raw/filings/tdnet/2026-02-02_1218970.json",
+      "doc_type": "filings",
+      "title": "2026-02-02_1218970",
+      "pub_date": "2026-02-02",
+      "topics": [
+        "filings"
+      ],
+      "fetched_at": "2026-05-26T14:50:38+09:00",
+      "source_url": "https://webapi.yanoshin.jp/rd.php?https://www.release.tdnet.info/inbs/140120260130543860.pdf"
+    },
+    {
+      "path": "tickers/6981/raw/filings/tdnet/2026-02-02_1218971.json",
+      "doc_type": "filings",
+      "title": "2026-02-02_1218971",
+      "pub_date": "2026-02-02",
+      "topics": [
+        "filings"
+      ],
+      "fetched_at": "2026-05-26T14:50:38+09:00",
+      "source_url": "https://webapi.yanoshin.jp/rd.php?https://www.release.tdnet.info/inbs/140120260129541696.pdf"
+    },
+    {
+      "path": "tickers/6981/raw/filings/tdnet/2026-04-30_1243356.json",
+      "doc_type": "filings",
+      "title": "2026-04-30_1243356",
+      "pub_date": "2026-04-30",
+      "topics": [
+        "filings"
+      ],
+      "fetched_at": "2026-05-26T14:50:37+09:00",
+      "source_url": "https://webapi.yanoshin.jp/rd.php?https://www.release.tdnet.info/inbs/140120260429514110.pdf"
+    },
+    {
+      "path": "tickers/6981/raw/filings/tdnet/2025-10-31_1199204.json",
+      "doc_type": "filings",
+      "title": "2025-10-31_1199204",
+      "pub_date": "2025-10-31",
+      "topics": [
+        "filings"
+      ],
+      "fetched_at": "2026-05-26T14:50:39+09:00",
+      "source_url": "https://webapi.yanoshin.jp/rd.php?https://www.release.tdnet.info/inbs/140120251030582306.pdf"
+    },
+    {
+      "path": "tickers/6981/raw/filings/tdnet/2026-02-02_1218972.json",
+      "doc_type": "filings",
+      "title": "2026-02-02_1218972",
+      "pub_date": "2026-02-02",
+      "topics": [
+        "filings"
+      ],
+      "fetched_at": "2026-05-26T14:50:38+09:00",
+      "source_url": "https://webapi.yanoshin.jp/rd.php?https://www.release.tdnet.info/inbs/140120260129541767.pdf"
+    },
+    {
+      "path": "tickers/6981/raw/filings/tdnet/2026-04-30_1243355.json",
+      "doc_type": "filings",
+      "title": "2026-04-30_1243355",
+      "pub_date": "2026-04-30",
+      "topics": [
+        "filings"
+      ],
+      "fetched_at": "2026-05-26T14:50:37+09:00",
+      "source_url": "https://webapi.yanoshin.jp/rd.php?https://www.release.tdnet.info/inbs/140120260429514091.pdf"
+    },
+    {
+      "path": "tickers/6981/raw/filings/tdnet/2025-07-30_1183180.json",
+      "doc_type": "filings",
+      "title": "2025-07-30_1183180",
+      "pub_date": "2025-07-30",
+      "topics": [
+        "filings"
+      ],
+      "fetched_at": "2026-05-26T14:50:40+09:00",
+      "source_url": "https://webapi.yanoshin.jp/rd.php?https://www.release.tdnet.info/inbs/140120250729522460.pdf"
+    },
+    {
+      "path": "tickers/6981/raw/filings/tdnet/2026-04-30_1243359.json",
+      "doc_type": "filings",
+      "title": "2026-04-30_1243359",
+      "pub_date": "2026-04-30",
+      "topics": [
+        "filings"
+      ],
+      "fetched_at": "2026-05-26T14:50:38+09:00",
+      "source_url": "https://webapi.yanoshin.jp/rd.php?https://www.release.tdnet.info/inbs/140120260429514108.pdf"
+    },
+    {
+      "path": "tickers/6981/raw/filings/tdnet/2025-06-06_1160463.json",
+      "doc_type": "filings",
+      "title": "2025-06-06_1160463",
+      "pub_date": "2025-06-06",
+      "topics": [
+        "filings"
+      ],
+      "fetched_at": "2026-05-26T14:50:40+09:00",
+      "source_url": "https://webapi.yanoshin.jp/rd.php?https://www.release.tdnet.info/inbs/140120250605582686.pdf"
+    },
+    {
+      "path": "tickers/6981/raw/filings/tdnet/2025-11-05_1200357.json",
+      "doc_type": "filings",
+      "title": "2025-11-05_1200357",
+      "pub_date": "2025-11-05",
+      "topics": [
+        "filings"
+      ],
+      "fetched_at": "2026-05-26T14:50:39+09:00",
+      "source_url": "https://webapi.yanoshin.jp/rd.php?https://www.release.tdnet.info/inbs/140120251104585809.pdf"
+    },
+    {
+      "path": "tickers/6981/raw/filings/tdnet/2026-04-27_1242394.json",
+      "doc_type": "filings",
+      "title": "2026-04-27_1242394",
+      "pub_date": "2026-04-27",
+      "topics": [
+        "filings"
+      ],
+      "fetched_at": "2026-05-26T14:50:38+09:00",
+      "source_url": "https://webapi.yanoshin.jp/rd.php?https://www.release.tdnet.info/inbs/140120260424510855.pdf"
+    },
+    {
+      "path": "tickers/6981/raw/filings/tdnet/2026-03-02_1229726.json",
+      "doc_type": "filings",
+      "title": "2026-03-02_1229726",
+      "pub_date": "2026-03-02",
+      "topics": [
+        "filings"
+      ],
+      "fetched_at": "2026-05-26T14:50:38+09:00",
+      "source_url": "https://webapi.yanoshin.jp/rd.php?https://www.release.tdnet.info/inbs/140120260226570047.pdf"
+    },
+    {
+      "path": "tickers/6981/raw/filings/tdnet/2025-08-07_1180165.json",
+      "doc_type": "filings",
+      "title": "2025-08-07_1180165",
+      "pub_date": "2025-08-07",
+      "topics": [
+        "filings"
+      ],
+      "fetched_at": "2026-05-26T14:50:40+09:00",
+      "source_url": "https://webapi.yanoshin.jp/rd.php?https://www.release.tdnet.info/inbs/140120250807533381.pdf"
+    },
+    {
+      "path": "tickers/6981/raw/filings/tdnet/2026-04-30_1243358.json",
+      "doc_type": "filings",
+      "title": "2026-04-30_1243358",
+      "pub_date": "2026-04-30",
+      "topics": [
+        "filings"
+      ],
+      "fetched_at": "2026-05-26T14:50:38+09:00",
+      "source_url": "https://webapi.yanoshin.jp/rd.php?https://www.release.tdnet.info/inbs/140120260429514106.pdf"
+    },
+    {
+      "path": "tickers/6981/raw/filings/tdnet/2025-07-30_1183181.json",
+      "doc_type": "filings",
+      "title": "2025-07-30_1183181",
+      "pub_date": "2025-07-30",
+      "topics": [
+        "filings"
+      ],
+      "fetched_at": "2026-05-26T14:50:40+09:00",
+      "source_url": "https://webapi.yanoshin.jp/rd.php?https://www.release.tdnet.info/inbs/140120250729522351.pdf"
+    },
+    {
+      "path": "tickers/6981/raw/filings/tdnet/2025-06-27_1164479.json",
+      "doc_type": "filings",
+      "title": "2025-06-27_1164479",
+      "pub_date": "2025-06-27",
+      "topics": [
+        "filings"
+      ],
+      "fetched_at": "2026-05-26T14:50:40+09:00",
+      "source_url": "https://webapi.yanoshin.jp/rd.php?https://www.release.tdnet.info/inbs/140120250627503213.pdf"
+    },
+    {
+      "path": "tickers/6981/raw/filings/tdnet/2025-06-27_1164480.json",
+      "doc_type": "filings",
+      "title": "2025-06-27_1164480",
+      "pub_date": "2025-06-27",
+      "topics": [
+        "filings"
+      ],
+      "fetched_at": "2026-05-26T14:50:40+09:00",
+      "source_url": "https://webapi.yanoshin.jp/rd.php?https://www.release.tdnet.info/inbs/140120250627503241.pdf"
+    },
+    {
+      "path": "tickers/6981/raw/filings/tdnet/2026-04-30_1243354.json",
+      "doc_type": "filings",
+      "title": "2026-04-30_1243354",
+      "pub_date": "2026-04-30",
+      "topics": [
+        "filings"
+      ],
+      "fetched_at": "2026-05-26T14:50:37+09:00",
+      "source_url": "https://webapi.yanoshin.jp/rd.php?https://www.release.tdnet.info/inbs/140120260429514111.pdf"
+    },
+    {
+      "path": "tickers/6981/raw/filings/tdnet/2025-07-07_1166606.json",
+      "doc_type": "filings",
+      "title": "2025-07-07_1166606",
+      "pub_date": "2025-07-07",
+      "topics": [
+        "filings"
+      ],
+      "fetched_at": "2026-05-26T14:50:40+09:00",
+      "source_url": "https://webapi.yanoshin.jp/rd.php?https://www.release.tdnet.info/inbs/140120250704508650.pdf"
+    },
+    {
+      "path": "tickers/6981/raw/filings/tdnet/2025-10-31_1199201.json",
+      "doc_type": "filings",
+      "title": "2025-10-31_1199201",
+      "pub_date": "2025-10-31",
+      "topics": [
+        "filings"
+      ],
+      "fetched_at": "2026-05-26T14:50:39+09:00",
+      "source_url": "https://webapi.yanoshin.jp/rd.php?https://www.release.tdnet.info/inbs/140120251030582243.pdf"
+    },
+    {
+      "path": "tickers/6981/raw/filings/tdnet/2025-12-01_1209415.json",
+      "doc_type": "filings",
+      "title": "2025-12-01_1209415",
+      "pub_date": "2025-12-01",
+      "topics": [
+        "filings"
+      ],
+      "fetched_at": "2026-05-26T14:50:39+09:00",
+      "source_url": "https://webapi.yanoshin.jp/rd.php?https://www.release.tdnet.info/inbs/140120251127510356.pdf"
+    },
+    {
+      "path": "tickers/6981/raw/filings/tdnet/2025-10-31_1199200.json",
+      "doc_type": "filings",
+      "title": "2025-10-31_1199200",
+      "pub_date": "2025-10-31",
+      "topics": [
+        "filings"
+      ],
+      "fetched_at": "2026-05-26T14:50:39+09:00",
+      "source_url": "https://webapi.yanoshin.jp/rd.php?https://www.release.tdnet.info/inbs/140120251030582771.pdf"
+    },
+    {
+      "path": "tickers/6981/raw/press_releases/.gitkeep",
+      "doc_type": "press_releases",
+      "title": ".gitkeep",
+      "pub_date": "",
+      "topics": [
+        "press_releases"
+      ],
+      "fetched_at": "",
+      "source_url": ""
+    }
+  ],
+  "topics": {
+    "transcripts": [
+      "tickers/6981/raw/transcripts/.gitkeep"
+    ],
+    "ir": [
+      "tickers/6981/raw/ir/.gitkeep"
+    ],
+    "news": [
+      "tickers/6981/raw/news/.gitkeep",
+      "tickers/6981/raw/news/2026-05-18/Yahoo_ニュース_村田製作所_八日市事業所に新生産棟_時事通信_-_Yahoo_ニュース_28967770.md",
+      "tickers/6981/raw/news/2026-05-18/日本経済新聞_村田製作所_滋賀県で温度センサーの新生産棟_169億円投資_-_日本経済新聞_5387b413.md",
+      "tickers/6981/raw/news/2026-05-20/Yahoo_ファイナンス_村田製作所_丸三が目標株価引き上げ_潮目が変わった_DZH_個別株情報_時事通信_-_Yahoo_ファイナンス_91835f89.md",
+      "tickers/6981/raw/news/2026-05-20/EE_Times_Japan_村田製作所_滋賀にサーミスターの新生産棟_169億円投資_2028年8月に竣工予定_-_EE_Times_Japan_102887db.md",
+      "tickers/6981/raw/news/2026-05-20/Yahoo_ニュース_決算で_増益率アップ_村田製作所_上方修正_F_LCに注目_日経平均続落_今日の注目株_日本株市場見通し_デイリーZAi_67c738a9.md",
+      "tickers/6981/raw/news/2026-05-20/korit_jp_日本の大手電子部品メーカー_村田製作所_協業する韓国ディープテックスタートアップを募集_-_korit_jp_37c0828c.md",
+      "tickers/6981/raw/news/2026-05-21/日本経済新聞_村田製作所_6981_コーポレート_ガバナンスに関する報告書_2026_05_21_2026年5月21日_適時開示_日経_76b29a45.md",
+      "tickers/6981/raw/news/2026-05-21/レスポンス_Response_jp_村田製作所_滋賀県八日市事業所に新生産棟を着工_サーミスタ需要増に対応_-_レスポンス_Response_jp_d9b9631f.md",
+      "tickers/6981/raw/news/2026-05-21/Investing_com_-_FX_株式市場_ファイナンス_金融ニュース_村田製作所_AI_データセンター向け売上高を前年比85_90_増の計画_執筆_-_Investing_com_-_FX__f59af5b3.md",
+      "tickers/6981/raw/news/2026-05-21/日本経済新聞_村田製作所_増収増益_-_日本経済新聞_4cd96f0b.md",
+      "tickers/6981/raw/news/2026-05-26/レスポンス_Response_jp_村田製作所_人事情報_2026年4月1日付_-_レスポンス_Response_jp_ce11b8d9.md",
+      "tickers/6981/raw/news/2026-04-28/INTERNET_Watch_村田製作所_不正アクセスにより最大約8_8万件の個人情報が漏えいのおそれ_-_INTERNET_Watch_c56b7642.md",
+      "tickers/6981/raw/news/2026-04-29/Reuters_村田製_データセンター向け伸長で今期純利益25_増_5円増配_-_Reuters_a3be75fd.md",
+      "tickers/6981/raw/news/2026-04-27/日本経済新聞_村田製作所_不正アクセスでデータ流出8_8万件の可能性_顧客情報も_-_日本経済新聞_12636e94.md",
+      "tickers/6981/raw/news/2026-04-27/朝日新聞_村田製作所_不正アクセスでデータ約9万件流出の可能性_病歴情報も_-_朝日新聞_31484566.md",
+      "tickers/6981/raw/news/2026-05-04/東京_大阪_都心上空ヘリコプター遊覧飛行_村田製作所_2026年3月期決算を発表_株価が最高値を更新して時価総額が１０兆円を突破_京都企業で_任天堂_を抜いてＮｏ_19914bef.md",
+      "tickers/6981/raw/news/2026-05-05/Murata_Manufacturing_Co_Ltd_ムラタのロボット_メディア_ブランド_村田製作所_-_Murata_Manufacturing_Co_Ltd_8482b5ca.md",
+      "tickers/6981/raw/news/2026-05-15/KSBニュース_岡山村田製作所のビオトープでホタル観賞会_6月6日_参加者募集_岡山_瀬戸内市_-_KSBニュース_88698caa.md",
+      "tickers/6981/raw/news/2026-05-25/マネーポストWEB_後場の寄り付き概況_後場の日経平均は1804円高でスタート_フジクラや村田製作所などが上昇_-_マネーポストWEB_83ca24e6.md",
+      "tickers/6981/raw/news/2026-05-25/株探_材料_村田製作所---大幅続伸_MLCC関連銘柄が総じて人気化へ_-_株探_9ab47121.md",
+      "tickers/6981/raw/news/2026-05-25/Yahoo_ファイナンス_株_村田製作所_6981_今の株価の理由は_値動きの背景をAIが解説_-_Yahoo_ファイナンス_21e514db.md",
+      "tickers/6981/raw/news/2026-05-25/Yahoo_ファイナンス_村田製作所---大幅続伸_MLCC関連銘柄が総じて人気化へ_フィスコ_-_Yahoo_ファイナンス_88c599d6.md",
+      "tickers/6981/raw/news/2026-05-25/finance_biggo_jp_日経平均_後場に1_800円超高の6万5_000円台を回復_フジクラや村田製作所が急伸_-_finance_biggo__8c7604c7.md",
+      "tickers/6981/raw/news/2026-05-25/note_時価総額わずか93億円_ニッカトー_5367_はなぜ村田製作所の_生命線_を握れるのか_99_の投資家が知らない_縁の下_7e38051d.md",
+      "tickers/6981/raw/news/2026-05-22/LOGISTICS_TODAY_村田製作所_八日市事業所に169億円の新生産棟_-_LOGISTICS_TODAY_15bb626b.md",
+      "tickers/6981/raw/news/2026-05-22/東京_大阪_都心上空ヘリコプター遊覧飛行_村田製作所_生成_AIブームで世界シェアＮｏ１の_MLCC_積層セラミックコンデンサ_が活況_時価総額が一時１４兆円を突_5d349f80.md",
+      "tickers/6981/raw/news/2026-05-22/日本経済新聞_村田製作所_6981_独立役員届出書_2026年5月22日_適時開示_日経会社情報DIGITAL_-_日本経済新聞_340f43ad.md",
+      "tickers/6981/raw/news/2026-05-13/日本経済新聞_村田製作所_社員の特許報奨10年で2_5倍_中韓に対抗で世界首位堅守_-_日本経済新聞_4ea120ed.md",
+      "tickers/6981/raw/news/2026-04-30/日本経済新聞_村田製_-_日本経済新聞_18947d81.md",
+      "tickers/6981/raw/news/2026-04-30/日本経済新聞_村田製作所_6981_配当予想の修正に関するお知らせ_2026年4月30日_適時開示_日経会社情報DIGITAL_-_日_56f3c130.md",
+      "tickers/6981/raw/news/2026-04-30/日本経済新聞_決算_村田製作所の純利益25_増_27年3月期_AI向け電子部品けん引_-_日本経済新聞_3b7f836c.md",
+      "tickers/6981/raw/news/2026-04-30/株探_村田製_前期最終が一転増益で上振れ着地_今期は25_増益_前期配当を5円増額_今期は5円増配へ_-_株探_0a65c844.md",
+      "tickers/6981/raw/news/2026-04-30/Bloomberg_com_村田製作所株が上場来高値更新_1500億円上限自己株買いや増配を好感_-_Bloomberg_com_c4478a43.md",
+      "tickers/6981/raw/news/2026-04-30/日本経済新聞_村田製作所_6981_2026年３月期_決算短信_ＩＦＲＳ_連結_2026年4月30日_適時開示_日経会社情報DIGIT_df709de5.md",
+      "tickers/6981/raw/news/2026-05-07/ニュースイッチ_by_日刊工業新聞社_TDK_京セラ_村田製作所_電子部品大手の通期見通し_AI関連の期待鮮明_-_ニュースイッチ_by_日刊工業新聞社_0dc83e88.md",
+      "tickers/6981/raw/news/2026-05-06/ニュースイッチ_by_日刊工業新聞社_MLCCに800億円追加_村田製作所がDC向け需要対応_急ぎ設備投資を決めた_-_ニュースイッチ_by_日刊工業新聞社_a02f1bc2.md",
+      "tickers/6981/raw/news/2026-05-01/EE_Times_Japan_村田製作所_25年度は売上高が過去最高_データセンター向けは70_増_26年度もMLCCと電源で成長狙う_1_3_ページ_a15c255b.md"
+    ],
+    "filings": [
+      "tickers/6981/raw/filings/.gitkeep",
+      "tickers/6981/raw/filings/tdnet/2025-10-07_1194831.json",
+      "tickers/6981/raw/filings/tdnet/2025-07-25_1184088.json",
+      "tickers/6981/raw/filings/tdnet/2025-10-31_1199203.json",
+      "tickers/6981/raw/filings/tdnet/2025-06-16_1161848.json",
+      "tickers/6981/raw/filings/tdnet/2025-10-31_1199202.json",
+      "tickers/6981/raw/filings/tdnet/2026-03-24_1233880.json",
+      "tickers/6981/raw/filings/tdnet/2025-09-05_1190503.json",
+      "tickers/6981/raw/filings/tdnet/2026-03-06_1230669.json",
+      "tickers/6981/raw/filings/tdnet/2025-12-01_1209446.json",
+      "tickers/6981/raw/filings/tdnet/2026-04-30_1243357.json",
+      "tickers/6981/raw/filings/tdnet/2026-02-02_1218970.json",
+      "tickers/6981/raw/filings/tdnet/2026-02-02_1218971.json",
+      "tickers/6981/raw/filings/tdnet/2026-04-30_1243356.json",
+      "tickers/6981/raw/filings/tdnet/2025-10-31_1199204.json",
+      "tickers/6981/raw/filings/tdnet/2026-02-02_1218972.json",
+      "tickers/6981/raw/filings/tdnet/2026-04-30_1243355.json",
+      "tickers/6981/raw/filings/tdnet/2025-07-30_1183180.json",
+      "tickers/6981/raw/filings/tdnet/2026-04-30_1243359.json",
+      "tickers/6981/raw/filings/tdnet/2025-06-06_1160463.json",
+      "tickers/6981/raw/filings/tdnet/2025-11-05_1200357.json",
+      "tickers/6981/raw/filings/tdnet/2026-04-27_1242394.json",
+      "tickers/6981/raw/filings/tdnet/2026-03-02_1229726.json",
+      "tickers/6981/raw/filings/tdnet/2025-08-07_1180165.json",
+      "tickers/6981/raw/filings/tdnet/2026-04-30_1243358.json",
+      "tickers/6981/raw/filings/tdnet/2025-07-30_1183181.json",
+      "tickers/6981/raw/filings/tdnet/2025-06-27_1164479.json",
+      "tickers/6981/raw/filings/tdnet/2025-06-27_1164480.json",
+      "tickers/6981/raw/filings/tdnet/2026-04-30_1243354.json",
+      "tickers/6981/raw/filings/tdnet/2025-07-07_1166606.json",
+      "tickers/6981/raw/filings/tdnet/2025-10-31_1199201.json",
+      "tickers/6981/raw/filings/tdnet/2025-12-01_1209415.json",
+      "tickers/6981/raw/filings/tdnet/2025-10-31_1199200.json"
+    ],
+    "press_releases": [
+      "tickers/6981/raw/press_releases/.gitkeep"
+    ]
+  }
+}

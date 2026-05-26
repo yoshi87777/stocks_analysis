@@ -1,0 +1,14 @@
+{
+  "fetched_at": "2026-05-26T14:50:34+09:00",
+  "fetcher": "scripts.fetchers.tdnet",
+  "fetcher_version": "0.1.0",
+  "source_url": "https://webapi.yanoshin.jp/rd.php?https://www.release.tdnet.info/inbs/140120250926563043.pdf",
+  "params": {
+    "ticker": "6758",
+    "id": "1193384",
+    "title": "ソニーフィナンシャルグループ株式会社の東京証券取引所プライム市場上場のお知らせ"
+  },
+  "sha256": "5ea1c8c76192ef2a71a672792d8a2def1a036f425e9a234edca8a80c1b73ec55",
+  "bytes": 406,
+  "notes": ""
+}

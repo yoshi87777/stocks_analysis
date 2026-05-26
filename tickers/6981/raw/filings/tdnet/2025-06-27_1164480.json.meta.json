@@ -1,0 +1,14 @@
+{
+  "fetched_at": "2026-05-26T14:50:40+09:00",
+  "fetcher": "scripts.fetchers.tdnet",
+  "fetcher_version": "0.1.0",
+  "source_url": "https://webapi.yanoshin.jp/rd.php?https://www.release.tdnet.info/inbs/140120250627503241.pdf",
+  "params": {
+    "ticker": "6981",
+    "id": "1164480",
+    "title": "業績連動型株式報酬制度に基づく基準株式ユニット付与に関するお知らせ"
+  },
+  "sha256": "fc1d6ad1a8e684178f1fac32d64d7e706f59f4fc2eda8ab1adc422fb9320c77f",
+  "bytes": 376,
+  "notes": ""
+}

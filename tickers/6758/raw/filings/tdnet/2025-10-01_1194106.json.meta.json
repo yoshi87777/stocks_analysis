@@ -1,0 +1,14 @@
+{
+  "fetched_at": "2026-05-26T14:50:34+09:00",
+  "fetcher": "scripts.fetchers.tdnet",
+  "fetcher_version": "0.1.0",
+  "source_url": "https://webapi.yanoshin.jp/rd.php?https://www.release.tdnet.info/inbs/140120251001566172.pdf",
+  "params": {
+    "ticker": "6758",
+    "id": "1194106",
+    "title": "金融事業のパーシャル・スピンオフの実行完了のお知らせ"
+  },
+  "sha256": "047b281464ec43e4aca3f3e7a1b1fbc7561698c0cf36a3a8085e98adba9bc422",
+  "bytes": 367,
+  "notes": ""
+}

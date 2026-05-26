@@ -1,0 +1,14 @@
+{
+  "fetched_at": "2026-05-26T14:50:34+09:00",
+  "fetcher": "scripts.fetchers.tdnet",
+  "fetcher_version": "0.1.0",
+  "source_url": "https://webapi.yanoshin.jp/rd.php?https://www.release.tdnet.info/inbs/140120250731525701.pdf",
+  "params": {
+    "ticker": "6503",
+    "id": "1182549",
+    "title": "2026年3月期第1四半期決算説明会資料"
+  },
+  "sha256": "3c9a17261fde569370f84b9d0592644dd43a1d6678f1579e444eb44743d2a9c8",
+  "bytes": 325,
+  "notes": ""
+}

@@ -1,0 +1,14 @@
+{
+  "fetched_at": "2026-05-26T14:50:34+09:00",
+  "fetcher": "scripts.fetchers.tdnet",
+  "fetcher_version": "0.1.0",
+  "source_url": "https://webapi.yanoshin.jp/rd.php?https://www.release.tdnet.info/inbs/140120250930565022.pdf",
+  "params": {
+    "ticker": "6758",
+    "id": "1193851",
+    "title": "新株式発行又は自己株式処分に係る発行登録の取下げに関するお知らせ"
+  },
+  "sha256": "30debaf0586dc29c07d3009b194a4947affabe75b101b0062e87595fc8c781d3",
+  "bytes": 385,
+  "notes": ""
+}

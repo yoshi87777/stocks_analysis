@@ -1,0 +1,26 @@
+code: "7203"
+name: "トヨタ自動車"
+exchange: TSE
+market: JP
+currency: JPY
+timezone: Asia/Tokyo
+fiscal_year_end: "03-31"
+asset_class: EQUITY
+sector: "輸送用機器"
+sub_sector: "自動車 (OEM)"
+industry: "Automobile Manufacturer"
+peers:
+  - "7267"  # ホンダ
+  - "7201"  # 日産自動車
+  - "7269"  # スズキ
+  - "7270"  # SUBARU
+  - "7261"  # マツダ
+tags: ["auto_oem", "global_oem", "hybrid", "ev", "fuel_cell"]
+data_sources:
+  prices: yfinance
+  filings: edinet
+  disclosures: tdnet
+  news: google_news_rss
+price_adjustment: split_and_dividend_adjusted
+irurl: "https://global.toyota/jp/ir/"
+edinet_code: ""

@@ -1,0 +1,25 @@
+code: "9984"
+name: "ソフトバンクグループ"
+exchange: TSE
+market: JP
+currency: JPY
+timezone: Asia/Tokyo
+fiscal_year_end: "03-31"
+asset_class: EQUITY
+sector: "情報・通信業"
+sub_sector: "投資持株 (Vision Fund / Arm)"
+industry: "Investment Holdings / Telecom Holding"
+peers:
+  - "9433"  # KDDI
+  - "9434"  # ソフトバンク (子会社)
+  - "ARM"   # Arm Holdings (子会社、Nasdaq)
+  - "8316"  # 三井住友FG (時価総額比較目的)
+tags: ["investment_holding", "arm", "vision_fund", "nav_discount", "alibaba_exposure"]
+data_sources:
+  prices: yfinance
+  filings: edinet
+  disclosures: tdnet
+  news: google_news_rss
+price_adjustment: split_and_dividend_adjusted
+irurl: "https://group.softbank/ir"
+edinet_code: ""

@@ -1,0 +1,17 @@
+{
+  "permissions": {
+    "allow": [
+      "Edit(/.claude/skills/new-ticker/**)",
+      "Edit(/.claude/skills/refresh/**)",
+      "Edit(/.claude/skills/update-watchlist/**)",
+      "Edit(/.claude/skills/ingest/**)",
+      "Edit(/.claude/skills/query-docs/**)",
+      "Edit(/.claude/skills/analyze-stock/**)",
+      "Edit(/.claude/skills/pre-earnings/**)",
+      "Edit(/.claude/skills/post-earnings/**)",
+      "Edit(/.claude/skills/compare/**)",
+      "Edit(/.claude/skills/audit-freshness/**)",
+      "Edit(/.claude/skills/chart/**)"
+    ]
+  }
+}

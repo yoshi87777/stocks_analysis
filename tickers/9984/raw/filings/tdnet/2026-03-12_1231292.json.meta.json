@@ -1,0 +1,14 @@
+{
+  "fetched_at": "2026-05-26T14:50:46+09:00",
+  "fetcher": "scripts.fetchers.tdnet",
+  "fetcher_version": "0.1.0",
+  "source_url": "https://webapi.yanoshin.jp/rd.php?https://www.release.tdnet.info/inbs/140120260312579393.pdf",
+  "params": {
+    "ticker": "9984",
+    "id": "1231292",
+    "title": "PayPay株式会社のNasdaq Global Select Market上場に伴う売出しの条件決定に関するお知らせ"
+  },
+  "sha256": "b36d11490b288e57da5ab111eff8dc5c9c80ca9f21136319adf252ec29b3c683",
+  "bytes": 409,
+  "notes": ""
+}

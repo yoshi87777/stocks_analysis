@@ -1,0 +1,14 @@
+{
+  "fetched_at": "2026-05-26T14:50:40+09:00",
+  "fetcher": "scripts.fetchers.tdnet",
+  "fetcher_version": "0.1.0",
+  "source_url": "https://webapi.yanoshin.jp/rd.php?https://www.release.tdnet.info/inbs/140120260305576641.pdf",
+  "params": {
+    "ticker": "7203",
+    "id": "1230342",
+    "title": "4月1日付 役員人事、幹部職人事および第122回定時株主総会後の取締役体制について"
+  },
+  "sha256": "aec5d2996c8782248bb05c1519e208d8bc88ee20504e80a8176538b7736ebc77",
+  "bytes": 391,
+  "notes": ""
+}

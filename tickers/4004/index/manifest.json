@@ -1,0 +1,450 @@
+{
+  "ticker": "4004",
+  "updated_at": "2026-05-26T14:54:53+09:00",
+  "entries": [
+    {
+      "path": "tickers/4004/raw/transcripts/.gitkeep",
+      "doc_type": "transcripts",
+      "title": ".gitkeep",
+      "pub_date": "",
+      "topics": [
+        "transcripts"
+      ],
+      "fetched_at": "",
+      "source_url": ""
+    },
+    {
+      "path": "tickers/4004/raw/ir/.gitkeep",
+      "doc_type": "ir",
+      "title": ".gitkeep",
+      "pub_date": "",
+      "topics": [
+        "ir"
+      ],
+      "fetched_at": "",
+      "source_url": ""
+    },
+    {
+      "path": "tickers/4004/raw/news/.gitkeep",
+      "doc_type": "news",
+      "title": ".gitkeep",
+      "pub_date": "",
+      "topics": [
+        "news"
+      ],
+      "fetched_at": "",
+      "source_url": ""
+    },
+    {
+      "path": "tickers/4004/raw/news/2026-05-11/ｄメニューニュース_野村證券株式会社が株式会社レゾナック_ホールディングス_4004_株式の変更報告書を提出_-_ｄメニューニュース_6ff6a14e.md",
+      "doc_type": "news",
+      "title": "ｄメニューニュース_野村證券株式会社が株式会社レゾナック_ホールディングス_4004_株式の変更報告書を提出_-_ｄメニューニュース_6ff6a14e",
+      "pub_date": "",
+      "topics": [
+        "news"
+      ],
+      "fetched_at": "2026-05-26T14:46:55+09:00",
+      "source_url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOSE16VnRMcjlOVVExakJiY2VsQkg2d1l6ZzBtSzhGeVVDS01OMHY3VmxmZkEtUEV0YzE5X1BQVmlHT0tHVkNwZFQ2UHFKMkpNc0R5ZC00UlFoTVpWSVI4OEEzMUJNUzBQQmwwSjVDc3BsdkdlNHJwMXRTTEREVGk2SW4wX2_SAYoBQVVfeXFMUGh4ZGxDbDkycjJyV3IxOUV5elFZMXVnRnFkdTV4b1NlYzc5OElyVnNYNnVCRVRNY2JCRjhhejgwaGlOWGt3cjFkOTJWRWZrOVV5Zm5DVWZEcWNhSzNYY0p4aGt1N0x0SXZEdENxa3pFMjZYclhwVnJRT2J2S0tGYnAtOEQzS1R0bmZn?oc=5"
+    },
+    {
+      "path": "tickers/4004/raw/news/2026-05-21/ｄメニューニュース_野村證券株式会社が株式会社レゾナック_ホールディングス_4004_株式の変更報告書を提出_-_ｄメニューニュース_d87a5b0e.md",
+      "doc_type": "news",
+      "title": "ｄメニューニュース_野村證券株式会社が株式会社レゾナック_ホールディングス_4004_株式の変更報告書を提出_-_ｄメニューニュース_d87a5b0e",
+      "pub_date": "",
+      "topics": [
+        "news"
+      ],
+      "fetched_at": "2026-05-26T14:46:55+09:00",
+      "source_url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQQ3V2QnVzMFVRbVp5cWtZRUZwQUQ3SjJnYzNfYWhuanI4Uk94amFaNXNJQUc1VDlROUhyWDY3NEhvN1l4UFB5cEdBS3BySG5vNXJaQmtmbEdJQTdhQ1V2MzRqc01yNWRaTHlIMGxwRGgyaHB6Rm1XOVYzam9remVtTnhhdnTSAYoBQVVfeXFMTXdmdV9JbDcwbTBfZVBoZjloZ3NsNFM4M0RGaS1LQWlHZEt1WGFaQzA2YXc0MThOdXhlVlFaVmcweDBFYk5NMXdEaWpQSTY4WUo1V1V4ZHFVNEdBOWlzaHVYYTdRZkVMbjZTbWxBaXZyQk9Bdm9teE5fQUxuTUlsYUdocjhUZ0lMN0dR?oc=5"
+    },
+    {
+      "path": "tickers/4004/raw/news/2026-05-19/Excite_エキサイト_穴埋め熟語クイズ_Vol_4004_に漢字を入れて4つの熟語を完成させてください_-_Excite_エキサイト_b36f6448.md",
+      "doc_type": "news",
+      "title": "Excite_エキサイト_穴埋め熟語クイズ_Vol_4004_に漢字を入れて4つの熟語を完成させてください_-_Excite_エキサイト_b36f6448",
+      "pub_date": "",
+      "topics": [
+        "news"
+      ],
+      "fetched_at": "2026-05-26T14:46:55+09:00",
+      "source_url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5aSVZySnpqeW5qcmZuRDhSX2hFOTh1SjNwZy00MWR4RDNmeDNqVVVGWUVyaUxMUWlJc2dLc2dMc1Y1azdSd2I2bVpxcURIckFwOWU1Ym81Uk1fNWZoUkJ0dUtsbF9Tem5k?oc=5"
+    },
+    {
+      "path": "tickers/4004/raw/news/2026-05-12/西日本新聞me_福岡_九州ニュース_写真_4004ページ目_-_西日本新聞me_fc4661a3.md",
+      "doc_type": "news",
+      "title": "西日本新聞me_福岡_九州ニュース_写真_4004ページ目_-_西日本新聞me_fc4661a3",
+      "pub_date": "",
+      "topics": [
+        "news"
+      ],
+      "fetched_at": "2026-05-26T14:46:55+09:00",
+      "source_url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE15eXE3cV9DWXVHckszcnBGVHNOYm5vNmpKVFJodGM0c0tOU2hMNllfVXJIR1NUdWtYa19GRGJwdmhFQ2RWR0ZEVzFFYkhqT005ZGJHQjVIRzZpZ25WN2JpbTl6MEwtalgwM3N2UUdGS1VyaGpYa3FQcWln?oc=5"
+    },
+    {
+      "path": "tickers/4004/raw/news/2026-05-15/simplywall_st_決算速報_アナリストがレゾナックホールディングス_TSE_4004_の目標株価を14_243円に引き上げた理由は以下の通_842917d2.md",
+      "doc_type": "news",
+      "title": "simplywall_st_決算速報_アナリストがレゾナックホールディングス_TSE_4004_の目標株価を14_243円に引き上げた理由は以下の通_842917d2",
+      "pub_date": "",
+      "topics": [
+        "news"
+      ],
+      "fetched_at": "2026-05-26T14:46:55+09:00",
+      "source_url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOdXh1b05ucVdieDN3c3loZnhWLUJCLXAxRlQxNXVXdGxDeTIyN2d5THF1QVlnWlVXLVZINndhdUZCM0owS0RFLVQ0YklZS09vYTBuTlkyRVZHdlY5SGtfRG9UTXluMVgxa3NyT1FjSVMtZTlWRWg2ZXZZNUo5czBFRVg3MzhMbjdEdi1CVTJVLWpOeGJnaHVmVHdLb1I1bk5B0gGmAUFVX3lxTFB2S0RqS3o5QVdVRlRXY19DejBOdFpBMmZRVGRELUJHNXBFOUszYmZQa3Z0U3dwUUhTVzI1NmZQZEZhR2VlYmZjNXVRTkJIVm5OOF9NVll6MkFNWVVLdDZrNnZoX0pWaDFtZ1FvWlhfRkIwaTFFVXY2Uld0WE5CM0ItNHN1c0RvY0lIQ1RQdE05VGMydGtSbkExdTBUU2wxamhRd2FXRkE?oc=5"
+    },
+    {
+      "path": "tickers/4004/raw/news/2026-05-25/Yahoo_ファイナンス_株_レゾナック_ホールディングス_4004_今の株価の理由は_値動きの背景をAIが解説_-_Yahoo_ファイナンス_cf480993.md",
+      "doc_type": "news",
+      "title": "Yahoo_ファイナンス_株_レゾナック_ホールディングス_4004_今の株価の理由は_値動きの背景をAIが解説_-_Yahoo_ファイナンス_cf480993",
+      "pub_date": "",
+      "topics": [
+        "news"
+      ],
+      "fetched_at": "2026-05-26T14:46:55+09:00",
+      "source_url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBUeDl2SFIzeFBncUJWNmtJd2NIZndRV3cxVTVRekVWRFFPWmFfUDNienRzSFlDZVRadm02bHQwbi14S1ViRzBLZVhNLU1ZNFp0Z1c4R0RpMW1mbEhicGdF?oc=5"
+    },
+    {
+      "path": "tickers/4004/raw/news/2026-05-22/ｄメニューニュース_みずほ証券_株式会社が_株_レゾナック_ホールディングス_4004_株式の変更報告書を提出_-_ｄメニューニュース_06b8e345.md",
+      "doc_type": "news",
+      "title": "ｄメニューニュース_みずほ証券_株式会社が_株_レゾナック_ホールディングス_4004_株式の変更報告書を提出_-_ｄメニューニュース_06b8e345",
+      "pub_date": "",
+      "topics": [
+        "news"
+      ],
+      "fetched_at": "2026-05-26T14:46:55+09:00",
+      "source_url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQN0NjNVdnWnR3bzM1MjBqOVZyeXdHSklZbjlfaFF3Y0ptTURUVGM0cVJPSWg5UFV6RDByR3hmV1ptY1h3OXppSnRUUktYN0ktYWZXX1F5SE8talh2bkFha3VDNE1GWGpieHVtQnRKbWVsNEJNRWpRRUFUWWVQOFNNaWVJZEjSAYoBQVVfeXFMT1VtNFhlWTVMME1rTkRqNU5pSDgyS0E0TWh4eDJLYUt3eEVFT0xRVXYzZ0dNN2J6VFItdGNhclU4cjZfcjRHQnQyYnl2VDJDcl9VOGN4RGM5Q0pzQl9rWmdPWEVuZG5YaTU4b251SUNpT3FvMDl3OVZVdTRwZ3RnWGhQeTEtblE1ZHln?oc=5"
+    },
+    {
+      "path": "tickers/4004/raw/news/2026-05-22/Excite_エキサイト_キャピタル_リサーチ_アンド_マネージメント_カンパニー_Capital_Research_and_Management_f3d15bc0.md",
+      "doc_type": "news",
+      "title": "Excite_エキサイト_キャピタル_リサーチ_アンド_マネージメント_カンパニー_Capital_Research_and_Management_f3d15bc0",
+      "pub_date": "",
+      "topics": [
+        "news"
+      ],
+      "fetched_at": "2026-05-26T14:46:55+09:00",
+      "source_url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5JTjhEWFNYYU50aHlqM2ZQYUZlSEtSS2RMUWlYSkoyTERBN25CTEtkeXliZ1NNRGJ4VlRZbXphalpYVE5pN2Ribkl4TF9tOHMtVkRsRHVNNDM5Yzl1dzlUSEdZNURINEVvNHlB?oc=5"
+    },
+    {
+      "path": "tickers/4004/raw/news/2026-05-13/Yahoo_ファイナンス_決算速報_レゾナック---26年12月期1Qは増益_経常利益は80_7_増_フィスコ_-_Yahoo_ファイナンス_633acc7e.md",
+      "doc_type": "news",
+      "title": "Yahoo_ファイナンス_決算速報_レゾナック---26年12月期1Qは増益_経常利益は80_7_増_フィスコ_-_Yahoo_ファイナンス_633acc7e",
+      "pub_date": "",
+      "topics": [
+        "news"
+      ],
+      "fetched_at": "2026-05-26T14:46:55+09:00",
+      "source_url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPWkMwbXRGOWh0WVV6UjlocEh1clNWZDlMUnpTU0owVlBuYm1NaEVBajh1bmVRaXJFZkJZTkhQa1JfN1FRNjJhMVlqZTZndFZ3MnB5VUxGV2ROYm1QZnduMGhkX0tTSGdWbTlQZG9BM29Td3RzZURWUUhERmlDTnJvcG1lWkxFNUk?oc=5"
+    },
+    {
+      "path": "tickers/4004/raw/news/2026-05-13/株探_レゾナック_ホールディングス_4004_上期最終を90_上方修正_決算速報_-_株探ニュース_-_株探_8561ced1.md",
+      "doc_type": "news",
+      "title": "株探_レゾナック_ホールディングス_4004_上期最終を90_上方修正_決算速報_-_株探ニュース_-_株探_8561ced1",
+      "pub_date": "",
+      "topics": [
+        "news"
+      ],
+      "fetched_at": "2026-05-26T14:46:55+09:00",
+      "source_url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9JeklVd2dtcHpidUdSSGVLbGphS3lqUUFfR0ljYm40d0wwSzVETmhSWHROVWQ0cGNCVDRTR24wM2lhS2FtT2d3YzV2MVhnS0ozdUE?oc=5"
+    },
+    {
+      "path": "tickers/4004/raw/news/2026-05-13/Yahoo_ファイナンス_株_レゾナック_ホールディングス_4004_決算情報_-_Yahoo_ファイナンス_24ea4650.md",
+      "doc_type": "news",
+      "title": "Yahoo_ファイナンス_株_レゾナック_ホールディングス_4004_決算情報_-_Yahoo_ファイナンス_24ea4650",
+      "pub_date": "",
+      "topics": [
+        "news"
+      ],
+      "fetched_at": "2026-05-26T14:46:55+09:00",
+      "source_url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9GSEpmOXFnV0FWclBuTnczdWxQQV9TakxwNEw1RWNaaDNJU1Zrb0Y4M2xRaHRLM3pBYW5uc2dQQ1lhMXRCeWRzTmRFZWwwMXE4SXVJS0pCbnFib09jZkpDNA?oc=5"
+    },
+    {
+      "path": "tickers/4004/raw/news/2026-05-13/日本経済新聞_レゾナック_ホールディングス_4004_レゾナックの26年1_3月期_純利益74_6_増_通期予想据え置き_日経会社情報_1e2a56b6.md",
+      "doc_type": "news",
+      "title": "日本経済新聞_レゾナック_ホールディングス_4004_レゾナックの26年1_3月期_純利益74_6_増_通期予想据え置き_日経会社情報_1e2a56b6",
+      "pub_date": "",
+      "topics": [
+        "news"
+      ],
+      "fetched_at": "2026-05-26T14:46:55+09:00",
+      "source_url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQQ0YyMzR5VHBfX0VTSzhGNEw1SHdfTlVFQ21JeWlDYW10V28tNFNmN3BVeXNCNU84bk5qeWtHeFRJUnZ1ck5SY0VoVy16RlhOd2QxZGRTZzkxNGxIYkVzUFNlemFxa3U0RW03TGlxdkFuaUZGek13X2d1bHJ6RnUtLUd0QVdGbTNURlNaZXNkTkE3dw?oc=5"
+    },
+    {
+      "path": "tickers/4004/raw/news/2026-05-13/日本経済新聞_レゾナック_-_日本経済新聞_ea289012.md",
+      "doc_type": "news",
+      "title": "日本経済新聞_レゾナック_-_日本経済新聞_ea289012",
+      "pub_date": "",
+      "topics": [
+        "news"
+      ],
+      "fetched_at": "2026-05-26T14:46:55+09:00",
+      "source_url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5GMjI1OVExS2RLaEVMaTVyOEo3SHFWX2VRZDFTbkxRRDZ6b293b0Nmc3lsOGZpcllHSFBqSHU4bUZTR3lTaGFmT1paem9YOW5Kajg0MUt4WEtSUmpVRXZIb1NCNElLWjB2TkE?oc=5"
+    },
+    {
+      "path": "tickers/4004/raw/news/2026-05-07/PR_TIMES_パワー半導体用高品質SiCエピウェハーの高生産性製造技術_が_市村産業賞_貢献賞を受賞_-_PR_TIMES_7bd5636f.md",
+      "doc_type": "news",
+      "title": "PR_TIMES_パワー半導体用高品質SiCエピウェハーの高生産性製造技術_が_市村産業賞_貢献賞を受賞_-_PR_TIMES_7bd5636f",
+      "pub_date": "",
+      "topics": [
+        "news"
+      ],
+      "fetched_at": "2026-05-26T14:46:55+09:00",
+      "source_url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5kMW1wM3lBZmd0RDVwNEl1b1lMUE1EbURsZUdpckZ6eWI3MWNzZlYzMmxkeE9XemJTNFlYNWRFYmU5YTlJVXF1NWFzQWc3OWh5ZnhlQU9jVE1QdE82UTJFcURrZlFVaTRuckE?oc=5"
+    },
+    {
+      "path": "tickers/4004/raw/filings/.gitkeep",
+      "doc_type": "filings",
+      "title": ".gitkeep",
+      "pub_date": "",
+      "topics": [
+        "filings"
+      ],
+      "fetched_at": "",
+      "source_url": ""
+    },
+    {
+      "path": "tickers/4004/raw/filings/tdnet/2025-08-07_1179764.json",
+      "doc_type": "filings",
+      "title": "2025-08-07_1179764",
+      "pub_date": "2025-08-07",
+      "topics": [
+        "filings"
+      ],
+      "fetched_at": "2026-05-26T14:50:26+09:00",
+      "source_url": "https://webapi.yanoshin.jp/rd.php?https://www.release.tdnet.info/inbs/140120250807533587.pdf"
+    },
+    {
+      "path": "tickers/4004/raw/filings/tdnet/2026-05-13_1247909.json",
+      "doc_type": "filings",
+      "title": "2026-05-13_1247909",
+      "pub_date": "2026-05-13",
+      "topics": [
+        "filings"
+      ],
+      "fetched_at": "2026-05-26T14:50:25+09:00",
+      "source_url": "https://webapi.yanoshin.jp/rd.php?https://www.release.tdnet.info/inbs/140120260513528078.pdf"
+    },
+    {
+      "path": "tickers/4004/raw/filings/tdnet/2026-05-13_1247908.json",
+      "doc_type": "filings",
+      "title": "2026-05-13_1247908",
+      "pub_date": "2026-05-13",
+      "topics": [
+        "filings"
+      ],
+      "fetched_at": "2026-05-26T14:50:24+09:00",
+      "source_url": "https://webapi.yanoshin.jp/rd.php?https://www.release.tdnet.info/inbs/140120260513528017.pdf"
+    },
+    {
+      "path": "tickers/4004/raw/filings/tdnet/2025-08-07_1179765.json",
+      "doc_type": "filings",
+      "title": "2025-08-07_1179765",
+      "pub_date": "2025-08-07",
+      "topics": [
+        "filings"
+      ],
+      "fetched_at": "2026-05-26T14:50:26+09:00",
+      "source_url": "https://webapi.yanoshin.jp/rd.php?https://www.release.tdnet.info/inbs/140120250807533663.pdf"
+    },
+    {
+      "path": "tickers/4004/raw/filings/tdnet/2026-02-13_1225001.json",
+      "doc_type": "filings",
+      "title": "2026-02-13_1225001",
+      "pub_date": "2026-02-13",
+      "topics": [
+        "filings"
+      ],
+      "fetched_at": "2026-05-26T14:50:25+09:00",
+      "source_url": "https://webapi.yanoshin.jp/rd.php?https://www.release.tdnet.info/inbs/140120260213561274.pdf"
+    },
+    {
+      "path": "tickers/4004/raw/filings/tdnet/2025-11-13_1204895.json",
+      "doc_type": "filings",
+      "title": "2025-11-13_1204895",
+      "pub_date": "2025-11-13",
+      "topics": [
+        "filings"
+      ],
+      "fetched_at": "2026-05-26T14:50:25+09:00",
+      "source_url": "https://webapi.yanoshin.jp/rd.php?https://www.release.tdnet.info/inbs/140120251113599825.pdf"
+    },
+    {
+      "path": "tickers/4004/raw/filings/tdnet/2026-02-13_1225000.json",
+      "doc_type": "filings",
+      "title": "2026-02-13_1225000",
+      "pub_date": "2026-02-13",
+      "topics": [
+        "filings"
+      ],
+      "fetched_at": "2026-05-26T14:50:25+09:00",
+      "source_url": "https://webapi.yanoshin.jp/rd.php?https://www.release.tdnet.info/inbs/140120260213561241.pdf"
+    },
+    {
+      "path": "tickers/4004/raw/filings/tdnet/2026-02-13_1225003.json",
+      "doc_type": "filings",
+      "title": "2026-02-13_1225003",
+      "pub_date": "2026-02-13",
+      "topics": [
+        "filings"
+      ],
+      "fetched_at": "2026-05-26T14:50:25+09:00",
+      "source_url": "https://webapi.yanoshin.jp/rd.php?https://www.release.tdnet.info/inbs/140120260213560034.pdf"
+    },
+    {
+      "path": "tickers/4004/raw/filings/tdnet/2025-11-13_1204896.json",
+      "doc_type": "filings",
+      "title": "2025-11-13_1204896",
+      "pub_date": "2025-11-13",
+      "topics": [
+        "filings"
+      ],
+      "fetched_at": "2026-05-26T14:50:26+09:00",
+      "source_url": "https://webapi.yanoshin.jp/rd.php?https://www.release.tdnet.info/inbs/140120251113599920.pdf"
+    },
+    {
+      "path": "tickers/4004/raw/filings/tdnet/2025-12-01_1209537.json",
+      "doc_type": "filings",
+      "title": "2025-12-01_1209537",
+      "pub_date": "2025-12-01",
+      "topics": [
+        "filings"
+      ],
+      "fetched_at": "2026-05-26T14:50:25+09:00",
+      "source_url": "https://webapi.yanoshin.jp/rd.php?https://www.release.tdnet.info/inbs/140120251201512446.pdf"
+    },
+    {
+      "path": "tickers/4004/raw/filings/tdnet/2025-06-03_1159916.json",
+      "doc_type": "filings",
+      "title": "2025-06-03_1159916",
+      "pub_date": "2025-06-03",
+      "topics": [
+        "filings"
+      ],
+      "fetched_at": "2026-05-26T14:50:26+09:00",
+      "source_url": "https://webapi.yanoshin.jp/rd.php?https://www.release.tdnet.info/inbs/140120250603579721.pdf"
+    },
+    {
+      "path": "tickers/4004/raw/filings/tdnet/2026-02-13_1225002.json",
+      "doc_type": "filings",
+      "title": "2026-02-13_1225002",
+      "pub_date": "2026-02-13",
+      "topics": [
+        "filings"
+      ],
+      "fetched_at": "2026-05-26T14:50:25+09:00",
+      "source_url": "https://webapi.yanoshin.jp/rd.php?https://www.release.tdnet.info/inbs/140120260213559938.pdf"
+    },
+    {
+      "path": "tickers/4004/raw/filings/tdnet/2026-03-26_1234525.json",
+      "doc_type": "filings",
+      "title": "2026-03-26_1234525",
+      "pub_date": "2026-03-26",
+      "topics": [
+        "filings"
+      ],
+      "fetched_at": "2026-05-26T14:50:25+09:00",
+      "source_url": "https://webapi.yanoshin.jp/rd.php?https://www.release.tdnet.info/inbs/140120260326589588.pdf"
+    },
+    {
+      "path": "tickers/4004/raw/filings/tdnet/2025-08-07_1179766.json",
+      "doc_type": "filings",
+      "title": "2025-08-07_1179766",
+      "pub_date": "2025-08-07",
+      "topics": [
+        "filings"
+      ],
+      "fetched_at": "2026-05-26T14:50:26+09:00",
+      "source_url": "https://webapi.yanoshin.jp/rd.php?https://www.release.tdnet.info/inbs/140120250807534507.pdf"
+    },
+    {
+      "path": "tickers/4004/raw/filings/tdnet/2025-09-24_1192699.json",
+      "doc_type": "filings",
+      "title": "2025-09-24_1192699",
+      "pub_date": "2025-09-24",
+      "topics": [
+        "filings"
+      ],
+      "fetched_at": "2026-05-26T14:50:26+09:00",
+      "source_url": "https://webapi.yanoshin.jp/rd.php?https://www.release.tdnet.info/inbs/140120250924561244.pdf"
+    },
+    {
+      "path": "tickers/4004/raw/filings/tdnet/2025-08-01_1181636.json",
+      "doc_type": "filings",
+      "title": "2025-08-01_1181636",
+      "pub_date": "2025-08-01",
+      "topics": [
+        "filings"
+      ],
+      "fetched_at": "2026-05-26T14:50:26+09:00",
+      "source_url": "https://webapi.yanoshin.jp/rd.php?https://www.release.tdnet.info/inbs/140120250801527568.pdf"
+    },
+    {
+      "path": "tickers/4004/raw/filings/tdnet/2026-05-13_1247910.json",
+      "doc_type": "filings",
+      "title": "2026-05-13_1247910",
+      "pub_date": "2026-05-13",
+      "topics": [
+        "filings"
+      ],
+      "fetched_at": "2026-05-26T14:50:25+09:00",
+      "source_url": "https://webapi.yanoshin.jp/rd.php?https://www.release.tdnet.info/inbs/140120260430515599.pdf"
+    },
+    {
+      "path": "tickers/4004/raw/press_releases/.gitkeep",
+      "doc_type": "press_releases",
+      "title": ".gitkeep",
+      "pub_date": "",
+      "topics": [
+        "press_releases"
+      ],
+      "fetched_at": "",
+      "source_url": ""
+    }
+  ],
+  "topics": {
+    "transcripts": [
+      "tickers/4004/raw/transcripts/.gitkeep"
+    ],
+    "ir": [
+      "tickers/4004/raw/ir/.gitkeep"
+    ],
+    "news": [
+      "tickers/4004/raw/news/.gitkeep",
+      "tickers/4004/raw/news/2026-05-11/ｄメニューニュース_野村證券株式会社が株式会社レゾナック_ホールディングス_4004_株式の変更報告書を提出_-_ｄメニューニュース_6ff6a14e.md",
+      "tickers/4004/raw/news/2026-05-21/ｄメニューニュース_野村證券株式会社が株式会社レゾナック_ホールディングス_4004_株式の変更報告書を提出_-_ｄメニューニュース_d87a5b0e.md",
+      "tickers/4004/raw/news/2026-05-19/Excite_エキサイト_穴埋め熟語クイズ_Vol_4004_に漢字を入れて4つの熟語を完成させてください_-_Excite_エキサイト_b36f6448.md",
+      "tickers/4004/raw/news/2026-05-12/西日本新聞me_福岡_九州ニュース_写真_4004ページ目_-_西日本新聞me_fc4661a3.md",
+      "tickers/4004/raw/news/2026-05-15/simplywall_st_決算速報_アナリストがレゾナックホールディングス_TSE_4004_の目標株価を14_243円に引き上げた理由は以下の通_842917d2.md",
+      "tickers/4004/raw/news/2026-05-25/Yahoo_ファイナンス_株_レゾナック_ホールディングス_4004_今の株価の理由は_値動きの背景をAIが解説_-_Yahoo_ファイナンス_cf480993.md",
+      "tickers/4004/raw/news/2026-05-22/ｄメニューニュース_みずほ証券_株式会社が_株_レゾナック_ホールディングス_4004_株式の変更報告書を提出_-_ｄメニューニュース_06b8e345.md",
+      "tickers/4004/raw/news/2026-05-22/Excite_エキサイト_キャピタル_リサーチ_アンド_マネージメント_カンパニー_Capital_Research_and_Management_f3d15bc0.md",
+      "tickers/4004/raw/news/2026-05-13/Yahoo_ファイナンス_決算速報_レゾナック---26年12月期1Qは増益_経常利益は80_7_増_フィスコ_-_Yahoo_ファイナンス_633acc7e.md",
+      "tickers/4004/raw/news/2026-05-13/株探_レゾナック_ホールディングス_4004_上期最終を90_上方修正_決算速報_-_株探ニュース_-_株探_8561ced1.md",
+      "tickers/4004/raw/news/2026-05-13/Yahoo_ファイナンス_株_レゾナック_ホールディングス_4004_決算情報_-_Yahoo_ファイナンス_24ea4650.md",
+      "tickers/4004/raw/news/2026-05-13/日本経済新聞_レゾナック_ホールディングス_4004_レゾナックの26年1_3月期_純利益74_6_増_通期予想据え置き_日経会社情報_1e2a56b6.md",
+      "tickers/4004/raw/news/2026-05-13/日本経済新聞_レゾナック_-_日本経済新聞_ea289012.md",
+      "tickers/4004/raw/news/2026-05-07/PR_TIMES_パワー半導体用高品質SiCエピウェハーの高生産性製造技術_が_市村産業賞_貢献賞を受賞_-_PR_TIMES_7bd5636f.md"
+    ],
+    "filings": [
+      "tickers/4004/raw/filings/.gitkeep",
+      "tickers/4004/raw/filings/tdnet/2025-08-07_1179764.json",
+      "tickers/4004/raw/filings/tdnet/2026-05-13_1247909.json",
+      "tickers/4004/raw/filings/tdnet/2026-05-13_1247908.json",
+      "tickers/4004/raw/filings/tdnet/2025-08-07_1179765.json",
+      "tickers/4004/raw/filings/tdnet/2026-02-13_1225001.json",
+      "tickers/4004/raw/filings/tdnet/2025-11-13_1204895.json",
+      "tickers/4004/raw/filings/tdnet/2026-02-13_1225000.json",
+      "tickers/4004/raw/filings/tdnet/2026-02-13_1225003.json",
+      "tickers/4004/raw/filings/tdnet/2025-11-13_1204896.json",
+      "tickers/4004/raw/filings/tdnet/2025-12-01_1209537.json",
+      "tickers/4004/raw/filings/tdnet/2025-06-03_1159916.json",
+      "tickers/4004/raw/filings/tdnet/2026-02-13_1225002.json",
+      "tickers/4004/raw/filings/tdnet/2026-03-26_1234525.json",
+      "tickers/4004/raw/filings/tdnet/2025-08-07_1179766.json",
+      "tickers/4004/raw/filings/tdnet/2025-09-24_1192699.json",
+      "tickers/4004/raw/filings/tdnet/2025-08-01_1181636.json",
+      "tickers/4004/raw/filings/tdnet/2026-05-13_1247910.json"
+    ],
+    "press_releases": [
+      "tickers/4004/raw/press_releases/.gitkeep"
+    ]
+  }
+}

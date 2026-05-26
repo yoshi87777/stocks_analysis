@@ -1,0 +1,14 @@
+{
+  "fetched_at": "2026-05-26T14:50:26+09:00",
+  "fetcher": "scripts.fetchers.tdnet",
+  "fetcher_version": "0.1.0",
+  "source_url": "https://webapi.yanoshin.jp/rd.php?https://www.release.tdnet.info/inbs/140120260227571699.pdf",
+  "params": {
+    "ticker": "4203",
+    "id": "1229164",
+    "title": "自己株式の消却に関するお知らせ"
+  },
+  "sha256": "eba7ce79a54fe1e77a307bf5e15880f3745d6d3ad1ee7102530521dbbacf7c58",
+  "bytes": 328,
+  "notes": ""
+}

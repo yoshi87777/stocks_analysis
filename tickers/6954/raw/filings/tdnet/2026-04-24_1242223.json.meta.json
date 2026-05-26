@@ -1,0 +1,14 @@
+{
+  "fetched_at": "2026-05-26T14:50:38+09:00",
+  "fetcher": "scripts.fetchers.tdnet",
+  "fetcher_version": "0.1.0",
+  "source_url": "https://webapi.yanoshin.jp/rd.php?https://www.release.tdnet.info/inbs/140120260417505790.pdf",
+  "params": {
+    "ticker": "6954",
+    "id": "1242223",
+    "title": "剰余金の配当（期末配当）に関するお知らせ"
+  },
+  "sha256": "3a5b2c9a4bb8bd1ff12cd91a589d3c4dc6e63cc685d9d301df435ca111bcb8d1",
+  "bytes": 343,
+  "notes": ""
+}

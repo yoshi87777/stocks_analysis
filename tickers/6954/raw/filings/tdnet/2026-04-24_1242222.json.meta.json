@@ -1,0 +1,14 @@
+{
+  "fetched_at": "2026-05-26T14:50:38+09:00",
+  "fetcher": "scripts.fetchers.tdnet",
+  "fetcher_version": "0.1.0",
+  "source_url": "https://webapi.yanoshin.jp/rd.php?https://www.release.tdnet.info/inbs/140120260417505789.pdf",
+  "params": {
+    "ticker": "6954",
+    "id": "1242222",
+    "title": "2025年度 決算説明会資料"
+  },
+  "sha256": "1be837a45d4e2444fc747c39c707488e4a9ae3c19899072e6ed834ba93942cb4",
+  "bytes": 315,
+  "notes": ""
+}

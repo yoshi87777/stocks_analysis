@@ -1,0 +1,14 @@
+{
+  "fetched_at": "2026-05-26T14:50:18+09:00",
+  "fetcher": "scripts.fetchers.tdnet",
+  "fetcher_version": "0.1.0",
+  "source_url": "https://webapi.yanoshin.jp/rd.php?https://www.release.tdnet.info/inbs/140120260218564227.pdf",
+  "params": {
+    "ticker": "1306",
+    "id": "1227256",
+    "title": "NEXT FUNDS TOPIX連動型上場投信 中間決算短信"
+  },
+  "sha256": "21204e372e1a886abb1d2383d83b3e77779cef48cb3d04dbe487f2fbe5c95901",
+  "bytes": 345,
+  "notes": ""
+}

@@ -1,0 +1,14 @@
+{
+  "fetched_at": "2026-05-26T14:50:46+09:00",
+  "fetcher": "scripts.fetchers.tdnet",
+  "fetcher_version": "0.1.0",
+  "source_url": "https://webapi.yanoshin.jp/rd.php?https://www.release.tdnet.info/inbs/140120260508520672.pdf",
+  "params": {
+    "ticker": "7261",
+    "id": "1246238",
+    "title": "通期連結業績予想と実績値との差異及び個別業績の前期実績値との差異に関するお知らせ"
+  },
+  "sha256": "ce2a86b1ef9300786bf0ff1f37cffe1e63ec5f054c5590cf270d345c7561ed10",
+  "bytes": 397,
+  "notes": ""
+}

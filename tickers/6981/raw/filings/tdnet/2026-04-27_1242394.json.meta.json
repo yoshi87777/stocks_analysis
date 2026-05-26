@@ -1,0 +1,14 @@
+{
+  "fetched_at": "2026-05-26T14:50:38+09:00",
+  "fetcher": "scripts.fetchers.tdnet",
+  "fetcher_version": "0.1.0",
+  "source_url": "https://webapi.yanoshin.jp/rd.php?https://www.release.tdnet.info/inbs/140120260424510855.pdf",
+  "params": {
+    "ticker": "6981",
+    "id": "1242394",
+    "title": "当社のIT環境への不正アクセスに関するお知らせ（続報）"
+  },
+  "sha256": "988f5b047b9ea0606764a0e135ac6c6bab4780d8867e7f9aabcad10a1b56e743",
+  "bytes": 354,
+  "notes": ""
+}

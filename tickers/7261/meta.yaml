@@ -1,0 +1,26 @@
+code: "7261"
+name: "マツダ"
+exchange: TSE
+market: JP
+currency: JPY
+timezone: Asia/Tokyo
+fiscal_year_end: "03-31"
+asset_class: EQUITY
+sector: "輸送用機器"
+sub_sector: "自動車 (OEM, 中型)"
+industry: "Automobile Manufacturer"
+peers:
+  - "7203"  # トヨタ
+  - "7267"  # ホンダ
+  - "7201"  # 日産
+  - "7269"  # スズキ
+  - "7270"  # SUBARU
+tags: ["auto_oem", "north_america_heavy", "ice_skewed", "skyactiv"]
+data_sources:
+  prices: yfinance
+  filings: edinet
+  disclosures: tdnet
+  news: google_news_rss
+price_adjustment: split_and_dividend_adjusted
+irurl: "https://www.mazda.com/ja/investors/"
+edinet_code: ""

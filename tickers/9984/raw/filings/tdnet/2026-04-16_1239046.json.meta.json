@@ -1,0 +1,14 @@
+{
+  "fetched_at": "2026-05-26T14:50:46+09:00",
+  "fetcher": "scripts.fetchers.tdnet",
+  "fetcher_version": "0.1.0",
+  "source_url": "https://webapi.yanoshin.jp/rd.php?https://www.release.tdnet.info/inbs/140120260415504680.pdf",
+  "params": {
+    "ticker": "9984",
+    "id": "1239046",
+    "title": "外貨建シニア社債の発行に関するお知らせ"
+  },
+  "sha256": "0ee4277ffce09a959159c1aa5f2ef5bd685c989bd09b14c64514695c01b1e1d3",
+  "bytes": 355,
+  "notes": ""
+}

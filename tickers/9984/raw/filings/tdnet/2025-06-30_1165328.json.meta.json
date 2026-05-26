@@ -1,0 +1,14 @@
+{
+  "fetched_at": "2026-05-26T14:50:49+09:00",
+  "fetcher": "scripts.fetchers.tdnet",
+  "fetcher_version": "0.1.0",
+  "source_url": "https://webapi.yanoshin.jp/rd.php?https://www.release.tdnet.info/inbs/140120250630504237.pdf",
+  "params": {
+    "ticker": "9984",
+    "id": "1165328",
+    "title": "投資単位の引下げに関する考え方及び方針等について"
+  },
+  "sha256": "b4c0ad00cba3dc8caab778244d45e739428e77e23370c5e09b0aef342e8075ef",
+  "bytes": 370,
+  "notes": ""
+}

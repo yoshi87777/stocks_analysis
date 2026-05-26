@@ -1,0 +1,14 @@
+{
+  "fetched_at": "2026-05-26T14:50:18+09:00",
+  "fetcher": "scripts.fetchers.tdnet",
+  "fetcher_version": "0.1.0",
+  "source_url": "https://webapi.yanoshin.jp/rd.php?https://www.release.tdnet.info/inbs/140120260217563923.pdf",
+  "params": {
+    "ticker": "1306",
+    "id": "1227124",
+    "title": "上場投資信託（ETF）の受益権分割および売買単位変更に関するお知らせ"
+  },
+  "sha256": "eb3a815e8cc0898379720e516671653caa7cbda95b1d83097a246c42fd51a626",
+  "bytes": 385,
+  "notes": ""
+}

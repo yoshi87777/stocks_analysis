@@ -1,0 +1,26 @@
+code: "4004"
+name: "レゾナック・ホールディングス"
+exchange: TSE
+market: JP
+currency: JPY
+timezone: Asia/Tokyo
+fiscal_year_end: "12-31"
+asset_class: EQUITY
+sector: "化学"
+sub_sector: "総合化学 / 半導体材料"
+industry: "Diversified Chemicals"
+peers:
+  - "4063"  # 信越化学工業
+  - "4188"  # 三菱ケミカルグループ
+  - "4061"  # デンカ
+  - "4042"  # 東ソー
+  - "4045"  # 東亞合成
+tags: ["chemicals", "semicon_materials", "showa_denko"]
+data_sources:
+  prices: yfinance
+  filings: edinet
+  disclosures: tdnet
+  news: google_news_rss
+price_adjustment: split_and_dividend_adjusted
+irurl: "https://www.resonac.com/jp/ir/"
+edinet_code: ""

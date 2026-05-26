@@ -1,0 +1,14 @@
+{
+  "fetched_at": "2026-05-26T14:50:38+09:00",
+  "fetcher": "scripts.fetchers.tdnet",
+  "fetcher_version": "0.1.0",
+  "source_url": "https://webapi.yanoshin.jp/rd.php?https://www.release.tdnet.info/inbs/140120260129541767.pdf",
+  "params": {
+    "ticker": "6981",
+    "id": "1218972",
+    "title": "通期連結業績予想数値の修正に関するお知らせ"
+  },
+  "sha256": "9e98e939f39a25e5e8cffa2bfbe3e86670460500e989ba20f7430d8f8bfd35d8",
+  "bytes": 340,
+  "notes": ""
+}

@@ -1,0 +1,14 @@
+{
+  "fetched_at": "2026-05-26T14:50:25+09:00",
+  "fetcher": "scripts.fetchers.tdnet",
+  "fetcher_version": "0.1.0",
+  "source_url": "https://webapi.yanoshin.jp/rd.php?https://www.release.tdnet.info/inbs/140120260326589588.pdf",
+  "params": {
+    "ticker": "4004",
+    "id": "1234525",
+    "title": "2028年満期ユーロ円建転換社債型新株予約権付社債の転換価額の調整に関するお知らせ"
+  },
+  "sha256": "2ef99cdda298362e5774ba0a69513ff32cf4f7b8fd3a79e64a0318f13207f7e2",
+  "bytes": 404,
+  "notes": ""
+}

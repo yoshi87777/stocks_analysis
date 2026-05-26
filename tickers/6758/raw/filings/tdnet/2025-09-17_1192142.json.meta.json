@@ -1,0 +1,14 @@
+{
+  "fetched_at": "2026-05-26T14:50:34+09:00",
+  "fetcher": "scripts.fetchers.tdnet",
+  "fetcher_version": "0.1.0",
+  "source_url": "https://webapi.yanoshin.jp/rd.php?https://www.release.tdnet.info/inbs/140120250917558751.pdf",
+  "params": {
+    "ticker": "6758",
+    "id": "1192142",
+    "title": "金融事業のパーシャル・スピンオフに係る分配資産割合（確定見込値）のお知らせ"
+  },
+  "sha256": "6ceba558cb61b3abab009531832facfe25674dc6a53c4b45458e70061615a3ca",
+  "bytes": 400,
+  "notes": ""
+}

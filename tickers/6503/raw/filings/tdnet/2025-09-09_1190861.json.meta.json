@@ -1,0 +1,14 @@
+{
+  "fetched_at": "2026-05-26T14:50:34+09:00",
+  "fetcher": "scripts.fetchers.tdnet",
+  "fetcher_version": "0.1.0",
+  "source_url": "https://webapi.yanoshin.jp/rd.php?https://www.release.tdnet.info/inbs/140120250909555053.pdf",
+  "params": {
+    "ticker": "6503",
+    "id": "1190861",
+    "title": "米国Nozomi Networks社の完全子会社化について -OTセキュリティを含むSerendie関連事業の拡大-"
+  },
+  "sha256": "6f8227cd2333e7472276ac16942ab3a05fa150ab772570c12176c8f0688a8215",
+  "bytes": 395,
+  "notes": ""
+}

@@ -1,0 +1,14 @@
+{
+  "fetched_at": "2026-05-26T14:50:47+09:00",
+  "fetcher": "scripts.fetchers.tdnet",
+  "fetcher_version": "0.1.0",
+  "source_url": "https://webapi.yanoshin.jp/rd.php?https://www.release.tdnet.info/inbs/140120250731525181.pdf",
+  "params": {
+    "ticker": "7261",
+    "id": "1181202",
+    "title": "2026年３月期 通期連結業績予想の修正及び配当予想の修正に関するお知らせ"
+  },
+  "sha256": "d8e619edaae0aeed784660fa0c7fc0ee869c79cbbc87a0d4ad6661c6240a7219",
+  "bytes": 378,
+  "notes": ""
+}

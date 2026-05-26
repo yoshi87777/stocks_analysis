@@ -1,0 +1,26 @@
+code: "6503"
+name: "三菱電機"
+exchange: TSE
+market: JP
+currency: JPY
+timezone: Asia/Tokyo
+fiscal_year_end: "03-31"
+asset_class: EQUITY
+sector: "電気機器"
+sub_sector: "総合電機 / FA / インフラ"
+industry: "Diversified Industrial / Power Systems"
+peers:
+  - "6501"  # 日立製作所
+  - "6502"  # 東芝
+  - "6594"  # ニデック
+  - "6701"  # NEC
+  - "6702"  # 富士通
+tags: ["electrical", "factory_automation", "power", "hvac"]
+data_sources:
+  prices: yfinance
+  filings: edinet
+  disclosures: tdnet
+  news: google_news_rss
+price_adjustment: split_and_dividend_adjusted
+irurl: "https://www.mitsubishielectric.co.jp/ir/"
+edinet_code: ""

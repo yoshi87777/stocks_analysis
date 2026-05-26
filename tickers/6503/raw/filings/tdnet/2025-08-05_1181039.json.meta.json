@@ -1,0 +1,14 @@
+{
+  "fetched_at": "2026-05-26T14:50:34+09:00",
+  "fetcher": "scripts.fetchers.tdnet",
+  "fetcher_version": "0.1.0",
+  "source_url": "https://webapi.yanoshin.jp/rd.php?https://www.release.tdnet.info/inbs/140120250805530410.pdf",
+  "params": {
+    "ticker": "6503",
+    "id": "1181039",
+    "title": "自己株式の取得状況に関するお知らせ"
+  },
+  "sha256": "413ef867f5c08474df5b6a1f648a249d07b61b2f65c48bff96478ca629e526a7",
+  "bytes": 328,
+  "notes": ""
+}

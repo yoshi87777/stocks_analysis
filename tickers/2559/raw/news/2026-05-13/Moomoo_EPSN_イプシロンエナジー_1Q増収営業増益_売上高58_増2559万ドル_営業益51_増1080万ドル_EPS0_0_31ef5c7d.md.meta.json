@@ -1,0 +1,14 @@
+{
+  "fetched_at": "2026-05-26T14:46:53+09:00",
+  "fetcher": "scripts.fetchers.news",
+  "fetcher_version": "0.1.0",
+  "source_url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5za1RoQ2Jnb0hMUjhZbXJmdURZNUNmUHJoQU5FTnFORjJ6ODZaRnVzSko3dV8wQkItRFhISk9YeHlJTG1WUkwxUG1RSUxwS1FBSENR?oc=5",
+  "params": {
+    "ticker": "2559",
+    "query": "\"MAXIS全世界株式(オール・カントリー)上場投信\" OR \"2559\"",
+    "max_age_days": 30
+  },
+  "sha256": "f8a927b65e8edd1d255b8635327c53efef2350b4b4755f26bc3f5a540315230e",
+  "bytes": 749,
+  "notes": ""
+}

@@ -1,0 +1,14 @@
+{
+  "fetched_at": "2026-05-26T14:50:49+09:00",
+  "fetcher": "scripts.fetchers.tdnet",
+  "fetcher_version": "0.1.0",
+  "source_url": "https://webapi.yanoshin.jp/rd.php?https://www.release.tdnet.info/inbs/140120250605582282.pdf",
+  "params": {
+    "ticker": "9984",
+    "id": "1160302",
+    "title": "（開示事項の経過）当社子会社（LINEヤフー株式会社、証券コード4689）による自己株式の公開買付けの結果および取得終了に関するお知らせ"
+  },
+  "sha256": "03f52d4537abc69a895a9ff67e56a5cad299c42b7b542073216e2c3af3e89253",
+  "bytes": 486,
+  "notes": ""
+}

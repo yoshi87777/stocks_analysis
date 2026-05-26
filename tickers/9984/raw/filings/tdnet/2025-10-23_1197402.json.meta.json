@@ -1,0 +1,14 @@
+{
+  "fetched_at": "2026-05-26T14:50:48+09:00",
+  "fetcher": "scripts.fetchers.tdnet",
+  "fetcher_version": "0.1.0",
+  "source_url": "https://webapi.yanoshin.jp/rd.php?https://www.release.tdnet.info/inbs/140120251022576765.pdf",
+  "params": {
+    "ticker": "9984",
+    "id": "1197402",
+    "title": "外貨建ハイブリッド社債の発行に関するお知らせ"
+  },
+  "sha256": "caf37ed6f54ad67b8be7e7dae6e651bff7eecea1b20b506a8307ab68e71112aa",
+  "bytes": 364,
+  "notes": ""
+}

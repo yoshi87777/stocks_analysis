@@ -1,0 +1,14 @@
+{
+  "fetched_at": "2026-05-26T14:50:41+09:00",
+  "fetcher": "scripts.fetchers.tdnet",
+  "fetcher_version": "0.1.0",
+  "source_url": "https://webapi.yanoshin.jp/rd.php?https://www.release.tdnet.info/inbs/140120250807533721.pdf",
+  "params": {
+    "ticker": "7203",
+    "id": "1179911",
+    "title": "従業員に対する株式交付制度としての自己株式の処分に関するお知らせ"
+  },
+  "sha256": "0895a1ccd984161a94cbe16aad1a18289cd9134b91d2339850747cb0c0407578",
+  "bytes": 376,
+  "notes": ""
+}

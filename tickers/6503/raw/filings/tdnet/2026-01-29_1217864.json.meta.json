@@ -1,0 +1,14 @@
+{
+  "fetched_at": "2026-05-26T14:50:33+09:00",
+  "fetcher": "scripts.fetchers.tdnet",
+  "fetcher_version": "0.1.0",
+  "source_url": "https://webapi.yanoshin.jp/rd.php?https://www.release.tdnet.info/inbs/140120260128540282.pdf",
+  "params": {
+    "ticker": "6503",
+    "id": "1217864",
+    "title": "米国Nozomi Networks,Inc.の完全子会社化完了に関するお知らせ"
+  },
+  "sha256": "06b5ab0457fb3f8c20399344f10f8967967eb5fce8d7648e2acfdb85cb93a8b3",
+  "bytes": 354,
+  "notes": ""
+}

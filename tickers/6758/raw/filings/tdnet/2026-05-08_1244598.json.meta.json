@@ -1,0 +1,14 @@
+{
+  "fetched_at": "2026-05-26T14:50:31+09:00",
+  "fetcher": "scripts.fetchers.tdnet",
+  "fetcher_version": "0.1.0",
+  "source_url": "https://webapi.yanoshin.jp/rd.php?https://www.release.tdnet.info/inbs/140120260507518814.pdf",
+  "params": {
+    "ticker": "6758",
+    "id": "1244598",
+    "title": "自己株式の取得枠設定及び自己株式の消却に関するお知らせ"
+  },
+  "sha256": "1688fc822c64895ace41cf41e3fb793bd979e8982a3d2bef8c03f5dfc787206f",
+  "bytes": 370,
+  "notes": ""
+}

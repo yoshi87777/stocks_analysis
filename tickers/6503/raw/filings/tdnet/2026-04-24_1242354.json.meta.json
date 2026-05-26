@@ -1,0 +1,14 @@
+{
+  "fetched_at": "2026-05-26T14:50:32+09:00",
+  "fetcher": "scripts.fetchers.tdnet",
+  "fetcher_version": "0.1.0",
+  "source_url": "https://webapi.yanoshin.jp/rd.php?https://www.release.tdnet.info/inbs/140120260424510662.pdf",
+  "params": {
+    "ticker": "6503",
+    "id": "1242354",
+    "title": "鴻海精密工業と自動車機器事業の共同運営を通じた戦略的提携の検討開始に合意"
+  },
+  "sha256": "b64ce2e25acca297d29401c8ee000efbd3a08b9f759d598f59f86c5f2b84efe7",
+  "bytes": 385,
+  "notes": ""
+}

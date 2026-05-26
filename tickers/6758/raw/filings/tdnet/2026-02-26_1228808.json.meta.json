@@ -1,0 +1,14 @@
+{
+  "fetched_at": "2026-05-26T14:50:32+09:00",
+  "fetcher": "scripts.fetchers.tdnet",
+  "fetcher_version": "0.1.0",
+  "source_url": "https://webapi.yanoshin.jp/rd.php?https://www.release.tdnet.info/inbs/140120260226569920.pdf",
+  "params": {
+    "ticker": "6758",
+    "id": "1228808",
+    "title": "自己株式取得に係る事項の一部変更（取得枠の拡大）に関するお知らせ（会社法第459条第１項の規定による定款の定めに基づく取締役会決議による自己株式の取得）"
+  },
+  "sha256": "c4ffc253f11587def75a12e5cb9a6a33fd442f359ef7cede45c75251fac5208c",
+  "bytes": 511,
+  "notes": ""
+}

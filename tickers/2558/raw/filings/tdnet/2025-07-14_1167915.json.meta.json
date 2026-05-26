@@ -1,0 +1,14 @@
+{
+  "fetched_at": "2026-05-26T14:50:20+09:00",
+  "fetcher": "scripts.fetchers.tdnet",
+  "fetcher_version": "0.1.0",
+  "source_url": "https://webapi.yanoshin.jp/rd.php?https://www.release.tdnet.info/inbs/140120250714513933.pdf",
+  "params": {
+    "ticker": "2558",
+    "id": "1167915",
+    "title": "ＭＡＸＩＳ 米国株式（Ｓ＆Ｐ５００）上場投信 決算短信（2025年6月期）"
+  },
+  "sha256": "4c2c73d09f33ba723314ad15fe909a2d1b0af0787b2bbbcec03cf8bae84c4c10",
+  "bytes": 395,
+  "notes": ""
+}

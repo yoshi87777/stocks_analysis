@@ -1,0 +1,14 @@
+{
+  "fetched_at": "2026-05-26T14:50:41+09:00",
+  "fetcher": "scripts.fetchers.tdnet",
+  "fetcher_version": "0.1.0",
+  "source_url": "https://webapi.yanoshin.jp/rd.php?https://www.release.tdnet.info/inbs/140120250603579522.pdf",
+  "params": {
+    "ticker": "7203",
+    "id": "1159944",
+    "title": "自己株式の公開買付けの予定及び自己株式取得に係る事項の決定並びに自己株式の消却に関するお知らせ"
+  },
+  "sha256": "aafe2e8b9176cabc0b4bf59424b65b21f14609c4364dbd88a1486b004aa2f43c",
+  "bytes": 421,
+  "notes": ""
+}

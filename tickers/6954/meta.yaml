@@ -1,0 +1,26 @@
+code: "6954"
+name: "ファナック"
+exchange: TSE
+market: JP
+currency: JPY
+timezone: Asia/Tokyo
+fiscal_year_end: "03-31"
+asset_class: EQUITY
+sector: "電気機器"
+sub_sector: "FA / 産業用ロボット / CNC"
+industry: "Factory Automation / Industrial Robotics"
+peers:
+  - "6594"  # ニデック
+  - "6361"  # 荏原製作所
+  - "6473"  # ジェイテクト
+  - "6324"  # ハーモニック・ドライブ・システムズ
+  - "6201"  # 豊田自動織機
+tags: ["robotics", "factory_automation", "machine_tool", "china_capex_proxy"]
+data_sources:
+  prices: yfinance
+  filings: edinet
+  disclosures: tdnet
+  news: google_news_rss
+price_adjustment: split_and_dividend_adjusted
+irurl: "https://www.fanuc.co.jp/ja/ir/index.html"
+edinet_code: ""

@@ -1,0 +1,14 @@
+{
+  "fetched_at": "2026-05-26T14:50:47+09:00",
+  "fetcher": "scripts.fetchers.tdnet",
+  "fetcher_version": "0.1.0",
+  "source_url": "https://webapi.yanoshin.jp/rd.php?https://www.release.tdnet.info/inbs/140120260302574007.pdf",
+  "params": {
+    "ticker": "9984",
+    "id": "1229943",
+    "title": "PayPay株式会社による米国預託株式の米国内での新規公開に向けたロードショー開始に関するお知らせ"
+  },
+  "sha256": "b8ee2bf74e435abe7e1a7b05db51ee7e5da2e41a4f72e48ef85e8a1a0a260815",
+  "bytes": 433,
+  "notes": ""
+}

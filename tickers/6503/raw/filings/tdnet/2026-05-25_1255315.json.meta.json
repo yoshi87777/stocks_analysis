@@ -1,0 +1,14 @@
+{
+  "fetched_at": "2026-05-26T14:50:32+09:00",
+  "fetcher": "scripts.fetchers.tdnet",
+  "fetcher_version": "0.1.0",
+  "source_url": "https://webapi.yanoshin.jp/rd.php?https://www.release.tdnet.info/inbs/140120260522545728.pdf",
+  "params": {
+    "ticker": "6503",
+    "id": "1255315",
+    "title": "退職給付信託返還益（特別利益）の計上に関するお知らせ"
+  },
+  "sha256": "a0b5c7b530663dd72c64e435d285661751a85908e0defccf1c5589620a78dff5",
+  "bytes": 355,
+  "notes": ""
+}

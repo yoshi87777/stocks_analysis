@@ -1,0 +1,14 @@
+{
+  "fetched_at": "2026-05-26T14:50:41+09:00",
+  "fetcher": "scripts.fetchers.tdnet",
+  "fetcher_version": "0.1.0",
+  "source_url": "https://webapi.yanoshin.jp/rd.php?https://www.release.tdnet.info/inbs/140120250612588218.pdf",
+  "params": {
+    "ticker": "7203",
+    "id": "1161627",
+    "title": "役員人事に関するお知らせ"
+  },
+  "sha256": "0c971cebfef29b031d05198a5b06506b09de97ec7c221e775f4f0ece4d933b58",
+  "bytes": 316,
+  "notes": ""
+}

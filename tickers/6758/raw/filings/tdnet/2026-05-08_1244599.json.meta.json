@@ -1,0 +1,14 @@
+{
+  "fetched_at": "2026-05-26T14:50:31+09:00",
+  "fetcher": "scripts.fetchers.tdnet",
+  "fetcher_version": "0.1.0",
+  "source_url": "https://webapi.yanoshin.jp/rd.php?https://www.release.tdnet.info/inbs/140120260507518857.pdf",
+  "params": {
+    "ticker": "6758",
+    "id": "1244599",
+    "title": "2025年度個別決算における関係会社株式評価損及び関係会社事業損失引当金繰入額計上のお知らせ"
+  },
+  "sha256": "dc441af6ea500111f3b9cfa7f9ab481412c88df4afe92da183514ffa8576e33d",
+  "bytes": 419,
+  "notes": ""
+}

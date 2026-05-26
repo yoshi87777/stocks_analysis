@@ -1,0 +1,14 @@
+{
+  "fetched_at": "2026-05-26T14:50:39+09:00",
+  "fetcher": "scripts.fetchers.tdnet",
+  "fetcher_version": "0.1.0",
+  "source_url": "https://webapi.yanoshin.jp/rd.php?https://www.release.tdnet.info/inbs/140120251030582252.pdf",
+  "params": {
+    "ticker": "6981",
+    "id": "1199202",
+    "title": "中間連結会計期間の業績予想数値と実績値の差異及び通期連結業績予想数値の修正に関するお知らせ"
+  },
+  "sha256": "fd7cea11f7c7b3d05fbbf1294490c05f68b50074c1c32595a0393017cbb2afe4",
+  "bytes": 412,
+  "notes": ""
+}

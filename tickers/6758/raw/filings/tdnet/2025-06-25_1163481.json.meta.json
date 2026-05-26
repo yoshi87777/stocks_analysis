@@ -1,0 +1,14 @@
+{
+  "fetched_at": "2026-05-26T14:50:36+09:00",
+  "fetcher": "scripts.fetchers.tdnet",
+  "fetcher_version": "0.1.0",
+  "source_url": "https://webapi.yanoshin.jp/rd.php?https://www.release.tdnet.info/inbs/140120250624598512.pdf",
+  "params": {
+    "ticker": "6758",
+    "id": "1163481",
+    "title": "譲渡制限付株式ユニット（RSU）の付与に関するお知らせ"
+  },
+  "sha256": "265b4c236b69c7bc8a00b51c04c0eea19b8f90870485f38210e6ee5ca6651c89",
+  "bytes": 364,
+  "notes": ""
+}

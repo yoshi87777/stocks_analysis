@@ -1,0 +1,14 @@
+{
+  "fetched_at": "2026-05-26T14:50:38+09:00",
+  "fetcher": "scripts.fetchers.tdnet",
+  "fetcher_version": "0.1.0",
+  "source_url": "https://webapi.yanoshin.jp/rd.php?https://www.release.tdnet.info/inbs/140120260226570047.pdf",
+  "params": {
+    "ticker": "6981",
+    "id": "1229726",
+    "title": "マイクロ一次電池事業の譲渡完了に関するお知らせ"
+  },
+  "sha256": "7589d66a729bba0236ecfc04d08f24912c3a4588acf998cb8f77f1c318c02106",
+  "bytes": 346,
+  "notes": ""
+}

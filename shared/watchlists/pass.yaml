@@ -1,0 +1,12 @@
+# Banked / Pass — looked at once, decided to pass. Keep rationale.
+# Useful as a "do not buy again unless these conditions change" archive.
+name: pass
+description: "見たがパス。再検討条件を rationale に書く。"
+tickers: []
+# Example:
+# tickers:
+#   - code: "4661"
+#     name: "オリエンタルランド"
+#     passed_at: "2026-04-30"
+#     rationale: "PER 60x で割高、来園者数が踊り場"
+#     revisit_if: "PER < 35x or 来園者数 YoY +5% 復活"

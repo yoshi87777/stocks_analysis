@@ -1,0 +1,14 @@
+{
+  "fetched_at": "2026-05-26T14:47:24+09:00",
+  "fetcher": "scripts.fetchers.news",
+  "fetcher_version": "0.1.0",
+  "source_url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9oaVJGV0dZQWh4cUZmQ0RvVUpsaWRtMzNxZVdsblVPUjZlU0lRdy1obmhzRlNsMkJ5eVNZX2R1bzVUbTRPMDZZX3JBc3NjM0JyaXc?oc=5",
+  "params": {
+    "ticker": "9984",
+    "query": "\"ソフトバンクグループ\" OR \"9984\"",
+    "max_age_days": 30
+  },
+  "sha256": "03542b449d745701959867d0ff0797b2fa6e47cde722209d0597ac2139bd05c1",
+  "bytes": 902,
+  "notes": ""
+}

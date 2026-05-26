@@ -1,0 +1,14 @@
+{
+  "fetched_at": "2026-05-26T14:50:26+09:00",
+  "fetcher": "scripts.fetchers.tdnet",
+  "fetcher_version": "0.1.0",
+  "source_url": "https://webapi.yanoshin.jp/rd.php?https://www.release.tdnet.info/inbs/140120260330592342.pdf",
+  "params": {
+    "ticker": "4203",
+    "id": "1235369",
+    "title": "取締役候補者の追加に関するお知らせ"
+  },
+  "sha256": "3d45b7f0343bfa51db9c183fd254d5da249be57cb272dbee2453d629ee842d47",
+  "bytes": 334,
+  "notes": ""
+}

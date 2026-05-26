@@ -1,0 +1,14 @@
+{
+  "fetched_at": "2026-05-26T14:50:33+09:00",
+  "fetcher": "scripts.fetchers.tdnet",
+  "fetcher_version": "0.1.0",
+  "source_url": "https://webapi.yanoshin.jp/rd.php?https://www.release.tdnet.info/inbs/140120260203545851.pdf",
+  "params": {
+    "ticker": "6503",
+    "id": "1219515",
+    "title": "ネクストステージ支援制度特別措置の結果等について"
+  },
+  "sha256": "8b5c4f60b97f67e5c2e23cdb031e8e59c087a2f239ed02d87d5dbf3d2d7481d5",
+  "bytes": 349,
+  "notes": ""
+}

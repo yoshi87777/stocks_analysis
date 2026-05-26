@@ -1,0 +1,14 @@
+{
+  "fetched_at": "2026-05-26T14:50:32+09:00",
+  "fetcher": "scripts.fetchers.tdnet",
+  "fetcher_version": "0.1.0",
+  "source_url": "https://webapi.yanoshin.jp/rd.php?https://www.release.tdnet.info/inbs/140120260204546712.pdf",
+  "params": {
+    "ticker": "6758",
+    "id": "1220041",
+    "title": "自己株式取得に係る事項の一部変更（取得枠の拡大）に関するお知らせ"
+  },
+  "sha256": "2550154b2e282756c45b4c7b60603e1aa502210192dab42c786c94d46c26c6a2",
+  "bytes": 385,
+  "notes": ""
+}

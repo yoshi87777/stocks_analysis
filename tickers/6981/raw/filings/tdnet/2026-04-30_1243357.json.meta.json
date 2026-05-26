@@ -1,0 +1,14 @@
+{
+  "fetched_at": "2026-05-26T14:50:37+09:00",
+  "fetcher": "scripts.fetchers.tdnet",
+  "fetcher_version": "0.1.0",
+  "source_url": "https://webapi.yanoshin.jp/rd.php?https://www.release.tdnet.info/inbs/140120260429514093.pdf",
+  "params": {
+    "ticker": "6981",
+    "id": "1243357",
+    "title": "自己株式取得に係る事項の決定及び自己株式消却に係る事項の決定 に関するお知らせ"
+  },
+  "sha256": "270722dddebe10aac970056eb92114cd2465ae0a45a47fee8bda4f113a38ed57",
+  "bytes": 392,
+  "notes": ""
+}

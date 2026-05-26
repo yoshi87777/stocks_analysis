@@ -1,0 +1,24 @@
+code: "2559"
+name: "MAXIS全世界株式(オール・カントリー)上場投信"
+exchange: TSE
+market: JP
+currency: JPY
+timezone: Asia/Tokyo
+fiscal_year_end: "12-08"
+asset_class: ETF
+sector: "指数連動"
+sub_sector: "MSCI ACWI (Global)"
+industry: "ETF / Index Fund"
+peers:
+  - "2563"  # iShares MSCI ACWI
+  - "1554"  # 上場ACWI
+  - "1657"  # iShares MSCI Kokusai
+tags: ["index", "acwi", "global_equity", "jpy_unhedged"]
+data_sources:
+  prices: yfinance
+  filings: edinet
+  disclosures: tdnet
+  news: google_news_rss
+price_adjustment: split_and_dividend_adjusted
+irurl: "https://maxis.mam.mufg.jp/etf/2559/"
+edinet_code: ""

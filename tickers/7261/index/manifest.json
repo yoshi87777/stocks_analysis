@@ -1,0 +1,834 @@
+{
+  "ticker": "7261",
+  "updated_at": "2026-05-26T14:54:59+09:00",
+  "entries": [
+    {
+      "path": "tickers/7261/raw/transcripts/.gitkeep",
+      "doc_type": "transcripts",
+      "title": ".gitkeep",
+      "pub_date": "",
+      "topics": [
+        "transcripts"
+      ],
+      "fetched_at": "",
+      "source_url": ""
+    },
+    {
+      "path": "tickers/7261/raw/ir/.gitkeep",
+      "doc_type": "ir",
+      "title": ".gitkeep",
+      "pub_date": "",
+      "topics": [
+        "ir"
+      ],
+      "fetched_at": "",
+      "source_url": ""
+    },
+    {
+      "path": "tickers/7261/raw/news/.gitkeep",
+      "doc_type": "news",
+      "title": ".gitkeep",
+      "pub_date": "",
+      "topics": [
+        "news"
+      ],
+      "fetched_at": "",
+      "source_url": ""
+    },
+    {
+      "path": "tickers/7261/raw/news/2026-05-21/Car_Watch_マツダ_新型_CX-5_発売_S_G_L_の3グレード設定で価格は330万円_430万6500円_-_Car_Watch_c2e37d33.md",
+      "doc_type": "news",
+      "title": "Car_Watch_マツダ_新型_CX-5_発売_S_G_L_の3グレード設定で価格は330万円_430万6500円_-_Car_Watch_c2e37d33",
+      "pub_date": "",
+      "topics": [
+        "news"
+      ],
+      "fetched_at": "2026-05-26T14:47:20+09:00",
+      "source_url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9iNXlzdzlNZXpNTms4RVlCQ0ZGRjg4N0dzd2x3QlpRUGxzSXZvYnFKU09VczJuS1Rhenp6UmJwMmRrMllZNVBpOEZCWjVKZGNRM09tWHdPeUlHY2ZmOUxnSGJHQW4?oc=5"
+    },
+    {
+      "path": "tickers/7261/raw/news/2026-05-21/日本経済新聞_マツダ_CX-5_刷新_安さ際立つ330万円_旧デミオ廃止で一本足の賭け_-_日本経済新聞_14ec919f.md",
+      "doc_type": "news",
+      "title": "日本経済新聞_マツダ_CX-5_刷新_安さ際立つ330万円_旧デミオ廃止で一本足の賭け_-_日本経済新聞_14ec919f",
+      "pub_date": "",
+      "topics": [
+        "news"
+      ],
+      "fetched_at": "2026-05-26T14:47:20+09:00",
+      "source_url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9YVG5sMHZWYUszb0RHbUNmeDVrVUsteDFzWXBDTkxFeC10ZWpsRXRCZGdJcnV3YlVRdWhCN2c0cDltOHdXakNweEpQQVFOQ1N3eW1ZZnlWYU82b1hYS0pDYi05R3V0eFZQUTl1VA?oc=5"
+    },
+    {
+      "path": "tickers/7261/raw/news/2026-05-21/日経クロステック_マツダ_新型CX-5にMHEV設定_電子プラットフォーム刷新_-_日経クロステック_7cde9943.md",
+      "doc_type": "news",
+      "title": "日経クロステック_マツダ_新型CX-5にMHEV設定_電子プラットフォーム刷新_-_日経クロステック_7cde9943",
+      "pub_date": "",
+      "topics": [
+        "news"
+      ],
+      "fetched_at": "2026-05-26T14:47:20+09:00",
+      "source_url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5xQUVxc0tWeW01Mm9jMno3aVJPbVRwQ3lFa0pFQ195YTdKd2lKM1dqTG9IVG5FZVZRNU5XS1ZLTUl3Z1FGTVZMRXZPRTZqbW1xd2Zsel9PSmZVQlF3OWw3TzRaT2QzSEFMOEt6cQ?oc=5"
+    },
+    {
+      "path": "tickers/7261/raw/news/2026-05-21/MAZDA_NEWSROOM_綾瀬はるかさん_マツダのブランドアンバサダーに就任_-_MAZDA_NEWSROOM_11896319.md",
+      "doc_type": "news",
+      "title": "MAZDA_NEWSROOM_綾瀬はるかさん_マツダのブランドアンバサダーに就任_-_MAZDA_NEWSROOM_11896319",
+      "pub_date": "",
+      "topics": [
+        "news"
+      ],
+      "fetched_at": "2026-05-26T14:47:20+09:00",
+      "source_url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9EMVdDN1Uxb3ZuYUhKZDR2UURiU0RUMkJISHRQTWNzUlN3NkpLMzgyU3JHVHNXSG93WEZ5ZFAzTTh2Tjl4a2kzX0RaZEhTWXFpWEZkMHFZVVB6MC1DMzdQZW1Vd25BT2JOQ1drM0x5bnU1ZElLcUNBTUdKU3c?oc=5"
+    },
+    {
+      "path": "tickers/7261/raw/news/2026-05-21/webCG_綾瀬はるかがマツダのブランドアンバサダーに_新型_マツダCX-5_の魅力をアピール_ニュース_-_webCG_6d3590f4.md",
+      "doc_type": "news",
+      "title": "webCG_綾瀬はるかがマツダのブランドアンバサダーに_新型_マツダCX-5_の魅力をアピール_ニュース_-_webCG_6d3590f4",
+      "pub_date": "",
+      "topics": [
+        "news"
+      ],
+      "fetched_at": "2026-05-26T14:47:20+09:00",
+      "source_url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE01TWx2YkxOYzQ4NkwzZXhET2I0SHU1Y3ZMcFo5M3FYd2NqUzZNYXViQkl3UWdpaFBUVDgtdVFyajdQNHd6bGRKZ2ZxOVNJV1nSAVJBVV95cUxPd0drellmOWNpRmJzLWpreHNfQnB6X1l5SGloaHBmbjFtTHFGZElBX2pDVUtMeExrbTlHRE5INUN5SzJzRXZqTzZUb1UzbW5fRlZn?oc=5"
+    },
+    {
+      "path": "tickers/7261/raw/news/2026-05-21/webCG_マツダが3代目となる新型_CX-5_を発売_価格は330万円から_ニュース_-_webCG_fb21f771.md",
+      "doc_type": "news",
+      "title": "webCG_マツダが3代目となる新型_CX-5_を発売_価格は330万円から_ニュース_-_webCG_fb21f771",
+      "pub_date": "",
+      "topics": [
+        "news"
+      ],
+      "fetched_at": "2026-05-26T14:47:20+09:00",
+      "source_url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9zY19YT3JMOVIzMW9QRW9ZN0hRaExQMVQtNnh5MkUwTlRrN00za01vNF9oSkRacGhzMndLbDFpREFKd2xIbUNZMWFVT05sajTSAVJBVV95cUxNLWt6NVBZZC1NbWk3ZE00ejdHcXQ5TTNpRUZDVzR1TEZMMkVWWlppQUZ1bWRabXFveUhJajQ1amhIdXZJSmhKOGVHcUMwYVotaUtR?oc=5"
+    },
+    {
+      "path": "tickers/7261/raw/news/2026-05-21/webCG_マツダの主力SUV_CX-5_が3代目にフルモデルチェンジ_ブランドの新境地を示すその走りを報告する_-_webCG_cc919433.md",
+      "doc_type": "news",
+      "title": "webCG_マツダの主力SUV_CX-5_が3代目にフルモデルチェンジ_ブランドの新境地を示すその走りを報告する_-_webCG_cc919433",
+      "pub_date": "",
+      "topics": [
+        "news"
+      ],
+      "fetched_at": "2026-05-26T14:47:20+09:00",
+      "source_url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFA1SHFNNXFoczFHdE5wNlRBbktYSFZWSmc0UEoybDdQTmNuWnlWTzM1ZXpuQWxQbkUwb1c5WkczUTdJcXpYUlNpSlhWLUlYYTDSAVJBVV95cUxPMzdpMEE4Ym5xSDBNY0Y2NkRsSVdueGtFZ01nWDAzZ0ExcGNub1dVT1d4NXpBZUJrYVpzNDgtM2Exd0dxc0tRVVA1bWtyaGpWSVp3?oc=5"
+    },
+    {
+      "path": "tickers/7261/raw/news/2026-05-21/朝日新聞_マツダが_CX-5_を刷新_綾瀬はるかさん起用_顧客拡大なるか_-_朝日新聞_89d21b88.md",
+      "doc_type": "news",
+      "title": "朝日新聞_マツダが_CX-5_を刷新_綾瀬はるかさん起用_顧客拡大なるか_-_朝日新聞_89d21b88",
+      "pub_date": "",
+      "topics": [
+        "news"
+      ],
+      "fetched_at": "2026-05-26T14:47:20+09:00",
+      "source_url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1oQlF2UERQZUJZekdndkEzNDloOE95ODRXS21lTlN4MzJTS2JUNEsyYS1WdmZtSU5sTXMyVUFTSlJ2aHZDdGRWbXA3REtpVndURkEzb1laVHpQRDJqengzREFtXzExSlk?oc=5"
+    },
+    {
+      "path": "tickers/7261/raw/news/2026-05-21/GQ_Japan_感性に深く寄り添うSUV_新型マツダCX-5_L詳報_-_GQ_Japan_fd90eb06.md",
+      "doc_type": "news",
+      "title": "GQ_Japan_感性に深く寄り添うSUV_新型マツダCX-5_L詳報_-_GQ_Japan_fd90eb06",
+      "pub_date": "",
+      "topics": [
+        "news"
+      ],
+      "fetched_at": "2026-05-26T14:47:20+09:00",
+      "source_url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5iZU40Q0xXdFBkNkNsb21IaWlSOWU5QmZIZVR0VVNtRmRPdkNiX0x4VUNVZlFuWXFicGI4OFlTRkVMazItc212aFcyaW9ZcmhmOG0zLTlqTk40dlJDS1ZVb3J2X0k1Zw?oc=5"
+    },
+    {
+      "path": "tickers/7261/raw/news/2026-05-21/GQ_Japan_マツダの新たなる傑作_新型マツダCX-5_L試乗記_-_GQ_Japan_d4eba0b5.md",
+      "doc_type": "news",
+      "title": "GQ_Japan_マツダの新たなる傑作_新型マツダCX-5_L試乗記_-_GQ_Japan_d4eba0b5",
+      "pub_date": "",
+      "topics": [
+        "news"
+      ],
+      "fetched_at": "2026-05-26T14:47:20+09:00",
+      "source_url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5DOU9XMGRuNFZjYUF0R3JOSWdLdWl4Z3AycHY4b0pVWW1oal9sV3h4NGJfcjI5cDJMTkZjYlRvYm80OW1GVVpjM1hUX1BUVWdjU25FM1FMZWRhRldwMXppOE1LWmphQQ?oc=5"
+    },
+    {
+      "path": "tickers/7261/raw/news/2026-05-21/Car_Watch_マツダ新型_CX-5_公道初試乗_2WDと4WDで乗り味はどう違う_-_Car_Watch_271a5083.md",
+      "doc_type": "news",
+      "title": "Car_Watch_マツダ新型_CX-5_公道初試乗_2WDと4WDで乗り味はどう違う_-_Car_Watch_271a5083",
+      "pub_date": "",
+      "topics": [
+        "news"
+      ],
+      "fetched_at": "2026-05-26T14:47:20+09:00",
+      "source_url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE0tSXFONm1XaFFWckNFMlRiN1U0Q1Z2MTFHWVNKRUxaclZsVklhb1lZWHVrbDBRX2tycERxdERjNzZBNlh1ODhDbHNkMXZVMndCM0Nta2M3dkI4YUZnQ2tXTFFmYnB0VUU2Y2FjaV90MUVNNUU?oc=5"
+    },
+    {
+      "path": "tickers/7261/raw/news/2026-05-26/Motor_Fan_新型マツダ_CX-5_を先代と徹底比較_9年ぶりのフルチェンジで走り_インパネ_後席の広さが劇的進化_-_Motor_F_02fa0564.md",
+      "doc_type": "news",
+      "title": "Motor_Fan_新型マツダ_CX-5_を先代と徹底比較_9年ぶりのフルチェンジで走り_インパネ_後席の広さが劇的進化_-_Motor_F_02fa0564",
+      "pub_date": "",
+      "topics": [
+        "news"
+      ],
+      "fetched_at": "2026-05-26T14:47:20+09:00",
+      "source_url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9KdVZfSm9QeWFaVi00SHY3OXdNQkFGWlppa3gtQ2VCSDYxY0tma2VpLW5BdHVYazFfMkNac3BCR25TT1FTSWtBZGhHNk44ZktkVzF2XzJzbVg5SHo0ZnRjdERvSW9ieGQx?oc=5"
+    },
+    {
+      "path": "tickers/7261/raw/news/2026-05-26/Yahoo_ニュース_マツダ_新型CX-5_9年ぶり全面刷新_新旧で比較_くるまのニュース_-_Yahoo_ニュース_951ea55e.md",
+      "doc_type": "news",
+      "title": "Yahoo_ニュース_マツダ_新型CX-5_9年ぶり全面刷新_新旧で比較_くるまのニュース_-_Yahoo_ニュース_951ea55e",
+      "pub_date": "",
+      "topics": [
+        "news"
+      ],
+      "fetched_at": "2026-05-26T14:47:20+09:00",
+      "source_url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBLc1RBamlDbjVJQ29sWm10cjVLTmJkb1IyV0t1ZTZyVktyZGUtdkpRcG5teUhwSjZabV9rYXNVVW1pdjNuWEpCV3NOMEhQV2hxMnFzeDNwaG9DVmFPc09FT1hBcGxMTnFMMEZfcUwtVUtDUkdnQ2xBX2pTMmFhRUk?oc=5"
+    },
+    {
+      "path": "tickers/7261/raw/news/2026-05-26/日テレNEWS_NNN_広島の物作りの魅力と誇りを感じて_マツダ_新型_CX-5_広島駅に展示_2026年5月25日掲載_広テレ_NEWS_NN_f34b9798.md",
+      "doc_type": "news",
+      "title": "日テレNEWS_NNN_広島の物作りの魅力と誇りを感じて_マツダ_新型_CX-5_広島駅に展示_2026年5月25日掲載_広テレ_NEWS_NN_f34b9798",
+      "pub_date": "",
+      "topics": [
+        "news"
+      ],
+      "fetched_at": "2026-05-26T14:47:20+09:00",
+      "source_url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNRDhYZEZuZ2ZOZkhPamxaRWVyWTFUSm9XN3N4cjhnV2VtVTlkX0J0cHVLbUVMMGJXeTFrY2l4Y2VQd0YwbGdpSGpHSEE4NVlXWnVYV1FTRHZtVUdFMEhiZUxvZkV3MUJWdzJaUDV3RlMtZ3JZcjJkYlBEWHlvdjQ5bWFPMHJESms?oc=5"
+    },
+    {
+      "path": "tickers/7261/raw/news/2026-05-26/carview_マツダ_新型CX-5_9年ぶり全面刷新_新旧で比較_くるまのニュース_自動車情報_ニュース_-_carview_e428c3fe.md",
+      "doc_type": "news",
+      "title": "carview_マツダ_新型CX-5_9年ぶり全面刷新_新旧で比較_くるまのニュース_自動車情報_ニュース_-_carview_e428c3fe",
+      "pub_date": "",
+      "topics": [
+        "news"
+      ],
+      "fetched_at": "2026-05-26T14:47:20+09:00",
+      "source_url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQRU1sQlRRQ1lMYUgycmhQOXN1NWNFWlNmTHZNM25yZFFxMVdNRkE2Mzl2UnlST0htbW1tSHlCdHo4cDdtejZ5dUdlUG9PbjJwQ2Y4QW8xaWdnOHhWMVk4MmthRXpsVXUta1prQ3F4RGkyck85SHVXWnJSS29pZ3JCT0hkYWZVQ0Nw?oc=5"
+    },
+    {
+      "path": "tickers/7261/raw/news/2026-05-26/Motor_Fan_新型マツダ_CX-5_を先代と徹底比較_9年ぶりのフルチェンジで走り_インパネ_後席の広さが劇的進化写真20枚目_-_M_9dd2bbc9.md",
+      "doc_type": "news",
+      "title": "Motor_Fan_新型マツダ_CX-5_を先代と徹底比較_9年ぶりのフルチェンジで走り_インパネ_後席の広さが劇的進化写真20枚目_-_M_9dd2bbc9",
+      "pub_date": "",
+      "topics": [
+        "news"
+      ],
+      "fetched_at": "2026-05-26T14:47:20+09:00",
+      "source_url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFA4Nk1OYlNndmVmQUY1TElnWG91TEdqOFdpRGpJa0dlTmRxNXpPQk5qeDZYOXBOdUE0Z002VjZ0T2M2V0V4ZGlxMkZ0Y0d1LVNwX2lNNmpOdGdpcThiM1ZPLW12T21GMkVR?oc=5"
+    },
+    {
+      "path": "tickers/7261/raw/news/2026-05-26/日本経済新聞_マツダ_広島企業とコラボしたスニーカー_CX-5_の内装色採用_-_日本経済新聞_9dacc184.md",
+      "doc_type": "news",
+      "title": "日本経済新聞_マツダ_広島企業とコラボしたスニーカー_CX-5_の内装色採用_-_日本経済新聞_9dacc184",
+      "pub_date": "",
+      "topics": [
+        "news"
+      ],
+      "fetched_at": "2026-05-26T14:47:20+09:00",
+      "source_url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBUWDJLSzlMR0t5cVBVN3pQNmcwNXhWdEVWaEtyXzhjaHhjcUpfQWRBZFVkcmU1aTdBaV9SSWFjMEZXOFZtZi1oRmszSS1GNEZjbllDMHplNkphV2tyT2xoM1hnWV8zUXRVeVg1Tg?oc=5"
+    },
+    {
+      "path": "tickers/7261/raw/news/2026-05-26/carview_30年の歴史を刻んだ_マツダ2_が8月に引退_一方_欧州では進化した2026年モデルが登場_-_carview_1eeff795.md",
+      "doc_type": "news",
+      "title": "carview_30年の歴史を刻んだ_マツダ2_が8月に引退_一方_欧州では進化した2026年モデルが登場_-_carview_1eeff795",
+      "pub_date": "",
+      "topics": [
+        "news"
+      ],
+      "fetched_at": "2026-05-26T14:47:20+09:00",
+      "source_url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNWFhQRDBhZEpTXzUxbWljUDFHWHg2TXM1UUp1RFUtRDkxNTdUZWRLMU9rLWFtNUl5YmZyanZrVXlZNWhSTU1XbGI0ZDVxQlBaQ0E0d1NGbEFEem5tblV6dEdKRTNub3F5N2UwQTNuVnVDWk5hTng4eGRzdV9GdTNQN3dja1I1TWVZYjd6Yg?oc=5"
+    },
+    {
+      "path": "tickers/7261/raw/news/2026-05-26/Motor_Fan_新型マツダ_CX-5_を先代と徹底比較_9年ぶりのフルチェンジで走り_インパネ_後席の広さが劇的進化写真9枚目_-_Mo_648d78b3.md",
+      "doc_type": "news",
+      "title": "Motor_Fan_新型マツダ_CX-5_を先代と徹底比較_9年ぶりのフルチェンジで走り_インパネ_後席の広さが劇的進化写真9枚目_-_Mo_648d78b3",
+      "pub_date": "",
+      "topics": [
+        "news"
+      ],
+      "fetched_at": "2026-05-26T14:47:20+09:00",
+      "source_url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5ZbUVhVlVGVjgxRkFxbVNFYXRTeXNVZkx0cE9NRnZGQ0J3eEtaVl9GeXdjcHRNYWE3c3h1U0hKbHVyeWhNQ21zR1JjZ0s1YVNNTnUySUl1eWpkVDIxRWxhMVhhZTlRNGU2TTlJ?oc=5"
+    },
+    {
+      "path": "tickers/7261/raw/news/2026-05-26/FNNプライムオンライン_マツダの新型ＣＸ_５_広島の玄関口_広島駅に展示始まる_広島から_走る歓びを世界へ_-_FNNプライムオンライン_1aca0c97.md",
+      "doc_type": "news",
+      "title": "FNNプライムオンライン_マツダの新型ＣＸ_５_広島の玄関口_広島駅に展示始まる_広島から_走る歓びを世界へ_-_FNNプライムオンライン_1aca0c97",
+      "pub_date": "",
+      "topics": [
+        "news"
+      ],
+      "fetched_at": "2026-05-26T14:47:20+09:00",
+      "source_url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBzU0ZOZVNhc3Z1d0tLSDViTHhsbTBBaEZDRnR6SFFKM1hXaEg4TWdUSTN2ZVJtRlh0RTBYRWZxWmRUSUYzaTdkQXVBM2N4UQ?oc=5"
+    },
+    {
+      "path": "tickers/7261/raw/news/2026-05-26/Motor_Fan_新型マツダ_CX-5_を先代と徹底比較_9年ぶりのフルチェンジで走り_インパネ_後席の広さが劇的進化写真28枚目_-_M_1a88a66d.md",
+      "doc_type": "news",
+      "title": "Motor_Fan_新型マツダ_CX-5_を先代と徹底比較_9年ぶりのフルチェンジで走り_インパネ_後席の広さが劇的進化写真28枚目_-_M_1a88a66d",
+      "pub_date": "",
+      "topics": [
+        "news"
+      ],
+      "fetched_at": "2026-05-26T14:47:20+09:00",
+      "source_url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE0tUGtrTkdsMW4tZjJkOUtQd0NRcVR2YktDc2pYc1NYMGxWVUExakt2c3I2NEtiVS1HNE5TbWlZTFFRcmJhbUpHVHJOOUtJeVhWUUNOaUdNOUd0VGEtMFpiN2pTRlhrVzA?oc=5"
+    },
+    {
+      "path": "tickers/7261/raw/news/2026-05-26/Motor_Fan_新型マツダ_CX-5_を先代と徹底比較_9年ぶりのフルチェンジで走り_インパネ_後席の広さが劇的進化写真2枚目_-_Mo_50edc508.md",
+      "doc_type": "news",
+      "title": "Motor_Fan_新型マツダ_CX-5_を先代と徹底比較_9年ぶりのフルチェンジで走り_インパネ_後席の広さが劇的進化写真2枚目_-_Mo_50edc508",
+      "pub_date": "",
+      "topics": [
+        "news"
+      ],
+      "fetched_at": "2026-05-26T14:47:20+09:00",
+      "source_url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5kRno5RDdlR2Jwamgwdk9qT1lfTlN3MUE3WDEyd2xBQkNWdU1BOGo4eGtUY0NoNE9vOXQwYXhiNjZCSVdnNnp4NnV3SXM1TEtiTW91OVhacTJoSTlLRTZjZ1hMMXlSb2dVeHFN?oc=5"
+    },
+    {
+      "path": "tickers/7261/raw/news/2026-05-26/ｄメニューニュース_マツダ_新型CX-5_全面刷新で3代目はどう進化した_新旧比較_で違いをチェック_ハイブリッド化_Google搭載で大き_12f994c5.md",
+      "doc_type": "news",
+      "title": "ｄメニューニュース_マツダ_新型CX-5_全面刷新で3代目はどう進化した_新旧比較_で違いをチェック_ハイブリッド化_Google搭載で大き_12f994c5",
+      "pub_date": "",
+      "topics": [
+        "news"
+      ],
+      "fetched_at": "2026-05-26T14:47:20+09:00",
+      "source_url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQTXdDN1pOQVl5MTZiSEJnNjdZNzhGTlFkZTFueG5GVzE1NTdKUVpQU2tDZkw1MFY1dFpmT18xa3ZmRFZmT3pXUWFoVVo1WU1GLTh3VnN6Wnk1d2RFaEJjcmd4MVFIenR1dDU4ck16UVlTcHB4YnhyX2wyZU5lYzR5NNIBhgFBVV95cUxPQzEzLV9qMjdxQllDNFNmcm5pQVlmLVJfYnp4UW9jWC1YUnRYRWpWc3ZROUVBWHZLZW92M0hCNDRuN01oeHhuWDc5c1A0UGZfc3FURUpkclZ2Q1hueGNvYzUwVzNzenhrRTVyOGRZWlB6Z1RjMzF3aXRiQkkwRjM1Zm1TSFhWdw?oc=5"
+    },
+    {
+      "path": "tickers/7261/raw/news/2026-05-23/Yahoo_ニュース_マツダがテレビCMに綾瀬はるかさん_著名人起用は13年ぶり_新型CX-5から展開_日刊自動車新聞_-_Yahoo_ニュー_b2a70bde.md",
+      "doc_type": "news",
+      "title": "Yahoo_ニュース_マツダがテレビCMに綾瀬はるかさん_著名人起用は13年ぶり_新型CX-5から展開_日刊自動車新聞_-_Yahoo_ニュー_b2a70bde",
+      "pub_date": "",
+      "topics": [
+        "news"
+      ],
+      "fetched_at": "2026-05-26T14:47:20+09:00",
+      "source_url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1rTGhHd3VIY01BbnlNd1Q1ZHEwbGxiTThpLTFRRy1OR2I0bGJoRFg5clJBNXBMUzdBSm9pSHZvSTdzSWlUWXNzakFWQnUzWEtaX19IZGhtQUhDYTdfdFRuX2hfdUdkZTZTaTlYX3RrT0NQS242NHQxNVA4b2wxcE0?oc=5"
+    },
+    {
+      "path": "tickers/7261/raw/news/2026-05-23/Yahoo_ニュース_マツダが新型_CX-5_のデザインを激変させなかった理由_マイナビニュース_-_Yahoo_ニュース_9db3e412.md",
+      "doc_type": "news",
+      "title": "Yahoo_ニュース_マツダが新型_CX-5_のデザインを激変させなかった理由_マイナビニュース_-_Yahoo_ニュース_9db3e412",
+      "pub_date": "",
+      "topics": [
+        "news"
+      ],
+      "fetched_at": "2026-05-26T14:47:20+09:00",
+      "source_url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1meG1BaGtOeXBNelJOcEVMTTIzZmFwOU54NEs5YVg4RXowLVBHdF9yekppNHRKd1dHam9NRjd0WkY5OEktelpCTEtZNkdud1lKZV9fWEZhLXV4QlBSQzFNcGRmMmRJaTZjNDNsVVFDN2ZlNERVWTJGVEt0NUl5U0U?oc=5"
+    },
+    {
+      "path": "tickers/7261/raw/news/2026-05-23/league-one_jp_日野レッドドルフィンズ_vs_マツダスカイアクティブズ広島_NTTジャパンラグビー_リーグワン2025-26_D2_D3_f0871fea.md",
+      "doc_type": "news",
+      "title": "league-one_jp_日野レッドドルフィンズ_vs_マツダスカイアクティブズ広島_NTTジャパンラグビー_リーグワン2025-26_D2_D3_f0871fea",
+      "pub_date": "",
+      "topics": [
+        "news"
+      ],
+      "fetched_at": "2026-05-26T14:47:20+09:00",
+      "source_url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTFBsc3ptQkstNTFuVDFLZ2h0RTJJcnZnRVZ6d3FBMktzUExvZjhyakc0LXNsWHlwT0U5WEc4MFo2RVg2eEllbHFpRA?oc=5"
+    },
+    {
+      "path": "tickers/7261/raw/news/2026-05-24/carview_ついに_マツダ2_も消える_安くてちょうどいいクルマ_はどこへ_コンパクトハッチ終焉の足音_-_carview_cc8f2983.md",
+      "doc_type": "news",
+      "title": "carview_ついに_マツダ2_も消える_安くてちょうどいいクルマ_はどこへ_コンパクトハッチ終焉の足音_-_carview_cc8f2983",
+      "pub_date": "",
+      "topics": [
+        "news"
+      ],
+      "fetched_at": "2026-05-26T14:47:20+09:00",
+      "source_url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPWDczWUpVcVhLMXByXzVrUmlWcENwUnlrSE4xal84d283TkVScEhZdVdtUHBaRk5UVEpOOUdmZENDT3Rld1FRY1hYNTl2SzJ3c1Myc3ltcnl2OUJNRnkyX3VDbFM1UE13WFFnZzEtSmpjTjNLeXBRbG5IaEFHNUhLa0dfR3BQRkhhdHpUbQ?oc=5"
+    },
+    {
+      "path": "tickers/7261/raw/news/2026-05-24/bestcarweb_jp_マツダは満額回答前倒し_ホンダも満額回答で続くなか_スズキは要求を上回る2万500円の賃上げ_自動車メーカー2026年春_19a3870f.md",
+      "doc_type": "news",
+      "title": "bestcarweb_jp_マツダは満額回答前倒し_ホンダも満額回答で続くなか_スズキは要求を上回る2万500円の賃上げ_自動車メーカー2026年春_19a3870f",
+      "pub_date": "",
+      "topics": [
+        "news"
+      ],
+      "fetched_at": "2026-05-26T14:47:20+09:00",
+      "source_url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE8xZ0NxcE5CanpfMkF2MUZRa2NzWGx3czg0bGhOblI1eHFnV0lhY3JzRWNRRlozWVlnSDJLVndIS0FaUnFGbDVZLWRVQTIxQ21lTElGNDZRcw?oc=5"
+    },
+    {
+      "path": "tickers/7261/raw/news/2026-05-25/広島東洋カープ公式サイト_マツダ_スタジアムで雪あそび_初夏の雪まつり_開催_-_広島東洋カープ公式サイト_2fd043c5.md",
+      "doc_type": "news",
+      "title": "広島東洋カープ公式サイト_マツダ_スタジアムで雪あそび_初夏の雪まつり_開催_-_広島東洋カープ公式サイト_2fd043c5",
+      "pub_date": "",
+      "topics": [
+        "news"
+      ],
+      "fetched_at": "2026-05-26T14:47:20+09:00",
+      "source_url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE85TnBHcnpILU9kekxaQVFKa0p2ZllyMkg4aHFZY2JycDFabGtqNXRSVElFdlJhZEFpS3poVE5GZGpZMHFHYTNNbW5vcDNJeW5h?oc=5"
+    },
+    {
+      "path": "tickers/7261/raw/news/2026-05-25/中国新聞デジタル_三次でマツダの回収したCO2活用技術を体験_神杉小学校児童が野菜栽培で学ぶ_-_中国新聞デジタル_bf231f49.md",
+      "doc_type": "news",
+      "title": "中国新聞デジタル_三次でマツダの回収したCO2活用技術を体験_神杉小学校児童が野菜栽培で学ぶ_-_中国新聞デジタル_bf231f49",
+      "pub_date": "",
+      "topics": [
+        "news"
+      ],
+      "fetched_at": "2026-05-26T14:47:20+09:00",
+      "source_url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1Dd2RLZU1zMERucHRFMWJVNnhrUjJ3TEhacmRWLW5TRWgyaEo5SWhFSGNnM2pRV2tDeUQ2QlhSb2dkaWFaN0hYRXFvVDZ5M2l0WjlMNEtHQUw2dw?oc=5"
+    },
+    {
+      "path": "tickers/7261/raw/news/2026-05-25/Yahoo_ニュース_マツダの屋台骨が大進化_CX-5が9年ぶり全面刷新で_都会もアウトドアも似合うハイバランス型SUVへ_Webモーターマガ_b63a6563.md",
+      "doc_type": "news",
+      "title": "Yahoo_ニュース_マツダの屋台骨が大進化_CX-5が9年ぶり全面刷新で_都会もアウトドアも似合うハイバランス型SUVへ_Webモーターマガ_b63a6563",
+      "pub_date": "",
+      "topics": [
+        "news"
+      ],
+      "fetched_at": "2026-05-26T14:47:20+09:00",
+      "source_url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1yUnkyTWNocnRpTklSdjUtbDE4bDhMREJNR2l6MFpUZExJeGEtd2tZaU9uZkpDM19wYnpKWWRsVFZSYUxBRWVLUHZlVTk0RVp0alVhQm5lMnAxSTQ0ck1KS0ktVjFocDJBTVM4cHZORE1sdlJ2WENfQkNSbDhrX3c?oc=5"
+    },
+    {
+      "path": "tickers/7261/raw/news/2026-05-25/Yahoo_ニュース_マツダ_現行CX-3_2月末生産終了で在庫販売のみ_改めて_11年の歴史_を振り返る_次期型は来年登場か_-_Yahoo_2e667857.md",
+      "doc_type": "news",
+      "title": "Yahoo_ニュース_マツダ_現行CX-3_2月末生産終了で在庫販売のみ_改めて_11年の歴史_を振り返る_次期型は来年登場か_-_Yahoo_2e667857",
+      "pub_date": "",
+      "topics": [
+        "news"
+      ],
+      "fetched_at": "2026-05-26T14:47:20+09:00",
+      "source_url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBJYjZNbDI3MDEzNVZybWE5OWtWUmgyTS1YekN3dzQtamlfdEd2VHIyeU1xcnYzYktxSUpEVjJoRXRSS0xCNXZvcWxRZndqYlBwVFhhZ2RHaS1Qc3FfMUpSQ0NQaTV0aEs5RGMyX2IzZF9yNTI2eTUyVjdQRDExUmc?oc=5"
+    },
+    {
+      "path": "tickers/7261/raw/news/2026-05-25/Yahoo_ニュース_カープ_二軍公式戦で_初夏の雪まつり_開催_マツダ_スタジアムに雪の世界が登場_アスリートマガジンWEB_-_Yahoo_57fc5d26.md",
+      "doc_type": "news",
+      "title": "Yahoo_ニュース_カープ_二軍公式戦で_初夏の雪まつり_開催_マツダ_スタジアムに雪の世界が登場_アスリートマガジンWEB_-_Yahoo_57fc5d26",
+      "pub_date": "",
+      "topics": [
+        "news"
+      ],
+      "fetched_at": "2026-05-26T14:47:20+09:00",
+      "source_url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5RUHozRWhjaEp2aUk2cVJXUzZHeld1QUNCanplZ2UxWmtJUFgyZ1UwUjlCOUFkcVl0eFdCYU5jbS1CUzhYcEtQejZid0dodGNWWjI3Yi1GMTRKdTQwWGxnM3loUVIzTS1jaWdyMDItZjJfd2NyQnRmRnZSZFJuV0E?oc=5"
+    },
+    {
+      "path": "tickers/7261/raw/news/2026-05-25/Yahoo_ニュース_新型MAZDA_CX-5発表_9年ぶり全面刷新_人馬一体_をさらに深化させたマツダの中核SUVが登場_-_Yahoo_ニ_6a5169c1.md",
+      "doc_type": "news",
+      "title": "Yahoo_ニュース_新型MAZDA_CX-5発表_9年ぶり全面刷新_人馬一体_をさらに深化させたマツダの中核SUVが登場_-_Yahoo_ニ_6a5169c1",
+      "pub_date": "",
+      "topics": [
+        "news"
+      ],
+      "fetched_at": "2026-05-26T14:47:20+09:00",
+      "source_url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE8yQzF2S0diOHVWaG02NzBzZVgya3ljTnNYeWc5RnZhRUZhc1ppQkpRNlhTcFU5eTRoMnNvM1VTRFpjVW1WWTBJYjA0WGRmcFpHQXhVRG1VT3FQcWVSYi1URTB5YjFjd1ZqZE8xenZ6Uy1JM1RmWVZ1U1lhcFNNR00?oc=5"
+    },
+    {
+      "path": "tickers/7261/raw/news/2026-05-25/webCG_販売台数わずか200台の限定車_マツダ_スピリット_レーシング_ロードスター12R_の走りを試す_-_webCG_5691aa52.md",
+      "doc_type": "news",
+      "title": "webCG_販売台数わずか200台の限定車_マツダ_スピリット_レーシング_ロードスター12R_の走りを試す_-_webCG_5691aa52",
+      "pub_date": "",
+      "topics": [
+        "news"
+      ],
+      "fetched_at": "2026-05-26T14:47:20+09:00",
+      "source_url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9QTlFDNWVFU1kwMTlrUHZWblA1SFVxY3k2WmxrcGpwZDRVZEFoZGVkUU1LZUgyWTdWOEFkRnJEc3M0Wkk1d2UtTkNrSHJaZFnSAVJBVV95cUxQS0dQQ3VxYVAzdWV5X08xdnk3SkowM2txdWRhVU1KTnlJaTZPc1FTV05Xc3BaVnpJWE5JUDZjb2ZZSThKU3lTQWRXQURNTXhORjNn?oc=5"
+    },
+    {
+      "path": "tickers/7261/raw/news/2026-05-25/Yahoo_ニュース_新型マツダCX-5の標準装着タイヤは横浜ゴムを採用_日本は_アドバンV61_で北米は_ジオランダーX-CV_に_Moto_2bc0fcc4.md",
+      "doc_type": "news",
+      "title": "Yahoo_ニュース_新型マツダCX-5の標準装着タイヤは横浜ゴムを採用_日本は_アドバンV61_で北米は_ジオランダーX-CV_に_Moto_2bc0fcc4",
+      "pub_date": "",
+      "topics": [
+        "news"
+      ],
+      "fetched_at": "2026-05-26T14:47:20+09:00",
+      "source_url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE85eS1mSzJEQXZUUUhKRVpzUXZjcmxFNmZrWWFkb04tUml0dkFMWTVVdnZNTzFxbThnd3lUbi04MEJoWTA3dnRQdkZmWHlkeTZ5aV9yeWhOX2FrZFpueVpGYk55Qk5rMEMxZDBVcGdRTHhkcUFSMVJfc3FtZUprM0U?oc=5"
+    },
+    {
+      "path": "tickers/7261/raw/news/2026-05-25/MAZDA_NEWSROOM_マツダ_と_スピングル_のコラボスニーカーを発売_-_MAZDA_NEWSROOM_cfbbe7ca.md",
+      "doc_type": "news",
+      "title": "MAZDA_NEWSROOM_マツダ_と_スピングル_のコラボスニーカーを発売_-_MAZDA_NEWSROOM_cfbbe7ca",
+      "pub_date": "",
+      "topics": [
+        "news"
+      ],
+      "fetched_at": "2026-05-26T14:47:20+09:00",
+      "source_url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5FNHZ0Yk5EZmk0dGNDc1dtVThhZ0ZlZDVVdmVmelpBOWVwMkVZMXBIVUVibVdmandtbVpXMEQzOEh4bDdqMEpDS0F0LXoweTF3aW9LWlplOGo1RFM0R2E1MEw0OXVYaGNXcUhxSkV1M0VUNV9SSncxampZVDk?oc=5"
+    },
+    {
+      "path": "tickers/7261/raw/news/2026-05-25/PR_TIMES_スピングル_と_マツダ_コラボスニーカー第二弾を発売_-_PR_TIMES_8b6fee6b.md",
+      "doc_type": "news",
+      "title": "PR_TIMES_スピングル_と_マツダ_コラボスニーカー第二弾を発売_-_PR_TIMES_8b6fee6b",
+      "pub_date": "",
+      "topics": [
+        "news"
+      ],
+      "fetched_at": "2026-05-26T14:47:20+09:00",
+      "source_url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9pZjEzVWxDMzJqUHJCTThERGhlWmtGekY5NV80Z1V6MWJQSDdvbkNvcjlwRWlqYU1pbFRuZVIwNHR4ZnhhajJ1ckJabUNLWDMxMVNYcG1kZjlRbXdZMzV0UV8xQVZzNExyaFE?oc=5"
+    },
+    {
+      "path": "tickers/7261/raw/news/2026-05-25/Yahoo_ニュース_マツダ_スピングル_のコラボスニーカー第2弾が発売_マツダ車の持つシンプルで美しいフォルムを足元にも_MotorFan__83bd6c5b.md",
+      "doc_type": "news",
+      "title": "Yahoo_ニュース_マツダ_スピングル_のコラボスニーカー第2弾が発売_マツダ車の持つシンプルで美しいフォルムを足元にも_MotorFan__83bd6c5b",
+      "pub_date": "",
+      "topics": [
+        "news"
+      ],
+      "fetched_at": "2026-05-26T14:47:20+09:00",
+      "source_url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE02T0dSbEVzcHFlbUdqNDBYb1JqZTI4eFBRN2dPU2h1ZVRKUVJ4YWg2RHFndWpKSmo2UmVuc3VJTXJCLTdfcElYeTZqczlUclhnVGlmcXNFdzlrX29lbnhfajRKZkFjQy15bHRZRWdiNmc3VlRXRDdFMU1vSFFrQ1U?oc=5"
+    },
+    {
+      "path": "tickers/7261/raw/news/2026-05-25/日本経済新聞_マツダ_7261_第160回定時株主総会招集ご通知_交付書面省略事項を含む_2026年5月26日_適時開示_日経会社情報_a257e7c7.md",
+      "doc_type": "news",
+      "title": "日本経済新聞_マツダ_7261_第160回定時株主総会招集ご通知_交付書面省略事項を含む_2026年5月26日_適時開示_日経会社情報_a257e7c7",
+      "pub_date": "",
+      "topics": [
+        "news"
+      ],
+      "fetched_at": "2026-05-26T14:47:20+09:00",
+      "source_url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE03SDJhNlZoNldXRk5ROElQZkJLeFYxeEI5QmRiaDR4MGN2NVpxYmdrNEFhN29tLURRT3ludzN6SUE3UEpzcktqU0NxbVp6cHdTcDB0WnVScFB1WnhxMVYzZWtFRWpwYVBBdXc?oc=5"
+    },
+    {
+      "path": "tickers/7261/raw/news/2026-05-25/Yahoo_ファイナンス_アナリスト予想_マツダ_27年3月期経常予想_対前週4_9_下降_アイフィス株予報_-_Yahoo_ファイナンス_441991ef.md",
+      "doc_type": "news",
+      "title": "Yahoo_ファイナンス_アナリスト予想_マツダ_27年3月期経常予想_対前週4_9_下降_アイフィス株予報_-_Yahoo_ファイナンス_441991ef",
+      "pub_date": "",
+      "topics": [
+        "news"
+      ],
+      "fetched_at": "2026-05-26T14:47:20+09:00",
+      "source_url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNaldKRFlLZzdhc016UFI1M1hNVjJIdGJUT09md292ZGhKa1hsWlBSc3dSbXJNeW5SQjdLOUNtYmYybFdSRnR1M01abXNtTmFVZzJFN3dUQWwzc3dZUkFBbkRuN2RpMXY3U3U3ek9Hem5hZjhwOU5PUDQyS3ZPNFoxVTVhZWhGMGM?oc=5"
+    },
+    {
+      "path": "tickers/7261/raw/news/2026-05-25/Yahoo_ファイナンス_マツダ_株_7261_今の株価の理由は_値動きの背景をAIが解説_-_Yahoo_ファイナンス_35a59022.md",
+      "doc_type": "news",
+      "title": "Yahoo_ファイナンス_マツダ_株_7261_今の株価の理由は_値動きの背景をAIが解説_-_Yahoo_ファイナンス_35a59022",
+      "pub_date": "",
+      "topics": [
+        "news"
+      ],
+      "fetched_at": "2026-05-26T14:47:20+09:00",
+      "source_url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5sR3VTSTNVM2JWNlp4TmlJSkJYV2N3Zl8xY2ViNGJpVU5jQnZLbkdpZWF3ZXVZWWpSaFQxVlhpZGZibXFZM1kwWjNQS3dUN2prcllTelJHWkFsSFlLajYw?oc=5"
+    },
+    {
+      "path": "tickers/7261/raw/news/2026-05-25/Yahoo_ニュース_ついにマツダもGoogle搭載_新型_CX-5_のナビ周りについて開発陣に聞く_-_Yahoo_ニュース_df7037b9.md",
+      "doc_type": "news",
+      "title": "Yahoo_ニュース_ついにマツダもGoogle搭載_新型_CX-5_のナビ周りについて開発陣に聞く_-_Yahoo_ニュース_df7037b9",
+      "pub_date": "",
+      "topics": [
+        "news"
+      ],
+      "fetched_at": "2026-05-26T14:47:20+09:00",
+      "source_url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFA2UEZOM2hFRXdpNjhmOWpDZHFRLThRdnN5d0hqcnZrUUkyWXVTMThiM1pTeFRld25nWEd2WVZxSlBQc2VQd2R5eGRnRkhVSzlKODV6REZuSXdqMWRNNGJzZDZrRjg1LWRfQy1tb0R5X1hqY1RHSkRoYXFXME1hTkE?oc=5"
+    },
+    {
+      "path": "tickers/7261/raw/news/2026-05-25/carview_新型MAZDA_CX-5発表_9年ぶり全面刷新_人馬一体_をさらに深化させたマツダの中核SUVが登場_-_carview_52bd6e25.md",
+      "doc_type": "news",
+      "title": "carview_新型MAZDA_CX-5発表_9年ぶり全面刷新_人馬一体_をさらに深化させたマツダの中核SUVが登場_-_carview_52bd6e25",
+      "pub_date": "",
+      "topics": [
+        "news"
+      ],
+      "fetched_at": "2026-05-26T14:47:20+09:00",
+      "source_url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNV1NOWEZNYWliV2dGN1prU3hJaGYzcmhUT2pEWXkxb1FUTV9oOVZZcmdLMW1aSTduQl82OVFKeHNydXpjblcyNTVyVVh2V2ZfanhxRjl3Z0NLTk0wem51QmVQWW5ZdnkyZVhJNkNnLVFQTlpXZFNTQ3JUOWt1SXdmb05WdG4xYzg2?oc=5"
+    },
+    {
+      "path": "tickers/7261/raw/news/2026-05-22/Yahoo_ファイナンス_マツダ_株_7261_企業情報_決算時期や平均年収_代表者名など_-_Yahoo_ファイナンス_01307304.md",
+      "doc_type": "news",
+      "title": "Yahoo_ファイナンス_マツダ_株_7261_企業情報_決算時期や平均年収_代表者名など_-_Yahoo_ファイナンス_01307304",
+      "pub_date": "",
+      "topics": [
+        "news"
+      ],
+      "fetched_at": "2026-05-26T14:47:20+09:00",
+      "source_url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBFSFV1TlN1S1RIWDhHdU9wVDB3aWJMRHhzbXhPc1F2ME5EazVtaUltYVRBNjQ0VjY5Z3Y5UkNfNXp2TlRKZFZQMW9jQ0pGdGhLazhDMmQ2aXBLNThr?oc=5"
+    },
+    {
+      "path": "tickers/7261/raw/news/2026-05-22/Yahoo_ニュース_家族持ちには朗報_ディーゼルには悲報か_新型マツダCX-5を画像とともに詳しく解説_ENGINE_WEB_-_Yahoo_c5ca3554.md",
+      "doc_type": "news",
+      "title": "Yahoo_ニュース_家族持ちには朗報_ディーゼルには悲報か_新型マツダCX-5を画像とともに詳しく解説_ENGINE_WEB_-_Yahoo_c5ca3554",
+      "pub_date": "",
+      "topics": [
+        "news"
+      ],
+      "fetched_at": "2026-05-26T14:47:20+09:00",
+      "source_url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9aNFZscV8taUtsZzdHdUhPeGpvVkRVMUtlam4tNGt6VFlOQ3ZLeDFmMFBjb1FZbkJ3eFF0NmtaczlpZWtUdEZVRm5taTJDbHJIbXc4R2VKX1diM2czTGZWRnlTNUN3QThoM0R1amZCbkl4NW1zaGRmQVF1WllYZlU?oc=5"
+    },
+    {
+      "path": "tickers/7261/raw/news/2026-05-22/Yahoo_ニュース_マツダ_新型CX-5_で実際に_寝て_みた_9年ぶり全面刷新で_車内ひろびろボディ_に_車中泊はできそう_-_Yahoo_5be9a256.md",
+      "doc_type": "news",
+      "title": "Yahoo_ニュース_マツダ_新型CX-5_で実際に_寝て_みた_9年ぶり全面刷新で_車内ひろびろボディ_に_車中泊はできそう_-_Yahoo_5be9a256",
+      "pub_date": "",
+      "topics": [
+        "news"
+      ],
+      "fetched_at": "2026-05-26T14:47:20+09:00",
+      "source_url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE83cnMxUS16eFlKUDFDTWRPaVBkZERHcFlSNnJadllRWXh2d25VVHY2TmhQaDVLSEpVS18zdDhBbmtnZHJGcXUzcGVac0c3WHdEQm9lTVBUM05uNkdXUzdGa2VzV3RVTEJsbkt0N0EtbnBWRlpNTHM0b3p0aG5ZOG8?oc=5"
+    },
+    {
+      "path": "tickers/7261/raw/news/2026-05-22/日本経済新聞_マツダの広島_生き残りへ_ケイレツ_も変革_求められる提案と自立_-_日本経済新聞_7802e138.md",
+      "doc_type": "news",
+      "title": "日本経済新聞_マツダの広島_生き残りへ_ケイレツ_も変革_求められる提案と自立_-_日本経済新聞_7802e138",
+      "pub_date": "",
+      "topics": [
+        "news"
+      ],
+      "fetched_at": "2026-05-26T14:47:20+09:00",
+      "source_url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5qQmY4WUpiQjFtdWpxTnhiVUY1UWdocW9MX1NfeC1jb3o1eG51Qi1RM294RGxIaEJRNHRtYTM0RVNwYUlSYTc1a1JtcXpzaUE1S01jRWF2SlpPM1luQXdjVDN2SHBXSlRWQUt4NQ?oc=5"
+    },
+    {
+      "path": "tickers/7261/raw/news/2026-05-22/Car_Watch_マツダ_3代目の新型_CX-5_発表会開催_ブランドアンバサダーに就任した綾瀬はるかさん登場_-_Car_Watch_607a2e64.md",
+      "doc_type": "news",
+      "title": "Car_Watch_マツダ_3代目の新型_CX-5_発表会開催_ブランドアンバサダーに就任した綾瀬はるかさん登場_-_Car_Watch_607a2e64",
+      "pub_date": "",
+      "topics": [
+        "news"
+      ],
+      "fetched_at": "2026-05-26T14:47:20+09:00",
+      "source_url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE05ODRMaEJjR3ZwZE5QYVhQa2dQenkwbW5tU1dWdi1BMS1iU3U0VTBfYkdkSmVyYndsczZtc0hDeU5xeEtQWUZIeUsxbExlWHhkbTl5aDQ4RGkzUEdRWmFJbG8tYm8?oc=5"
+    },
+    {
+      "path": "tickers/7261/raw/news/2026-05-08/ダイヤモンド_オンライン_マツダ愛好家が忖度ナシで選ぶ_期待外れのクルマ_3台_さっぱり売れなかった限定モデルとは_-_ダイヤモンド_オンライン_231d963f.md",
+      "doc_type": "news",
+      "title": "ダイヤモンド_オンライン_マツダ愛好家が忖度ナシで選ぶ_期待外れのクルマ_3台_さっぱり売れなかった限定モデルとは_-_ダイヤモンド_オンライン_231d963f",
+      "pub_date": "",
+      "topics": [
+        "news"
+      ],
+      "fetched_at": "2026-05-26T14:47:20+09:00",
+      "source_url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE1VT1FmbEVCTGJsNUYzOElDcEJMVlNCamZHTFdCS2RUc3BsamZTTmhqbWxkQXhRbV8wcTY4WGFhb3NZZG1SQU00bUFDbVTSAU9BVV95cUxNellKS3FmVzdrb1hoYXBRd1lyOVJhUXZSUW53cDYwcDdHZVJIZEZQbExDRlFQWV9VZnRONTRORkZHR096YkxQLVlvUm93ZTFR?oc=5"
+    },
+    {
+      "path": "tickers/7261/raw/filings/.gitkeep",
+      "doc_type": "filings",
+      "title": ".gitkeep",
+      "pub_date": "",
+      "topics": [
+        "filings"
+      ],
+      "fetched_at": "",
+      "source_url": ""
+    },
+    {
+      "path": "tickers/7261/raw/filings/tdnet/2025-11-07_1201501.json",
+      "doc_type": "filings",
+      "title": "2025-11-07_1201501",
+      "pub_date": "2025-11-07",
+      "topics": [
+        "filings"
+      ],
+      "fetched_at": "2026-05-26T14:50:46+09:00",
+      "source_url": "https://webapi.yanoshin.jp/rd.php?https://www.release.tdnet.info/inbs/140120251028580464.pdf"
+    },
+    {
+      "path": "tickers/7261/raw/filings/tdnet/2025-08-07_1180078.json",
+      "doc_type": "filings",
+      "title": "2025-08-07_1180078",
+      "pub_date": "2025-08-07",
+      "topics": [
+        "filings"
+      ],
+      "fetched_at": "2026-05-26T14:50:46+09:00",
+      "source_url": "https://webapi.yanoshin.jp/rd.php?https://www.release.tdnet.info/inbs/140120250807533617.pdf"
+    },
+    {
+      "path": "tickers/7261/raw/filings/tdnet/2026-05-12_1246237.json",
+      "doc_type": "filings",
+      "title": "2026-05-12_1246237",
+      "pub_date": "2026-05-12",
+      "topics": [
+        "filings"
+      ],
+      "fetched_at": "2026-05-26T14:50:45+09:00",
+      "source_url": "https://webapi.yanoshin.jp/rd.php?https://www.release.tdnet.info/inbs/140120260508520649.pdf"
+    },
+    {
+      "path": "tickers/7261/raw/filings/tdnet/2025-08-05_1181201.json",
+      "doc_type": "filings",
+      "title": "2025-08-05_1181201",
+      "pub_date": "2025-08-05",
+      "topics": [
+        "filings"
+      ],
+      "fetched_at": "2026-05-26T14:50:46+09:00",
+      "source_url": "https://webapi.yanoshin.jp/rd.php?https://www.release.tdnet.info/inbs/140120250731525048.pdf"
+    },
+    {
+      "path": "tickers/7261/raw/filings/tdnet/2026-05-12_1246239.json",
+      "doc_type": "filings",
+      "title": "2026-05-12_1246239",
+      "pub_date": "2026-05-12",
+      "topics": [
+        "filings"
+      ],
+      "fetched_at": "2026-05-26T14:50:46+09:00",
+      "source_url": "https://webapi.yanoshin.jp/rd.php?https://www.release.tdnet.info/inbs/140120260508520665.pdf"
+    },
+    {
+      "path": "tickers/7261/raw/filings/tdnet/2026-02-10_1221961.json",
+      "doc_type": "filings",
+      "title": "2026-02-10_1221961",
+      "pub_date": "2026-02-10",
+      "topics": [
+        "filings"
+      ],
+      "fetched_at": "2026-05-26T14:50:46+09:00",
+      "source_url": "https://webapi.yanoshin.jp/rd.php?https://www.release.tdnet.info/inbs/140120260203546197.pdf"
+    },
+    {
+      "path": "tickers/7261/raw/filings/tdnet/2025-08-05_1181202.json",
+      "doc_type": "filings",
+      "title": "2025-08-05_1181202",
+      "pub_date": "2025-08-05",
+      "topics": [
+        "filings"
+      ],
+      "fetched_at": "2026-05-26T14:50:47+09:00",
+      "source_url": "https://webapi.yanoshin.jp/rd.php?https://www.release.tdnet.info/inbs/140120250731525181.pdf"
+    },
+    {
+      "path": "tickers/7261/raw/filings/tdnet/2025-08-05_1181203.json",
+      "doc_type": "filings",
+      "title": "2025-08-05_1181203",
+      "pub_date": "2025-08-05",
+      "topics": [
+        "filings"
+      ],
+      "fetched_at": "2026-05-26T14:50:47+09:00",
+      "source_url": "https://webapi.yanoshin.jp/rd.php?https://www.release.tdnet.info/inbs/140120250731525194.pdf"
+    },
+    {
+      "path": "tickers/7261/raw/filings/tdnet/2026-02-10_1221960.json",
+      "doc_type": "filings",
+      "title": "2026-02-10_1221960",
+      "pub_date": "2026-02-10",
+      "topics": [
+        "filings"
+      ],
+      "fetched_at": "2026-05-26T14:50:46+09:00",
+      "source_url": "https://webapi.yanoshin.jp/rd.php?https://www.release.tdnet.info/inbs/140120260203546185.pdf"
+    },
+    {
+      "path": "tickers/7261/raw/filings/tdnet/2026-05-12_1246238.json",
+      "doc_type": "filings",
+      "title": "2026-05-12_1246238",
+      "pub_date": "2026-05-12",
+      "topics": [
+        "filings"
+      ],
+      "fetched_at": "2026-05-26T14:50:46+09:00",
+      "source_url": "https://webapi.yanoshin.jp/rd.php?https://www.release.tdnet.info/inbs/140120260508520672.pdf"
+    },
+    {
+      "path": "tickers/7261/raw/filings/tdnet/2025-11-07_1201502.json",
+      "doc_type": "filings",
+      "title": "2025-11-07_1201502",
+      "pub_date": "2025-11-07",
+      "topics": [
+        "filings"
+      ],
+      "fetched_at": "2026-05-26T14:50:46+09:00",
+      "source_url": "https://webapi.yanoshin.jp/rd.php?https://www.release.tdnet.info/inbs/140120251104586273.pdf"
+    },
+    {
+      "path": "tickers/7261/raw/filings/tdnet/2025-11-07_1201503.json",
+      "doc_type": "filings",
+      "title": "2025-11-07_1201503",
+      "pub_date": "2025-11-07",
+      "topics": [
+        "filings"
+      ],
+      "fetched_at": "2026-05-26T14:50:46+09:00",
+      "source_url": "https://webapi.yanoshin.jp/rd.php?https://www.release.tdnet.info/inbs/140120251031584849.pdf"
+    },
+    {
+      "path": "tickers/7261/raw/filings/tdnet/2025-07-23_1184511.json",
+      "doc_type": "filings",
+      "title": "2025-07-23_1184511",
+      "pub_date": "2025-07-23",
+      "topics": [
+        "filings"
+      ],
+      "fetched_at": "2026-05-26T14:50:47+09:00",
+      "source_url": "https://webapi.yanoshin.jp/rd.php?https://www.release.tdnet.info/inbs/140120250723518165.pdf"
+    },
+    {
+      "path": "tickers/7261/raw/press_releases/.gitkeep",
+      "doc_type": "press_releases",
+      "title": ".gitkeep",
+      "pub_date": "",
+      "topics": [
+        "press_releases"
+      ],
+      "fetched_at": "",
+      "source_url": ""
+    }
+  ],
+  "topics": {
+    "transcripts": [
+      "tickers/7261/raw/transcripts/.gitkeep"
+    ],
+    "ir": [
+      "tickers/7261/raw/ir/.gitkeep"
+    ],
+    "news": [
+      "tickers/7261/raw/news/.gitkeep",
+      "tickers/7261/raw/news/2026-05-21/Car_Watch_マツダ_新型_CX-5_発売_S_G_L_の3グレード設定で価格は330万円_430万6500円_-_Car_Watch_c2e37d33.md",
+      "tickers/7261/raw/news/2026-05-21/日本経済新聞_マツダ_CX-5_刷新_安さ際立つ330万円_旧デミオ廃止で一本足の賭け_-_日本経済新聞_14ec919f.md",
+      "tickers/7261/raw/news/2026-05-21/日経クロステック_マツダ_新型CX-5にMHEV設定_電子プラットフォーム刷新_-_日経クロステック_7cde9943.md",
+      "tickers/7261/raw/news/2026-05-21/MAZDA_NEWSROOM_綾瀬はるかさん_マツダのブランドアンバサダーに就任_-_MAZDA_NEWSROOM_11896319.md",
+      "tickers/7261/raw/news/2026-05-21/webCG_綾瀬はるかがマツダのブランドアンバサダーに_新型_マツダCX-5_の魅力をアピール_ニュース_-_webCG_6d3590f4.md",
+      "tickers/7261/raw/news/2026-05-21/webCG_マツダが3代目となる新型_CX-5_を発売_価格は330万円から_ニュース_-_webCG_fb21f771.md",
+      "tickers/7261/raw/news/2026-05-21/webCG_マツダの主力SUV_CX-5_が3代目にフルモデルチェンジ_ブランドの新境地を示すその走りを報告する_-_webCG_cc919433.md",
+      "tickers/7261/raw/news/2026-05-21/朝日新聞_マツダが_CX-5_を刷新_綾瀬はるかさん起用_顧客拡大なるか_-_朝日新聞_89d21b88.md",
+      "tickers/7261/raw/news/2026-05-21/GQ_Japan_感性に深く寄り添うSUV_新型マツダCX-5_L詳報_-_GQ_Japan_fd90eb06.md",
+      "tickers/7261/raw/news/2026-05-21/GQ_Japan_マツダの新たなる傑作_新型マツダCX-5_L試乗記_-_GQ_Japan_d4eba0b5.md",
+      "tickers/7261/raw/news/2026-05-21/Car_Watch_マツダ新型_CX-5_公道初試乗_2WDと4WDで乗り味はどう違う_-_Car_Watch_271a5083.md",
+      "tickers/7261/raw/news/2026-05-26/Motor_Fan_新型マツダ_CX-5_を先代と徹底比較_9年ぶりのフルチェンジで走り_インパネ_後席の広さが劇的進化_-_Motor_F_02fa0564.md",
+      "tickers/7261/raw/news/2026-05-26/Yahoo_ニュース_マツダ_新型CX-5_9年ぶり全面刷新_新旧で比較_くるまのニュース_-_Yahoo_ニュース_951ea55e.md",
+      "tickers/7261/raw/news/2026-05-26/日テレNEWS_NNN_広島の物作りの魅力と誇りを感じて_マツダ_新型_CX-5_広島駅に展示_2026年5月25日掲載_広テレ_NEWS_NN_f34b9798.md",
+      "tickers/7261/raw/news/2026-05-26/carview_マツダ_新型CX-5_9年ぶり全面刷新_新旧で比較_くるまのニュース_自動車情報_ニュース_-_carview_e428c3fe.md",
+      "tickers/7261/raw/news/2026-05-26/Motor_Fan_新型マツダ_CX-5_を先代と徹底比較_9年ぶりのフルチェンジで走り_インパネ_後席の広さが劇的進化写真20枚目_-_M_9dd2bbc9.md",
+      "tickers/7261/raw/news/2026-05-26/日本経済新聞_マツダ_広島企業とコラボしたスニーカー_CX-5_の内装色採用_-_日本経済新聞_9dacc184.md",
+      "tickers/7261/raw/news/2026-05-26/carview_30年の歴史を刻んだ_マツダ2_が8月に引退_一方_欧州では進化した2026年モデルが登場_-_carview_1eeff795.md",
+      "tickers/7261/raw/news/2026-05-26/Motor_Fan_新型マツダ_CX-5_を先代と徹底比較_9年ぶりのフルチェンジで走り_インパネ_後席の広さが劇的進化写真9枚目_-_Mo_648d78b3.md",
+      "tickers/7261/raw/news/2026-05-26/FNNプライムオンライン_マツダの新型ＣＸ_５_広島の玄関口_広島駅に展示始まる_広島から_走る歓びを世界へ_-_FNNプライムオンライン_1aca0c97.md",
+      "tickers/7261/raw/news/2026-05-26/Motor_Fan_新型マツダ_CX-5_を先代と徹底比較_9年ぶりのフルチェンジで走り_インパネ_後席の広さが劇的進化写真28枚目_-_M_1a88a66d.md",
+      "tickers/7261/raw/news/2026-05-26/Motor_Fan_新型マツダ_CX-5_を先代と徹底比較_9年ぶりのフルチェンジで走り_インパネ_後席の広さが劇的進化写真2枚目_-_Mo_50edc508.md",
+      "tickers/7261/raw/news/2026-05-26/ｄメニューニュース_マツダ_新型CX-5_全面刷新で3代目はどう進化した_新旧比較_で違いをチェック_ハイブリッド化_Google搭載で大き_12f994c5.md",
+      "tickers/7261/raw/news/2026-05-23/Yahoo_ニュース_マツダがテレビCMに綾瀬はるかさん_著名人起用は13年ぶり_新型CX-5から展開_日刊自動車新聞_-_Yahoo_ニュー_b2a70bde.md",
+      "tickers/7261/raw/news/2026-05-23/Yahoo_ニュース_マツダが新型_CX-5_のデザインを激変させなかった理由_マイナビニュース_-_Yahoo_ニュース_9db3e412.md",
+      "tickers/7261/raw/news/2026-05-23/league-one_jp_日野レッドドルフィンズ_vs_マツダスカイアクティブズ広島_NTTジャパンラグビー_リーグワン2025-26_D2_D3_f0871fea.md",
+      "tickers/7261/raw/news/2026-05-24/carview_ついに_マツダ2_も消える_安くてちょうどいいクルマ_はどこへ_コンパクトハッチ終焉の足音_-_carview_cc8f2983.md",
+      "tickers/7261/raw/news/2026-05-24/bestcarweb_jp_マツダは満額回答前倒し_ホンダも満額回答で続くなか_スズキは要求を上回る2万500円の賃上げ_自動車メーカー2026年春_19a3870f.md",
+      "tickers/7261/raw/news/2026-05-25/広島東洋カープ公式サイト_マツダ_スタジアムで雪あそび_初夏の雪まつり_開催_-_広島東洋カープ公式サイト_2fd043c5.md",
+      "tickers/7261/raw/news/2026-05-25/中国新聞デジタル_三次でマツダの回収したCO2活用技術を体験_神杉小学校児童が野菜栽培で学ぶ_-_中国新聞デジタル_bf231f49.md",
+      "tickers/7261/raw/news/2026-05-25/Yahoo_ニュース_マツダの屋台骨が大進化_CX-5が9年ぶり全面刷新で_都会もアウトドアも似合うハイバランス型SUVへ_Webモーターマガ_b63a6563.md",
+      "tickers/7261/raw/news/2026-05-25/Yahoo_ニュース_マツダ_現行CX-3_2月末生産終了で在庫販売のみ_改めて_11年の歴史_を振り返る_次期型は来年登場か_-_Yahoo_2e667857.md",
+      "tickers/7261/raw/news/2026-05-25/Yahoo_ニュース_カープ_二軍公式戦で_初夏の雪まつり_開催_マツダ_スタジアムに雪の世界が登場_アスリートマガジンWEB_-_Yahoo_57fc5d26.md",
+      "tickers/7261/raw/news/2026-05-25/Yahoo_ニュース_新型MAZDA_CX-5発表_9年ぶり全面刷新_人馬一体_をさらに深化させたマツダの中核SUVが登場_-_Yahoo_ニ_6a5169c1.md",
+      "tickers/7261/raw/news/2026-05-25/webCG_販売台数わずか200台の限定車_マツダ_スピリット_レーシング_ロードスター12R_の走りを試す_-_webCG_5691aa52.md",
+      "tickers/7261/raw/news/2026-05-25/Yahoo_ニュース_新型マツダCX-5の標準装着タイヤは横浜ゴムを採用_日本は_アドバンV61_で北米は_ジオランダーX-CV_に_Moto_2bc0fcc4.md",
+      "tickers/7261/raw/news/2026-05-25/MAZDA_NEWSROOM_マツダ_と_スピングル_のコラボスニーカーを発売_-_MAZDA_NEWSROOM_cfbbe7ca.md",
+      "tickers/7261/raw/news/2026-05-25/PR_TIMES_スピングル_と_マツダ_コラボスニーカー第二弾を発売_-_PR_TIMES_8b6fee6b.md",
+      "tickers/7261/raw/news/2026-05-25/Yahoo_ニュース_マツダ_スピングル_のコラボスニーカー第2弾が発売_マツダ車の持つシンプルで美しいフォルムを足元にも_MotorFan__83bd6c5b.md",
+      "tickers/7261/raw/news/2026-05-25/日本経済新聞_マツダ_7261_第160回定時株主総会招集ご通知_交付書面省略事項を含む_2026年5月26日_適時開示_日経会社情報_a257e7c7.md",
+      "tickers/7261/raw/news/2026-05-25/Yahoo_ファイナンス_アナリスト予想_マツダ_27年3月期経常予想_対前週4_9_下降_アイフィス株予報_-_Yahoo_ファイナンス_441991ef.md",
+      "tickers/7261/raw/news/2026-05-25/Yahoo_ファイナンス_マツダ_株_7261_今の株価の理由は_値動きの背景をAIが解説_-_Yahoo_ファイナンス_35a59022.md",
+      "tickers/7261/raw/news/2026-05-25/Yahoo_ニュース_ついにマツダもGoogle搭載_新型_CX-5_のナビ周りについて開発陣に聞く_-_Yahoo_ニュース_df7037b9.md",
+      "tickers/7261/raw/news/2026-05-25/carview_新型MAZDA_CX-5発表_9年ぶり全面刷新_人馬一体_をさらに深化させたマツダの中核SUVが登場_-_carview_52bd6e25.md",
+      "tickers/7261/raw/news/2026-05-22/Yahoo_ファイナンス_マツダ_株_7261_企業情報_決算時期や平均年収_代表者名など_-_Yahoo_ファイナンス_01307304.md",
+      "tickers/7261/raw/news/2026-05-22/Yahoo_ニュース_家族持ちには朗報_ディーゼルには悲報か_新型マツダCX-5を画像とともに詳しく解説_ENGINE_WEB_-_Yahoo_c5ca3554.md",
+      "tickers/7261/raw/news/2026-05-22/Yahoo_ニュース_マツダ_新型CX-5_で実際に_寝て_みた_9年ぶり全面刷新で_車内ひろびろボディ_に_車中泊はできそう_-_Yahoo_5be9a256.md",
+      "tickers/7261/raw/news/2026-05-22/日本経済新聞_マツダの広島_生き残りへ_ケイレツ_も変革_求められる提案と自立_-_日本経済新聞_7802e138.md",
+      "tickers/7261/raw/news/2026-05-22/Car_Watch_マツダ_3代目の新型_CX-5_発表会開催_ブランドアンバサダーに就任した綾瀬はるかさん登場_-_Car_Watch_607a2e64.md",
+      "tickers/7261/raw/news/2026-05-08/ダイヤモンド_オンライン_マツダ愛好家が忖度ナシで選ぶ_期待外れのクルマ_3台_さっぱり売れなかった限定モデルとは_-_ダイヤモンド_オンライン_231d963f.md"
+    ],
+    "filings": [
+      "tickers/7261/raw/filings/.gitkeep",
+      "tickers/7261/raw/filings/tdnet/2025-11-07_1201501.json",
+      "tickers/7261/raw/filings/tdnet/2025-08-07_1180078.json",
+      "tickers/7261/raw/filings/tdnet/2026-05-12_1246237.json",
+      "tickers/7261/raw/filings/tdnet/2025-08-05_1181201.json",
+      "tickers/7261/raw/filings/tdnet/2026-05-12_1246239.json",
+      "tickers/7261/raw/filings/tdnet/2026-02-10_1221961.json",
+      "tickers/7261/raw/filings/tdnet/2025-08-05_1181202.json",
+      "tickers/7261/raw/filings/tdnet/2025-08-05_1181203.json",
+      "tickers/7261/raw/filings/tdnet/2026-02-10_1221960.json",
+      "tickers/7261/raw/filings/tdnet/2026-05-12_1246238.json",
+      "tickers/7261/raw/filings/tdnet/2025-11-07_1201502.json",
+      "tickers/7261/raw/filings/tdnet/2025-11-07_1201503.json",
+      "tickers/7261/raw/filings/tdnet/2025-07-23_1184511.json"
+    ],
+    "press_releases": [
+      "tickers/7261/raw/press_releases/.gitkeep"
+    ]
+  }
+}

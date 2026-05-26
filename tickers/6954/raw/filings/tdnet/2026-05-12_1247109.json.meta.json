@@ -1,0 +1,14 @@
+{
+  "fetched_at": "2026-05-26T14:50:38+09:00",
+  "fetcher": "scripts.fetchers.tdnet",
+  "fetcher_version": "0.1.0",
+  "source_url": "https://webapi.yanoshin.jp/rd.php?https://www.release.tdnet.info/inbs/140120260512524964.pdf",
+  "params": {
+    "ticker": "6954",
+    "id": "1247109",
+    "title": "自己株式の取得状況および取得終了に関するお知らせ"
+  },
+  "sha256": "1cacbd355622673d3791414a57e5a36a5505b09c88a6ac9adc1db389e8103439",
+  "bytes": 355,
+  "notes": ""
+}

@@ -1,0 +1,14 @@
+{
+  "fetched_at": "2026-05-26T14:50:39+09:00",
+  "fetcher": "scripts.fetchers.tdnet",
+  "fetcher_version": "0.1.0",
+  "source_url": "https://webapi.yanoshin.jp/rd.php?https://www.release.tdnet.info/inbs/140120251030582306.pdf",
+  "params": {
+    "ticker": "6981",
+    "id": "1199204",
+    "title": "当社のマイクロ一次電池事業の会社分割（簡易吸収分割）による当社完全子会社への承継、当該当社完全子会社株式の譲渡（子会社の異動）に関するお知らせ"
+  },
+  "sha256": "ef661ee1c38cf66fe90f56c57409101386a4bee3be0bcdb9a0b0ff662aa92565",
+  "bytes": 490,
+  "notes": ""
+}

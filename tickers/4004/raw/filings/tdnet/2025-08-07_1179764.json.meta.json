@@ -1,0 +1,14 @@
+{
+  "fetched_at": "2026-05-26T14:50:26+09:00",
+  "fetcher": "scripts.fetchers.tdnet",
+  "fetcher_version": "0.1.0",
+  "source_url": "https://webapi.yanoshin.jp/rd.php?https://www.release.tdnet.info/inbs/140120250807533587.pdf",
+  "params": {
+    "ticker": "4004",
+    "id": "1179764",
+    "title": "2025年12月期　第２四半期（中間期）決算短信〔ＩＦＲＳ〕（連結）"
+  },
+  "sha256": "60c7ba4ff7c0528f7a1779ba2439d9ad790c05d0c5d941cbad392a5eb5bfef11",
+  "bytes": 379,
+  "notes": ""
+}

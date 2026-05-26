@@ -1,0 +1,14 @@
+{
+  "fetched_at": "2026-05-26T14:50:26+09:00",
+  "fetcher": "scripts.fetchers.tdnet",
+  "fetcher_version": "0.1.0",
+  "source_url": "https://webapi.yanoshin.jp/rd.php?https://www.release.tdnet.info/inbs/140120250801527568.pdf",
+  "params": {
+    "ticker": "4004",
+    "id": "1181636",
+    "title": "連結子会社における株式譲渡（孫会社の異動）による 欧州自動車用および産業用鉛蓄電池事業の譲渡に関するお知らせ"
+  },
+  "sha256": "9706452309a047edb64192cbe90c1db315c4d6497c40184d3f9a96ca609c8565",
+  "bytes": 449,
+  "notes": ""
+}

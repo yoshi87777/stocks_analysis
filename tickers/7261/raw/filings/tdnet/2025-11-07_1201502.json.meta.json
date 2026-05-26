@@ -1,0 +1,14 @@
+{
+  "fetched_at": "2026-05-26T14:50:46+09:00",
+  "fetcher": "scripts.fetchers.tdnet",
+  "fetcher_version": "0.1.0",
+  "source_url": "https://webapi.yanoshin.jp/rd.php?https://www.release.tdnet.info/inbs/140120251104586273.pdf",
+  "params": {
+    "ticker": "7261",
+    "id": "1201502",
+    "title": "剰余金の配当（中間配当）及び期末配当予想の修正に関するお知らせ"
+  },
+  "sha256": "f64b000d460b1649f6df99e98de135a48924f3e21e90c184ad20446528a17868",
+  "bytes": 370,
+  "notes": ""
+}

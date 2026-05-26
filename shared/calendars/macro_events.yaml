@@ -1,0 +1,8 @@
+# Macro events worth tagging in analysis.
+# CPI, FOMC, BOJ, NFP, ECI 等。
+events: []
+# Example:
+# events:
+#   - date: "2026-06-18"
+#     event: "FOMC rate decision"
+#     impact: "Rates / USD-JPY / 自動車輸出"

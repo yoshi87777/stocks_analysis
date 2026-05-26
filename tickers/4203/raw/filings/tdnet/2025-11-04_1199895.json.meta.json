@@ -1,0 +1,14 @@
+{
+  "fetched_at": "2026-05-26T14:50:27+09:00",
+  "fetcher": "scripts.fetchers.tdnet",
+  "fetcher_version": "0.1.0",
+  "source_url": "https://webapi.yanoshin.jp/rd.php?https://www.release.tdnet.info/inbs/140120251030582930.pdf",
+  "params": {
+    "ticker": "4203",
+    "id": "1199895",
+    "title": "2026年3月期 第2四半期（中間期）決算短信〔IFRS〕（連結）"
+  },
+  "sha256": "92eedf4870955845c96c71383459ba73cd4564e1b7c05b284fc6fb5aaa3cecbe",
+  "bytes": 360,
+  "notes": ""
+}

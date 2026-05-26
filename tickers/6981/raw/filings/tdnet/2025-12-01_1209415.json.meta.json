@@ -1,0 +1,14 @@
+{
+  "fetched_at": "2026-05-26T14:50:39+09:00",
+  "fetcher": "scripts.fetchers.tdnet",
+  "fetcher_version": "0.1.0",
+  "source_url": "https://webapi.yanoshin.jp/rd.php?https://www.release.tdnet.info/inbs/140120251127510356.pdf",
+  "params": {
+    "ticker": "6981",
+    "id": "1209415",
+    "title": "IR Day 2025"
+  },
+  "sha256": "3c4308a1c3fa647b96c4a5595e091f2ed546e29f47088f4b3bd338082e4654f6",
+  "bytes": 288,
+  "notes": ""
+}

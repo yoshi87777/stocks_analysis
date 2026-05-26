@@ -1,0 +1,14 @@
+{
+  "fetched_at": "2026-05-26T14:50:37+09:00",
+  "fetcher": "scripts.fetchers.tdnet",
+  "fetcher_version": "0.1.0",
+  "source_url": "https://webapi.yanoshin.jp/rd.php?https://www.release.tdnet.info/inbs/140120260429514111.pdf",
+  "params": {
+    "ticker": "6981",
+    "id": "1243354",
+    "title": "2026年３月期 決算短信〔ＩＦＲＳ〕（連結）"
+  },
+  "sha256": "80a229bc4edcc442e49ca48fca8f3e3cb42bf91724d63b1c60a640629a1f0e18",
+  "bytes": 336,
+  "notes": ""
+}

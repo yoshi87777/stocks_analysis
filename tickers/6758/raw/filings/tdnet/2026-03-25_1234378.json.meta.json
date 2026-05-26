@@ -1,0 +1,14 @@
+{
+  "fetched_at": "2026-05-26T14:50:32+09:00",
+  "fetcher": "scripts.fetchers.tdnet",
+  "fetcher_version": "0.1.0",
+  "source_url": "https://webapi.yanoshin.jp/rd.php?https://www.release.tdnet.info/inbs/140120260325589081.pdf",
+  "params": {
+    "ticker": "6758",
+    "id": "1234378",
+    "title": "ソニー・ホンダモビリティのEVモデルの開発・発売中止及び事業方針の見直しについて"
+  },
+  "sha256": "3ca69d5e00059f4d5b90f91b1b4c34af41bd4fd321ad4f0ec7a07974a1daa5c4",
+  "bytes": 405,
+  "notes": ""
+}

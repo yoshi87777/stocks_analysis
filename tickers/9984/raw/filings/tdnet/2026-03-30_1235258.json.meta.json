@@ -1,0 +1,14 @@
+{
+  "fetched_at": "2026-05-26T14:50:46+09:00",
+  "fetcher": "scripts.fetchers.tdnet",
+  "fetcher_version": "0.1.0",
+  "source_url": "https://webapi.yanoshin.jp/rd.php?https://www.release.tdnet.info/inbs/140120260330592165.pdf",
+  "params": {
+    "ticker": "9984",
+    "id": "1235258",
+    "title": "2021年発行国内ハイブリッド社債（利払繰延条項付）の期限前償還に関するお知らせ"
+  },
+  "sha256": "df2d9dba83d46b5ea8640d0467e920b0b8b048c993a5c3fe895c3d4a47cd7ab8",
+  "bytes": 410,
+  "notes": ""
+}

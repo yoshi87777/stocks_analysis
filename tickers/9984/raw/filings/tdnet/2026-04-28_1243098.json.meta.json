@@ -1,0 +1,14 @@
+{
+  "fetched_at": "2026-05-26T14:50:46+09:00",
+  "fetcher": "scripts.fetchers.tdnet",
+  "fetcher_version": "0.1.0",
+  "source_url": "https://webapi.yanoshin.jp/rd.php?https://www.release.tdnet.info/inbs/140120260420506577.pdf",
+  "params": {
+    "ticker": "9984",
+    "id": "1243098",
+    "title": "取締役人事に関するお知らせ"
+  },
+  "sha256": "7720953dcf3a21d9b1b01c75dee24ac1c669ba27dad47f1b5ccb375e79539f91",
+  "bytes": 337,
+  "notes": ""
+}

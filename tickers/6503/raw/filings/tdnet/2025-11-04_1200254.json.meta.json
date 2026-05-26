@@ -1,0 +1,14 @@
+{
+  "fetched_at": "2026-05-26T14:50:33+09:00",
+  "fetcher": "scripts.fetchers.tdnet",
+  "fetcher_version": "0.1.0",
+  "source_url": "https://webapi.yanoshin.jp/rd.php?https://www.release.tdnet.info/inbs/140120251104586701.pdf",
+  "params": {
+    "ticker": "6503",
+    "id": "1200254",
+    "title": "役員報酬BIP信託の延長にかかる自己株式処分に関するお知らせ"
+  },
+  "sha256": "24fd501caece34ed9112693f046a5c7e2383804e3fc2c1116514ccc52aecbae0",
+  "bytes": 361,
+  "notes": ""
+}

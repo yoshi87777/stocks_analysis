@@ -1,0 +1,14 @@
+{
+  "fetched_at": "2026-05-26T14:50:31+09:00",
+  "fetcher": "scripts.fetchers.tdnet",
+  "fetcher_version": "0.1.0",
+  "source_url": "https://webapi.yanoshin.jp/rd.php?https://www.release.tdnet.info/inbs/140120260522545737.pdf",
+  "params": {
+    "ticker": "6503",
+    "id": "1255398",
+    "title": "当社執行役等に対する業績連動型株式報酬制度への追加拠出及び当社幹部従業員を対象とした株式交付制度の導入に関するお知らせ"
+  },
+  "sha256": "ba4aa0c531958125d111fc1535d0ebf0a75c75140affe5008fd265e10f622acd",
+  "bytes": 454,
+  "notes": ""
+}

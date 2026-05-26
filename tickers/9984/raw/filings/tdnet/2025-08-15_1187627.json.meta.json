@@ -1,0 +1,14 @@
+{
+  "fetched_at": "2026-05-26T14:50:48+09:00",
+  "fetcher": "scripts.fetchers.tdnet",
+  "fetcher_version": "0.1.0",
+  "source_url": "https://webapi.yanoshin.jp/rd.php?https://www.release.tdnet.info/inbs/140120250815542940.pdf",
+  "params": {
+    "ticker": "9984",
+    "id": "1187627",
+    "title": "PayPay株式会社による米国預託株式の米国内での新規公開に向けたForm F-1登録届出書ドラフトのコンフィデンシャル・サブミッションに関するお知らせ"
+  },
+  "sha256": "0363fba5ef5fae08a34a0d4c67ba5601a143178e506b44ae228aa513996af038",
+  "bytes": 498,
+  "notes": ""
+}

@@ -1,0 +1,14 @@
+{
+  "fetched_at": "2026-05-26T14:46:55+09:00",
+  "fetcher": "scripts.fetchers.news",
+  "fetcher_version": "0.1.0",
+  "source_url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9JeklVd2dtcHpidUdSSGVLbGphS3lqUUFfR0ljYm40d0wwSzVETmhSWHROVWQ0cGNCVDRTR24wM2lhS2FtT2d3YzV2MVhnS0ozdUE?oc=5",
+  "params": {
+    "ticker": "4004",
+    "query": "\"レゾナック・ホールディングス\" OR \"4004\"",
+    "max_age_days": 30
+  },
+  "sha256": "e0053d5fc9787141923b9cd0a5493916cef7a819c8c2757a305a3013ac49c3b6",
+  "bytes": 723,
+  "notes": ""
+}

@@ -1,0 +1,14 @@
+{
+  "fetched_at": "2026-05-26T14:50:31+09:00",
+  "fetcher": "scripts.fetchers.tdnet",
+  "fetcher_version": "0.1.0",
+  "source_url": "https://webapi.yanoshin.jp/rd.php?https://www.release.tdnet.info/inbs/140120260507518955.pdf",
+  "params": {
+    "ticker": "6758",
+    "id": "1244597",
+    "title": "2025年度 連結業績概要（決算説明会資料）"
+  },
+  "sha256": "7fc61db6b23c148575f3b739508700b0b30edc3092804140fc138af5f4cbc993",
+  "bytes": 345,
+  "notes": ""
+}

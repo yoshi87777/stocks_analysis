@@ -1,0 +1,14 @@
+{
+  "fetched_at": "2026-05-26T14:50:32+09:00",
+  "fetcher": "scripts.fetchers.tdnet",
+  "fetcher_version": "0.1.0",
+  "source_url": "https://webapi.yanoshin.jp/rd.php?https://www.release.tdnet.info/inbs/140120260204547828.pdf",
+  "params": {
+    "ticker": "6758",
+    "id": "1220040",
+    "title": "2025年度第３四半期連結業績概要（決算説明会資料）"
+  },
+  "sha256": "b6f4c08e7f4fa24d5960b5b8d7e4f8f3580bcf282b8a359d3a2f85244e59f839",
+  "bytes": 359,
+  "notes": ""
+}

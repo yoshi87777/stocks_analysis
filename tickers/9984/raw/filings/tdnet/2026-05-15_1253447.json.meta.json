@@ -1,0 +1,14 @@
+{
+  "fetched_at": "2026-05-26T14:50:45+09:00",
+  "fetcher": "scripts.fetchers.tdnet",
+  "fetcher_version": "0.1.0",
+  "source_url": "https://webapi.yanoshin.jp/rd.php?https://www.release.tdnet.info/inbs/140120260515538975.pdf",
+  "params": {
+    "ticker": "9984",
+    "id": "1253447",
+    "title": "（訂正・数値データ訂正）「2026年３月期 決算短信〔ＩＦＲＳ〕（連結）」の一部訂正について"
+  },
+  "sha256": "72ee30b3b4ef8b8a559872779a05c2c24fc146c1e5f3ff8789bbf42676f2456e",
+  "bytes": 426,
+  "notes": ""
+}

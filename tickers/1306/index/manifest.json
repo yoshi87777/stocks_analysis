@@ -1,0 +1,198 @@
+{
+  "ticker": "1306",
+  "updated_at": "2026-05-26T14:54:51+09:00",
+  "entries": [
+    {
+      "path": "tickers/1306/raw/transcripts/.gitkeep",
+      "doc_type": "transcripts",
+      "title": ".gitkeep",
+      "pub_date": "",
+      "topics": [
+        "transcripts"
+      ],
+      "fetched_at": "",
+      "source_url": ""
+    },
+    {
+      "path": "tickers/1306/raw/ir/.gitkeep",
+      "doc_type": "ir",
+      "title": ".gitkeep",
+      "pub_date": "",
+      "topics": [
+        "ir"
+      ],
+      "fetched_at": "",
+      "source_url": ""
+    },
+    {
+      "path": "tickers/1306/raw/news/.gitkeep",
+      "doc_type": "news",
+      "title": ".gitkeep",
+      "pub_date": "",
+      "topics": [
+        "news"
+      ],
+      "fetched_at": "",
+      "source_url": ""
+    },
+    {
+      "path": "tickers/1306/raw/news/2026-05-11/茨城新聞クロスアイ_児童扶養手当1306万円_茨城_行方市が支給できず_-_茨城新聞クロスアイ_95f40285.md",
+      "doc_type": "news",
+      "title": "茨城新聞クロスアイ_児童扶養手当1306万円_茨城_行方市が支給できず_-_茨城新聞クロスアイ_95f40285",
+      "pub_date": "",
+      "topics": [
+        "news"
+      ],
+      "fetched_at": "2026-05-26T14:47:09+09:00",
+      "source_url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5aSDVhNEJqN3MweVNpSXZEMHBPT2VMcjhEQUhmOWs2M3l1Rjh4V3NfRjVETExtWVFtNW5LLW9ZLW91R3BLamZ2eFBtM3VXR2o2bG5LY05lY0VUekZ6Z043Qm9fT1ZlT29ENmhPemo0cUFmZFU?oc=5"
+    },
+    {
+      "path": "tickers/1306/raw/news/2026-05-20/Next_Funds_株価が出遅れているインド株式市場を再考する_-_Next_Funds_f9fc53d8.md",
+      "doc_type": "news",
+      "title": "Next_Funds_株価が出遅れているインド株式市場を再考する_-_Next_Funds_f9fc53d8",
+      "pub_date": "",
+      "topics": [
+        "news"
+      ],
+      "fetched_at": "2026-05-26T14:47:09+09:00",
+      "source_url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1VS1NoNGIxcHowNl8tVVQ1NzBiZ2p2aU1HMlhHX2FqYnlZSlNwdlU4dXNVSWwxczZMaHdJRjQ3Q25PQ0pMYTg1UEJBc2ladEc2TW1r?oc=5"
+    },
+    {
+      "path": "tickers/1306/raw/news/2026-05-19/latar88_星雲_星団_銀河_-_latar88_d89f4475.md",
+      "doc_type": "news",
+      "title": "latar88_星雲_星団_銀河_-_latar88_d89f4475",
+      "pub_date": "",
+      "topics": [
+        "news"
+      ],
+      "fetched_at": "2026-05-26T14:47:09+09:00",
+      "source_url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9CTmZmcFB2alBfeGhkNmxHbGFrVjJlUHIwZEp3bzhLcFRFRkZhWDdBTkQ3bEp3SXVFNEJ1b3NkN3kzaU90VEVWempyQThJeGFJZXpObVJtbEtlQ2JpWmx1dlRxTHZpcGVSTGhPZHJBY05Sb0tINi1oQjQ3RE5YQQ?oc=5"
+    },
+    {
+      "path": "tickers/1306/raw/news/2026-05-17/FlyTeam_中国東方航空_Boeing_737-800_B-1306_関西国際空港_航空フォト_by_よっしぃさん_撮影2025年0_daf3c3db.md",
+      "doc_type": "news",
+      "title": "FlyTeam_中国東方航空_Boeing_737-800_B-1306_関西国際空港_航空フォト_by_よっしぃさん_撮影2025年0_daf3c3db",
+      "pub_date": "",
+      "topics": [
+        "news"
+      ],
+      "fetched_at": "2026-05-26T14:47:09+09:00",
+      "source_url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE0xUi1EaFc3ZFZmZE5ST1NURVhESnlaVjVqbjkydTB0eWRMOXFBSk5wYW9GU1RJYVhMWjR2VVpZdWN1NUE1X1Nv?oc=5"
+    },
+    {
+      "path": "tickers/1306/raw/filings/.gitkeep",
+      "doc_type": "filings",
+      "title": ".gitkeep",
+      "pub_date": "",
+      "topics": [
+        "filings"
+      ],
+      "fetched_at": "",
+      "source_url": ""
+    },
+    {
+      "path": "tickers/1306/raw/filings/tdnet/2025-08-20_1188057.json",
+      "doc_type": "filings",
+      "title": "2025-08-20_1188057",
+      "pub_date": "2025-08-20",
+      "topics": [
+        "filings"
+      ],
+      "fetched_at": "2026-05-26T14:50:18+09:00",
+      "source_url": "https://webapi.yanoshin.jp/rd.php?https://www.release.tdnet.info/inbs/140120250820544536.pdf"
+    },
+    {
+      "path": "tickers/1306/raw/filings/tdnet/2026-02-18_1227256.json",
+      "doc_type": "filings",
+      "title": "2026-02-18_1227256",
+      "pub_date": "2026-02-18",
+      "topics": [
+        "filings"
+      ],
+      "fetched_at": "2026-05-26T14:50:18+09:00",
+      "source_url": "https://webapi.yanoshin.jp/rd.php?https://www.release.tdnet.info/inbs/140120260218564227.pdf"
+    },
+    {
+      "path": "tickers/1306/raw/filings/tdnet/2025-07-08_1166756.json",
+      "doc_type": "filings",
+      "title": "2025-07-08_1166756",
+      "pub_date": "2025-07-08",
+      "topics": [
+        "filings"
+      ],
+      "fetched_at": "2026-05-26T14:50:18+09:00",
+      "source_url": "https://webapi.yanoshin.jp/rd.php?https://www.release.tdnet.info/inbs/140120250708509779.pdf"
+    },
+    {
+      "path": "tickers/1306/raw/filings/tdnet/2026-05-19_1253964.json",
+      "doc_type": "filings",
+      "title": "2026-05-19_1253964",
+      "pub_date": "2026-05-19",
+      "topics": [
+        "filings"
+      ],
+      "fetched_at": "2026-05-26T14:50:17+09:00",
+      "source_url": "https://webapi.yanoshin.jp/rd.php?https://www.release.tdnet.info/inbs/140120260519541129.pdf"
+    },
+    {
+      "path": "tickers/1306/raw/filings/tdnet/2026-02-17_1227124.json",
+      "doc_type": "filings",
+      "title": "2026-02-17_1227124",
+      "pub_date": "2026-02-17",
+      "topics": [
+        "filings"
+      ],
+      "fetched_at": "2026-05-26T14:50:18+09:00",
+      "source_url": "https://webapi.yanoshin.jp/rd.php?https://www.release.tdnet.info/inbs/140120260217563923.pdf"
+    },
+    {
+      "path": "tickers/1306/raw/filings/tdnet/2025-07-10_1167384.json",
+      "doc_type": "filings",
+      "title": "2025-07-10_1167384",
+      "pub_date": "2025-07-10",
+      "topics": [
+        "filings"
+      ],
+      "fetched_at": "2026-05-26T14:50:18+09:00",
+      "source_url": "https://webapi.yanoshin.jp/rd.php?https://www.release.tdnet.info/inbs/140120250710511892.pdf"
+    },
+    {
+      "path": "tickers/1306/raw/press_releases/.gitkeep",
+      "doc_type": "press_releases",
+      "title": ".gitkeep",
+      "pub_date": "",
+      "topics": [
+        "press_releases"
+      ],
+      "fetched_at": "",
+      "source_url": ""
+    }
+  ],
+  "topics": {
+    "transcripts": [
+      "tickers/1306/raw/transcripts/.gitkeep"
+    ],
+    "ir": [
+      "tickers/1306/raw/ir/.gitkeep"
+    ],
+    "news": [
+      "tickers/1306/raw/news/.gitkeep",
+      "tickers/1306/raw/news/2026-05-11/茨城新聞クロスアイ_児童扶養手当1306万円_茨城_行方市が支給できず_-_茨城新聞クロスアイ_95f40285.md",
+      "tickers/1306/raw/news/2026-05-20/Next_Funds_株価が出遅れているインド株式市場を再考する_-_Next_Funds_f9fc53d8.md",
+      "tickers/1306/raw/news/2026-05-19/latar88_星雲_星団_銀河_-_latar88_d89f4475.md",
+      "tickers/1306/raw/news/2026-05-17/FlyTeam_中国東方航空_Boeing_737-800_B-1306_関西国際空港_航空フォト_by_よっしぃさん_撮影2025年0_daf3c3db.md"
+    ],
+    "filings": [
+      "tickers/1306/raw/filings/.gitkeep",
+      "tickers/1306/raw/filings/tdnet/2025-08-20_1188057.json",
+      "tickers/1306/raw/filings/tdnet/2026-02-18_1227256.json",
+      "tickers/1306/raw/filings/tdnet/2025-07-08_1166756.json",
+      "tickers/1306/raw/filings/tdnet/2026-05-19_1253964.json",
+      "tickers/1306/raw/filings/tdnet/2026-02-17_1227124.json",
+      "tickers/1306/raw/filings/tdnet/2025-07-10_1167384.json"
+    ],
+    "press_releases": [
+      "tickers/1306/raw/press_releases/.gitkeep"
+    ]
+  }
+}

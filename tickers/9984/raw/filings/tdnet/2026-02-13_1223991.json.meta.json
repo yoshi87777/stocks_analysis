@@ -1,0 +1,14 @@
+{
+  "fetched_at": "2026-05-26T14:50:47+09:00",
+  "fetcher": "scripts.fetchers.tdnet",
+  "fetcher_version": "0.1.0",
+  "source_url": "https://webapi.yanoshin.jp/rd.php?https://www.release.tdnet.info/inbs/140120260212558210.pdf",
+  "params": {
+    "ticker": "9984",
+    "id": "1223991",
+    "title": "PayPay株式会社による米国預託株式の米国内での新規公開に向けたForm F-1登録届出書のパブリック・ファイリングに関するお知らせ"
+  },
+  "sha256": "dc2fb1822fe2b7bc76e2e051a99f984257f6f20ffbac7692b774c8a1bdc508d4",
+  "bytes": 471,
+  "notes": ""
+}

@@ -1,0 +1,546 @@
+{
+  "ticker": "4203",
+  "updated_at": "2026-05-26T14:54:54+09:00",
+  "entries": [
+    {
+      "path": "tickers/4203/raw/transcripts/.gitkeep",
+      "doc_type": "transcripts",
+      "title": ".gitkeep",
+      "pub_date": "",
+      "topics": [
+        "transcripts"
+      ],
+      "fetched_at": "",
+      "source_url": ""
+    },
+    {
+      "path": "tickers/4203/raw/ir/.gitkeep",
+      "doc_type": "ir",
+      "title": ".gitkeep",
+      "pub_date": "",
+      "topics": [
+        "ir"
+      ],
+      "fetched_at": "",
+      "source_url": ""
+    },
+    {
+      "path": "tickers/4203/raw/news/.gitkeep",
+      "doc_type": "news",
+      "title": ".gitkeep",
+      "pub_date": "",
+      "topics": [
+        "news"
+      ],
+      "fetched_at": "",
+      "source_url": ""
+    },
+    {
+      "path": "tickers/4203/raw/news/2026-05-11/株探_住友ベークライト_4203_今期最終は2_増で2期連続最高益_10円増配へ_決算速報_-_株探ニュース_-_株探_6940a615.md",
+      "doc_type": "news",
+      "title": "株探_住友ベークライト_4203_今期最終は2_増で2期連続最高益_10円増配へ_決算速報_-_株探ニュース_-_株探_6940a615",
+      "pub_date": "",
+      "topics": [
+        "news"
+      ],
+      "fetched_at": "2026-05-26T14:46:59+09:00",
+      "source_url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9sLS03OUI5LVpWZGZ6WVpqcXpmNlV2bkFFZzJ3UHp1eFhLb0toOWdSWlEwWUx6MGhFX3JldmpHTkhjcXhON09FUGZ3Mmw3QTJscVE?oc=5"
+    },
+    {
+      "path": "tickers/4203/raw/news/2026-05-11/Yahoo_ファイナンス_決算速報_住友ベーク---26年3月期は増益_経常利益は35_7_増_フィスコ_-_Yahoo_ファイナンス_5b835625.md",
+      "doc_type": "news",
+      "title": "Yahoo_ファイナンス_決算速報_住友ベーク---26年3月期は増益_経常利益は35_7_増_フィスコ_-_Yahoo_ファイナンス_5b835625",
+      "pub_date": "",
+      "topics": [
+        "news"
+      ],
+      "fetched_at": "2026-05-26T14:46:59+09:00",
+      "source_url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQbUR1V09tQWE4RWFQYmJoOWk4VjdwaFR2NzZRYXNjaUN5TTVZTVRfSk1WZUp4R3htckkzdGVZclZDMUM3UVI3djhYNVFLbURQTzkxZlpWRVh0alpuMnJkVU80aENkLU1HRGZjTVFlLUQ5NWdDQWUyNHEtMHVWcWNmcHhJM1Uxcjg?oc=5"
+    },
+    {
+      "path": "tickers/4203/raw/news/2026-05-11/日本経済新聞_住友ベークライト_4203_2026年3月期_決算説明会資料_2026年5月11日_適時開示_日経会社情報DIGITAL_a5212e7b.md",
+      "doc_type": "news",
+      "title": "日本経済新聞_住友ベークライト_4203_2026年3月期_決算説明会資料_2026年5月11日_適時開示_日経会社情報DIGITAL_a5212e7b",
+      "pub_date": "",
+      "topics": [
+        "news"
+      ],
+      "fetched_at": "2026-05-26T14:46:59+09:00",
+      "source_url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBPUWI1emxiMnBEd2pnb1BkRXZCeklJOXh0SHctck9od2tRTUJWWU1qeFFwNnRQU0FwRnMtQjlUemc3Y3ZONmZPQUQ1aVFoUVk2cDJGVGtzeGI1UDZ1c1U2WDM0Qk9lS2xEV0E?oc=5"
+    },
+    {
+      "path": "tickers/4203/raw/news/2026-05-11/Yahoo_ファイナンス_住友ベークライト_後場買い気配_今期最終益1_7_増見込む_前期は45_3_増_DZH_個別株情報_時事通信_-_Yah_07a96b17.md",
+      "doc_type": "news",
+      "title": "Yahoo_ファイナンス_住友ベークライト_後場買い気配_今期最終益1_7_増見込む_前期は45_3_増_DZH_個別株情報_時事通信_-_Yah_07a96b17",
+      "pub_date": "",
+      "topics": [
+        "news"
+      ],
+      "fetched_at": "2026-05-26T14:46:59+09:00",
+      "source_url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPak9RUzh0R0ltNmRqdi16QU9vSWxvQWlVdTRpc3lWdC1NU2VDZmxudkswNlczdGIzNFhNMy1NUzVBUm4ydDZKWHN2ck0yZDh1OXY1ZEdDdWdYSk0yNzhiMGZhMDZzaU9JN1B5Uk1rZXhISU9MVHJrLU9iRklDSlQxSEk4ejhiUWs?oc=5"
+    },
+    {
+      "path": "tickers/4203/raw/news/2026-05-11/Yahoo_ファイナンス_住友ベークライト_株_4203_決算情報_-_Yahoo_ファイナンス_04263028.md",
+      "doc_type": "news",
+      "title": "Yahoo_ファイナンス_住友ベークライト_株_4203_決算情報_-_Yahoo_ファイナンス_04263028",
+      "pub_date": "",
+      "topics": [
+        "news"
+      ],
+      "fetched_at": "2026-05-26T14:46:59+09:00",
+      "source_url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5lWW9mM3NQM2lfaFVWWWgycGxoNUZOTmRwTkFuMF9pN3BjT1Q2bW5UTFZLQWtZVTZTMkQtTHJJdi1LZjN6RXkzQ1lGdmo4X3c5ZDYtcktrNjBsdEtWSnpiOQ?oc=5"
+    },
+    {
+      "path": "tickers/4203/raw/news/2026-05-11/日本経済新聞_住友ベークライト_4203_住友ベの2027年3月期_純利益1_7_増_予想平均下回る_日経会社情報DIGITAL_-__66f09e56.md",
+      "doc_type": "news",
+      "title": "日本経済新聞_住友ベークライト_4203_住友ベの2027年3月期_純利益1_7_増_予想平均下回る_日経会社情報DIGITAL_-__66f09e56",
+      "pub_date": "",
+      "topics": [
+        "news"
+      ],
+      "fetched_at": "2026-05-26T14:46:59+09:00",
+      "source_url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNRGN3czhuVDNqX0xhREVaZERqR29KTmVxVUZwYTFWUEF4Q3F2TDFva2xrUFQwR3ItNjJmMUVqWC14RnBKR09BeGxNVGR5N2Q5bHcxRW5Gc3J6aGxtQnFjV0txN21UekVrUmRkYVJERjQ4MDU1VGowUC02bUZ0X29PbV9HNjdtWlBoV2V1SDVrNXc1QQ?oc=5"
+    },
+    {
+      "path": "tickers/4203/raw/news/2026-05-11/Yahoo_ファイナンス_決算速報_住友ベークライト_税引前35_7_増益_アナリスト予想を上回る_アイフィス株予報_-_Yahoo_ファイナンス_249d2b7a.md",
+      "doc_type": "news",
+      "title": "Yahoo_ファイナンス_決算速報_住友ベークライト_税引前35_7_増益_アナリスト予想を上回る_アイフィス株予報_-_Yahoo_ファイナンス_249d2b7a",
+      "pub_date": "",
+      "topics": [
+        "news"
+      ],
+      "fetched_at": "2026-05-26T14:46:59+09:00",
+      "source_url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNbHRuVm1aSnM5b1RMZ05LcUVabEQyUzRSSnQ5SUF4YlNzUnVDcGppbVE4SDdCQVFiU0ZiOFlNVlFvdldQS1ZuSklTbVVGcmhvZEJVdG40Qnd3MjZjV1ZXdmh2QUVOcTRZR0JmaEpvaGZIbE4wb0MwSll1LTc5U1JrdVB0R3RvOVU?oc=5"
+    },
+    {
+      "path": "tickers/4203/raw/news/2026-05-18/PR_TIMES_先端パッケージ用液状封止材の供試開始のお知らせ_-_PR_TIMES_3fe49af4.md",
+      "doc_type": "news",
+      "title": "PR_TIMES_先端パッケージ用液状封止材の供試開始のお知らせ_-_PR_TIMES_3fe49af4",
+      "pub_date": "",
+      "topics": [
+        "news"
+      ],
+      "fetched_at": "2026-05-26T14:46:59+09:00",
+      "source_url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9hSWNMSW1mMHZOYmxIV0swNUJwd0VNN29rQ25HSGRHWkhxcFg3ZzhkQnoyd1BuU290bl94QTVZUEJzUFVETXZBeXpUdk83MFMtREMtMDUwbDdxNG9scTAxeExzZWhGdG5IT0E?oc=5"
+    },
+    {
+      "path": "tickers/4203/raw/news/2026-05-18/MONOist_次世代半導体の壁を超える_住友ベークライトの新液状封止材_材料技術_-_MONOist_e2df081d.md",
+      "doc_type": "news",
+      "title": "MONOist_次世代半導体の壁を超える_住友ベークライトの新液状封止材_材料技術_-_MONOist_e2df081d",
+      "pub_date": "",
+      "topics": [
+        "news"
+      ],
+      "fetched_at": "2026-05-26T14:46:59+09:00",
+      "source_url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9DRmNYX1ZrNU5YZEFmME5PNXk5M0Jac25zUTF3bjlPSk1YRXNDdHJ5Smh4c2VZVThzWTVTU2JPNnV2TFFzY1FuZlhOaURlcy1FUno5UDNLWlpaQjN5RWoxOUpxX0hnZmprZEYwRG5RQQ?oc=5"
+    },
+    {
+      "path": "tickers/4203/raw/news/2026-05-19/Yahoo_ファイナンス_アナリスト予想_住友ベークライト_27年3月期経常予想_対前週0_2_下降_アイフィス株予報_-_Yahoo_ファイナン_fbb218e3.md",
+      "doc_type": "news",
+      "title": "Yahoo_ファイナンス_アナリスト予想_住友ベークライト_27年3月期経常予想_対前週0_2_下降_アイフィス株予報_-_Yahoo_ファイナン_fbb218e3",
+      "pub_date": "",
+      "topics": [
+        "news"
+      ],
+      "fetched_at": "2026-05-26T14:46:59+09:00",
+      "source_url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQUC1GbHdYZFVmM2NnZmR6djh4M0RRa2F5TkE5d3JqcVdIaGV1WDNmMWU4OE1QbU9ocDI1NEowaDdiVDdyejlqU3BJdTJhOVNNZlpoMy16Tlh2NHRMS3BrR2dWLUozZnBLSTNEbjNydXNoTkJGMmZyWkJ4Wm53d285MlhjQlBEYnc?oc=5"
+    },
+    {
+      "path": "tickers/4203/raw/news/2026-05-19/Yahoo_ニュース_次世代半導体の壁を超える_住友ベークライトの新液状封止材_MONOist_-_Yahoo_ニュース_40a72905.md",
+      "doc_type": "news",
+      "title": "Yahoo_ニュース_次世代半導体の壁を超える_住友ベークライトの新液状封止材_MONOist_-_Yahoo_ニュース_40a72905",
+      "pub_date": "",
+      "topics": [
+        "news"
+      ],
+      "fetched_at": "2026-05-26T14:46:59+09:00",
+      "source_url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOQ0lzRl9DOEZLTUx4cVV6VmdtTW5UeFowMHVKOS12SW4yaFROemM1TVBTMXUzbUlrWGp4QVlNVGlOWWFIMmZhS2RIT1ZGTXlXYnVuajJDUlFDNGdPTnNWczRGajY0WU5MXzNHVkZPXy05eml3eFNfR0J3MUg0VTBxSlJDRVNpc1NEZmNEblB3?oc=5"
+    },
+    {
+      "path": "tickers/4203/raw/news/2026-04-27/Yahoo_ファイナンス_アナリスト予想_住友ベークライト_26年3月期経常予想_対前週0_1_下降_アイフィス株予報_-_Yahoo_ファイナン_7001f273.md",
+      "doc_type": "news",
+      "title": "Yahoo_ファイナンス_アナリスト予想_住友ベークライト_26年3月期経常予想_対前週0_1_下降_アイフィス株予報_-_Yahoo_ファイナン_7001f273",
+      "pub_date": "",
+      "topics": [
+        "news"
+      ],
+      "fetched_at": "2026-05-26T14:46:59+09:00",
+      "source_url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPdlNlVEdTSTh2MHY3dWJzOHdlaWdmUkdTZU9rT3Q4c3pzSHdZbjRVZDBzcklYcWVNdUFzcUFtUkZVMkREcTlJRGRuUS1qZzE4eTZUenZOcnV1NE42VXJYUVRkbGhoZldaOXFXYW5TMmdoX1NUWUNGTnFWMFVnMGtqdnR0MnlWMTg?oc=5"
+    },
+    {
+      "path": "tickers/4203/raw/news/2026-04-27/Yahoo_ファイナンス_アナリスト評価_住友ベークライト_レーティング強気_目標株価6_520円_日系中堅証券_アイフィス株予報_-_Yahoo_259e8a52.md",
+      "doc_type": "news",
+      "title": "Yahoo_ファイナンス_アナリスト評価_住友ベークライト_レーティング強気_目標株価6_520円_日系中堅証券_アイフィス株予報_-_Yahoo_259e8a52",
+      "pub_date": "",
+      "topics": [
+        "news"
+      ],
+      "fetched_at": "2026-05-26T14:46:59+09:00",
+      "source_url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNRXItcHRyOHJ6NnFtNkN0NGZxN0dYd21Ja2VBZ2FaWjc4WTJaSjBGN0I1bDhyc0NqT0Y1Rk1wQW9jMEJXcWtYVEJCQlJDdmVYd2lDZG05SXdTUHNZRXFXcTZiQUFsWGFqRWd5cGZxMnZQbTFKR3lvVDc1VDBEZ3g4VE9sc1d1VTA?oc=5"
+    },
+    {
+      "path": "tickers/4203/raw/news/2026-05-12/Investing_com_-_FX_株式市場_ファイナンス_金融ニュース_住友ベークライト株_火曜日に7_3_上昇_前日の大幅高に続く_執筆_-_Investing_com_-_FX_株式市場__fcde8735.md",
+      "doc_type": "news",
+      "title": "Investing_com_-_FX_株式市場_ファイナンス_金融ニュース_住友ベークライト株_火曜日に7_3_上昇_前日の大幅高に続く_執筆_-_Investing_com_-_FX_株式市場__fcde8735",
+      "pub_date": "",
+      "topics": [
+        "news"
+      ],
+      "fetched_at": "2026-05-26T14:46:59+09:00",
+      "source_url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE10UzVHWHJDUm1fMVZQWDhYVG8zWFQ2bW1VR1pINkZnMmp1ZTliMnMzZmMwTHhuUmV3aWUweUdweXJ4Zi14Q2ZwSG4zaVpMZFR4WlVvMlMxMEJmNGRVOU9VY0gtaHlXdGkzaVpJNmFuZzA5ZnFPdTZR?oc=5"
+    },
+    {
+      "path": "tickers/4203/raw/news/2026-05-15/PR_TIMES_住友ベークライト_半導体実装技術の国際学会_ECTC_2026_に参加_-_PR_TIMES_c5ef9adf.md",
+      "doc_type": "news",
+      "title": "PR_TIMES_住友ベークライト_半導体実装技術の国際学会_ECTC_2026_に参加_-_PR_TIMES_c5ef9adf",
+      "pub_date": "",
+      "topics": [
+        "news"
+      ],
+      "fetched_at": "2026-05-26T14:46:59+09:00",
+      "source_url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE0yN3NNZXBsZHZ3QWZaSzh1MkQ0TEZyc2Jia0F1Y1FGdjhDLTR0MWVoU204ZkItNEI3cVhmaDZYbmZscEFRUWVBblJ2NEpiVTFITHlaWWdGS0w2SF8zWUY4VnF3Z2JCRUlnX0E?oc=5"
+    },
+    {
+      "path": "tickers/4203/raw/news/2026-05-25/マイナビニュース_住友ベークライト_先端パッケージ向け液状封止材を開発_低反りで大型化に対応_TECH_テックプラス_-_マイナビニュース_fcfda00c.md",
+      "doc_type": "news",
+      "title": "マイナビニュース_住友ベークライト_先端パッケージ向け液状封止材を開発_低反りで大型化に対応_TECH_テックプラス_-_マイナビニュース_fcfda00c",
+      "pub_date": "",
+      "topics": [
+        "news"
+      ],
+      "fetched_at": "2026-05-26T14:46:59+09:00",
+      "source_url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5sbkI5bzZySHhkWDFSRXpjanpreDdYZzBUSUd2bXNxQ2JwV2ZSSkVieTR4bDlJdDZfcGRVRHp4Zk8yMWJNWmhWQkQ1bnlyV1RpNHBBS0N5eHozeHI3UGNqQ3d2eUJTZjFS?oc=5"
+    },
+    {
+      "path": "tickers/4203/raw/news/2026-05-22/ｄメニューニュース_GICプライベート_リミテッド_GIC_Private_Limited_が住友ベークライト株式会社_4203_株式の変更_439342c0.md",
+      "doc_type": "news",
+      "title": "ｄメニューニュース_GICプライベート_リミテッド_GIC_Private_Limited_が住友ベークライト株式会社_4203_株式の変更_439342c0",
+      "pub_date": "",
+      "topics": [
+        "news"
+      ],
+      "fetched_at": "2026-05-26T14:46:59+09:00",
+      "source_url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQLXN0b2FEcGVENllSdjRUYjNyd2FvOWZaYTlaSHlzaVgyQXhrSG5GMFhQVXpDdGxTMlNOUFF2eG1iRmxyclc2TTBUY1JpQjk4ODg4WEJXZ1paZGc3SUl2M1VDV1FVdllPbVpJV0dHdHUwc1FqRWJqUmNTODlPQ0F3Q2VpeDbSAYoBQVVfeXFMTUwza3hQUkg4MUdMWHNFdTU0Zk5uQTE3X05ZcVhQQnV0ZWFtNVZUYi1XQUVDM3FLSzFrODc0NC1aSGtrb3hWYXlIQ0hMU0d1aUFsbU4zUk4wNGdQd1c1UUNQLXBfQkI2MU4wTEg2ZmY5RjlIX1BNZWpyZzZIb1JjRTlDRnBLb2hpbTln?oc=5"
+    },
+    {
+      "path": "tickers/4203/raw/news/2026-05-14/日本経済新聞_住友ベークライト_半導体の封止材を最大2割値上げ_中東影響で_-_日本経済新聞_f72b3aac.md",
+      "doc_type": "news",
+      "title": "日本経済新聞_住友ベークライト_半導体の封止材を最大2割値上げ_中東影響で_-_日本経済新聞_f72b3aac",
+      "pub_date": "",
+      "topics": [
+        "news"
+      ],
+      "fetched_at": "2026-05-26T14:46:59+09:00",
+      "source_url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1ldEl0bGREcTd0MFhBRWZJdHl3aWZDTkZTeXF0VXJfMGhUZUpLN0ZBQUNIWmh4a254QXFkYTVYcFB1OWpPUGd0QThkQ0RCMzdFQWpOTVRhZDVRSXJPZzdTa0RwU21XY2pyNkxsdQ?oc=5"
+    },
+    {
+      "path": "tickers/4203/raw/news/2026-05-08/note_なぜ住友ベークライト_4203_が_糖鎖解析_の隠れ本命なのか_化学株ファンも見落とす意外な成長エンジン_-_note_5f5c8d93.md",
+      "doc_type": "news",
+      "title": "note_なぜ住友ベークライト_4203_が_糖鎖解析_の隠れ本命なのか_化学株ファンも見落とす意外な成長エンジン_-_note_5f5c8d93",
+      "pub_date": "",
+      "topics": [
+        "news"
+      ],
+      "fetched_at": "2026-05-26T14:46:59+09:00",
+      "source_url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE05bEFkWUxvaDZ2b3BkRldEd25IVm5zY2Z2ZllSVE81TWRwY0J2ZGZZckQyS2FmcUZVRmlLUWRWdTNCTHR2Q242cWlrNUdHNUdnVWVXckYtaHVqQXc?oc=5"
+    },
+    {
+      "path": "tickers/4203/raw/news/2026-05-08/Yahoo_ファイナンス_アナリスト評価_住友ベークライト_レーティング強気を継続_目標株価6_500円に引上げ_米系大手証券_アイフィス株予報__335ea7b0.md",
+      "doc_type": "news",
+      "title": "Yahoo_ファイナンス_アナリスト評価_住友ベークライト_レーティング強気を継続_目標株価6_500円に引上げ_米系大手証券_アイフィス株予報__335ea7b0",
+      "pub_date": "",
+      "topics": [
+        "news"
+      ],
+      "fetched_at": "2026-05-26T14:46:59+09:00",
+      "source_url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQZlBhaGVJcDdLMUNlaW1TVzdHbV9saEVHVGFEWE9CSUJpQ2RrVS10N3ZPWFB3NFVmZDQ3NGtURlRiUTdZcjVqWTlETS1mRHc3enVvMXl5a29aOHJXakhHZ29NV1VZVlZkOU14d3pXWFVyZ1JodVpOZ1pidzI5Z09lWEo3TXZtUGs?oc=5"
+    },
+    {
+      "path": "tickers/4203/raw/news/2026-05-08/Yahoo_ファイナンス_アナリスト予想_住友ベークライト_26年3月期経常予想_対前週0_3_下降_アイフィス株予報_-_Yahoo_ファイナン_b09902e6.md",
+      "doc_type": "news",
+      "title": "Yahoo_ファイナンス_アナリスト予想_住友ベークライト_26年3月期経常予想_対前週0_3_下降_アイフィス株予報_-_Yahoo_ファイナン_b09902e6",
+      "pub_date": "",
+      "topics": [
+        "news"
+      ],
+      "fetched_at": "2026-05-26T14:46:59+09:00",
+      "source_url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPOF9nWUt1dUo1YlNsOUhVOHhpY0NwSmthTURkRVdUWHhTSFU1WHU2N1pEc2NZdTQ5blQzRzIwaTRCUzRTQm1XVnJJc3RwZk9seWpYUld5U280SlVoTnNEV0VKRGctQno3YzlwbjdwNzVRbk5remhzRXlPUkhSeHRlWFViNjFSV1k?oc=5"
+    },
+    {
+      "path": "tickers/4203/raw/filings/.gitkeep",
+      "doc_type": "filings",
+      "title": ".gitkeep",
+      "pub_date": "",
+      "topics": [
+        "filings"
+      ],
+      "fetched_at": "",
+      "source_url": ""
+    },
+    {
+      "path": "tickers/4203/raw/filings/tdnet/2026-05-11_1245393.json",
+      "doc_type": "filings",
+      "title": "2026-05-11_1245393",
+      "pub_date": "2026-05-11",
+      "topics": [
+        "filings"
+      ],
+      "fetched_at": "2026-05-26T14:50:26+09:00",
+      "source_url": "https://webapi.yanoshin.jp/rd.php?https://www.release.tdnet.info/inbs/140120260508520253.pdf"
+    },
+    {
+      "path": "tickers/4203/raw/filings/tdnet/2025-08-04_1181591.json",
+      "doc_type": "filings",
+      "title": "2025-08-04_1181591",
+      "pub_date": "2025-08-04",
+      "topics": [
+        "filings"
+      ],
+      "fetched_at": "2026-05-26T14:50:27+09:00",
+      "source_url": "https://webapi.yanoshin.jp/rd.php?https://www.release.tdnet.info/inbs/140120250801527648.pdf"
+    },
+    {
+      "path": "tickers/4203/raw/filings/tdnet/2026-02-02_1218921.json",
+      "doc_type": "filings",
+      "title": "2026-02-02_1218921",
+      "pub_date": "2026-02-02",
+      "topics": [
+        "filings"
+      ],
+      "fetched_at": "2026-05-26T14:50:27+09:00",
+      "source_url": "https://webapi.yanoshin.jp/rd.php?https://www.release.tdnet.info/inbs/140120260130543378.pdf"
+    },
+    {
+      "path": "tickers/4203/raw/filings/tdnet/2026-02-02_1218920.json",
+      "doc_type": "filings",
+      "title": "2026-02-02_1218920",
+      "pub_date": "2026-02-02",
+      "topics": [
+        "filings"
+      ],
+      "fetched_at": "2026-05-26T14:50:27+09:00",
+      "source_url": "https://webapi.yanoshin.jp/rd.php?https://www.release.tdnet.info/inbs/140120260128540598.pdf"
+    },
+    {
+      "path": "tickers/4203/raw/filings/tdnet/2025-08-04_1181590.json",
+      "doc_type": "filings",
+      "title": "2025-08-04_1181590",
+      "pub_date": "2025-08-04",
+      "topics": [
+        "filings"
+      ],
+      "fetched_at": "2026-05-26T14:50:27+09:00",
+      "source_url": "https://webapi.yanoshin.jp/rd.php?https://www.release.tdnet.info/inbs/140120250801527642.pdf"
+    },
+    {
+      "path": "tickers/4203/raw/filings/tdnet/2026-03-30_1235369.json",
+      "doc_type": "filings",
+      "title": "2026-03-30_1235369",
+      "pub_date": "2026-03-30",
+      "topics": [
+        "filings"
+      ],
+      "fetched_at": "2026-05-26T14:50:26+09:00",
+      "source_url": "https://webapi.yanoshin.jp/rd.php?https://www.release.tdnet.info/inbs/140120260330592342.pdf"
+    },
+    {
+      "path": "tickers/4203/raw/filings/tdnet/2025-07-18_1184888.json",
+      "doc_type": "filings",
+      "title": "2025-07-18_1184888",
+      "pub_date": "2025-07-18",
+      "topics": [
+        "filings"
+      ],
+      "fetched_at": "2026-05-26T14:50:28+09:00",
+      "source_url": "https://webapi.yanoshin.jp/rd.php?https://www.release.tdnet.info/inbs/140120250717516282.pdf"
+    },
+    {
+      "path": "tickers/4203/raw/filings/tdnet/2026-02-27_1229163.json",
+      "doc_type": "filings",
+      "title": "2026-02-27_1229163",
+      "pub_date": "2026-02-27",
+      "topics": [
+        "filings"
+      ],
+      "fetched_at": "2026-05-26T14:50:26+09:00",
+      "source_url": "https://webapi.yanoshin.jp/rd.php?https://www.release.tdnet.info/inbs/140120260227571642.pdf"
+    },
+    {
+      "path": "tickers/4203/raw/filings/tdnet/2025-11-04_1199895.json",
+      "doc_type": "filings",
+      "title": "2025-11-04_1199895",
+      "pub_date": "2025-11-04",
+      "topics": [
+        "filings"
+      ],
+      "fetched_at": "2026-05-26T14:50:27+09:00",
+      "source_url": "https://webapi.yanoshin.jp/rd.php?https://www.release.tdnet.info/inbs/140120251030582930.pdf"
+    },
+    {
+      "path": "tickers/4203/raw/filings/tdnet/2026-02-27_1229164.json",
+      "doc_type": "filings",
+      "title": "2026-02-27_1229164",
+      "pub_date": "2026-02-27",
+      "topics": [
+        "filings"
+      ],
+      "fetched_at": "2026-05-26T14:50:26+09:00",
+      "source_url": "https://webapi.yanoshin.jp/rd.php?https://www.release.tdnet.info/inbs/140120260227571699.pdf"
+    },
+    {
+      "path": "tickers/4203/raw/filings/tdnet/2026-05-11_1245394.json",
+      "doc_type": "filings",
+      "title": "2026-05-11_1245394",
+      "pub_date": "2026-05-11",
+      "topics": [
+        "filings"
+      ],
+      "fetched_at": "2026-05-26T14:50:26+09:00",
+      "source_url": "https://webapi.yanoshin.jp/rd.php?https://www.release.tdnet.info/inbs/140120260508520328.pdf"
+    },
+    {
+      "path": "tickers/4203/raw/filings/tdnet/2026-01-22_1216858.json",
+      "doc_type": "filings",
+      "title": "2026-01-22_1216858",
+      "pub_date": "2026-01-22",
+      "topics": [
+        "filings"
+      ],
+      "fetched_at": "2026-05-26T14:50:27+09:00",
+      "source_url": "https://webapi.yanoshin.jp/rd.php?https://www.release.tdnet.info/inbs/140120260121536790.pdf"
+    },
+    {
+      "path": "tickers/4203/raw/filings/tdnet/2025-10-31_1199427.json",
+      "doc_type": "filings",
+      "title": "2025-10-31_1199427",
+      "pub_date": "2025-10-31",
+      "topics": [
+        "filings"
+      ],
+      "fetched_at": "2026-05-26T14:50:27+09:00",
+      "source_url": "https://webapi.yanoshin.jp/rd.php?https://www.release.tdnet.info/inbs/140120251029581585.pdf"
+    },
+    {
+      "path": "tickers/4203/raw/filings/tdnet/2025-11-04_1199896.json",
+      "doc_type": "filings",
+      "title": "2025-11-04_1199896",
+      "pub_date": "2025-11-04",
+      "topics": [
+        "filings"
+      ],
+      "fetched_at": "2026-05-26T14:50:27+09:00",
+      "source_url": "https://webapi.yanoshin.jp/rd.php?https://www.release.tdnet.info/inbs/140120251031585230.pdf"
+    },
+    {
+      "path": "tickers/4203/raw/filings/tdnet/2026-03-30_1235370.json",
+      "doc_type": "filings",
+      "title": "2026-03-30_1235370",
+      "pub_date": "2026-03-30",
+      "topics": [
+        "filings"
+      ],
+      "fetched_at": "2026-05-26T14:50:26+09:00",
+      "source_url": "https://webapi.yanoshin.jp/rd.php?https://www.release.tdnet.info/inbs/140120260330592349.pdf"
+    },
+    {
+      "path": "tickers/4203/raw/filings/tdnet/2026-02-02_1218919.json",
+      "doc_type": "filings",
+      "title": "2026-02-02_1218919",
+      "pub_date": "2026-02-02",
+      "topics": [
+        "filings"
+      ],
+      "fetched_at": "2026-05-26T14:50:26+09:00",
+      "source_url": "https://webapi.yanoshin.jp/rd.php?https://www.release.tdnet.info/inbs/140120260130543362.pdf"
+    },
+    {
+      "path": "tickers/4203/raw/filings/tdnet/2025-12-12_1211229.json",
+      "doc_type": "filings",
+      "title": "2025-12-12_1211229",
+      "pub_date": "2025-12-12",
+      "topics": [
+        "filings"
+      ],
+      "fetched_at": "2026-05-26T14:50:27+09:00",
+      "source_url": "https://webapi.yanoshin.jp/rd.php?https://www.release.tdnet.info/inbs/140120251204514795.pdf"
+    },
+    {
+      "path": "tickers/4203/raw/filings/tdnet/2025-06-24_1163208.json",
+      "doc_type": "filings",
+      "title": "2025-06-24_1163208",
+      "pub_date": "2025-06-24",
+      "topics": [
+        "filings"
+      ],
+      "fetched_at": "2026-05-26T14:50:28+09:00",
+      "source_url": "https://webapi.yanoshin.jp/rd.php?https://www.release.tdnet.info/inbs/140120250623596961.pdf"
+    },
+    {
+      "path": "tickers/4203/raw/press_releases/.gitkeep",
+      "doc_type": "press_releases",
+      "title": ".gitkeep",
+      "pub_date": "",
+      "topics": [
+        "press_releases"
+      ],
+      "fetched_at": "",
+      "source_url": ""
+    }
+  ],
+  "topics": {
+    "transcripts": [
+      "tickers/4203/raw/transcripts/.gitkeep"
+    ],
+    "ir": [
+      "tickers/4203/raw/ir/.gitkeep"
+    ],
+    "news": [
+      "tickers/4203/raw/news/.gitkeep",
+      "tickers/4203/raw/news/2026-05-11/株探_住友ベークライト_4203_今期最終は2_増で2期連続最高益_10円増配へ_決算速報_-_株探ニュース_-_株探_6940a615.md",
+      "tickers/4203/raw/news/2026-05-11/Yahoo_ファイナンス_決算速報_住友ベーク---26年3月期は増益_経常利益は35_7_増_フィスコ_-_Yahoo_ファイナンス_5b835625.md",
+      "tickers/4203/raw/news/2026-05-11/日本経済新聞_住友ベークライト_4203_2026年3月期_決算説明会資料_2026年5月11日_適時開示_日経会社情報DIGITAL_a5212e7b.md",
+      "tickers/4203/raw/news/2026-05-11/Yahoo_ファイナンス_住友ベークライト_後場買い気配_今期最終益1_7_増見込む_前期は45_3_増_DZH_個別株情報_時事通信_-_Yah_07a96b17.md",
+      "tickers/4203/raw/news/2026-05-11/Yahoo_ファイナンス_住友ベークライト_株_4203_決算情報_-_Yahoo_ファイナンス_04263028.md",
+      "tickers/4203/raw/news/2026-05-11/日本経済新聞_住友ベークライト_4203_住友ベの2027年3月期_純利益1_7_増_予想平均下回る_日経会社情報DIGITAL_-__66f09e56.md",
+      "tickers/4203/raw/news/2026-05-11/Yahoo_ファイナンス_決算速報_住友ベークライト_税引前35_7_増益_アナリスト予想を上回る_アイフィス株予報_-_Yahoo_ファイナンス_249d2b7a.md",
+      "tickers/4203/raw/news/2026-05-18/PR_TIMES_先端パッケージ用液状封止材の供試開始のお知らせ_-_PR_TIMES_3fe49af4.md",
+      "tickers/4203/raw/news/2026-05-18/MONOist_次世代半導体の壁を超える_住友ベークライトの新液状封止材_材料技術_-_MONOist_e2df081d.md",
+      "tickers/4203/raw/news/2026-05-19/Yahoo_ファイナンス_アナリスト予想_住友ベークライト_27年3月期経常予想_対前週0_2_下降_アイフィス株予報_-_Yahoo_ファイナン_fbb218e3.md",
+      "tickers/4203/raw/news/2026-05-19/Yahoo_ニュース_次世代半導体の壁を超える_住友ベークライトの新液状封止材_MONOist_-_Yahoo_ニュース_40a72905.md",
+      "tickers/4203/raw/news/2026-04-27/Yahoo_ファイナンス_アナリスト予想_住友ベークライト_26年3月期経常予想_対前週0_1_下降_アイフィス株予報_-_Yahoo_ファイナン_7001f273.md",
+      "tickers/4203/raw/news/2026-04-27/Yahoo_ファイナンス_アナリスト評価_住友ベークライト_レーティング強気_目標株価6_520円_日系中堅証券_アイフィス株予報_-_Yahoo_259e8a52.md",
+      "tickers/4203/raw/news/2026-05-12/Investing_com_-_FX_株式市場_ファイナンス_金融ニュース_住友ベークライト株_火曜日に7_3_上昇_前日の大幅高に続く_執筆_-_Investing_com_-_FX_株式市場__fcde8735.md",
+      "tickers/4203/raw/news/2026-05-15/PR_TIMES_住友ベークライト_半導体実装技術の国際学会_ECTC_2026_に参加_-_PR_TIMES_c5ef9adf.md",
+      "tickers/4203/raw/news/2026-05-25/マイナビニュース_住友ベークライト_先端パッケージ向け液状封止材を開発_低反りで大型化に対応_TECH_テックプラス_-_マイナビニュース_fcfda00c.md",
+      "tickers/4203/raw/news/2026-05-22/ｄメニューニュース_GICプライベート_リミテッド_GIC_Private_Limited_が住友ベークライト株式会社_4203_株式の変更_439342c0.md",
+      "tickers/4203/raw/news/2026-05-14/日本経済新聞_住友ベークライト_半導体の封止材を最大2割値上げ_中東影響で_-_日本経済新聞_f72b3aac.md",
+      "tickers/4203/raw/news/2026-05-08/note_なぜ住友ベークライト_4203_が_糖鎖解析_の隠れ本命なのか_化学株ファンも見落とす意外な成長エンジン_-_note_5f5c8d93.md",
+      "tickers/4203/raw/news/2026-05-08/Yahoo_ファイナンス_アナリスト評価_住友ベークライト_レーティング強気を継続_目標株価6_500円に引上げ_米系大手証券_アイフィス株予報__335ea7b0.md",
+      "tickers/4203/raw/news/2026-05-08/Yahoo_ファイナンス_アナリスト予想_住友ベークライト_26年3月期経常予想_対前週0_3_下降_アイフィス株予報_-_Yahoo_ファイナン_b09902e6.md"
+    ],
+    "filings": [
+      "tickers/4203/raw/filings/.gitkeep",
+      "tickers/4203/raw/filings/tdnet/2026-05-11_1245393.json",
+      "tickers/4203/raw/filings/tdnet/2025-08-04_1181591.json",
+      "tickers/4203/raw/filings/tdnet/2026-02-02_1218921.json",
+      "tickers/4203/raw/filings/tdnet/2026-02-02_1218920.json",
+      "tickers/4203/raw/filings/tdnet/2025-08-04_1181590.json",
+      "tickers/4203/raw/filings/tdnet/2026-03-30_1235369.json",
+      "tickers/4203/raw/filings/tdnet/2025-07-18_1184888.json",
+      "tickers/4203/raw/filings/tdnet/2026-02-27_1229163.json",
+      "tickers/4203/raw/filings/tdnet/2025-11-04_1199895.json",
+      "tickers/4203/raw/filings/tdnet/2026-02-27_1229164.json",
+      "tickers/4203/raw/filings/tdnet/2026-05-11_1245394.json",
+      "tickers/4203/raw/filings/tdnet/2026-01-22_1216858.json",
+      "tickers/4203/raw/filings/tdnet/2025-10-31_1199427.json",
+      "tickers/4203/raw/filings/tdnet/2025-11-04_1199896.json",
+      "tickers/4203/raw/filings/tdnet/2026-03-30_1235370.json",
+      "tickers/4203/raw/filings/tdnet/2026-02-02_1218919.json",
+      "tickers/4203/raw/filings/tdnet/2025-12-12_1211229.json",
+      "tickers/4203/raw/filings/tdnet/2025-06-24_1163208.json"
+    ],
+    "press_releases": [
+      "tickers/4203/raw/press_releases/.gitkeep"
+    ]
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "fetched_at": "2026-05-26T14:50:26+09:00",
+  "fetcher": "scripts.fetchers.tdnet",
+  "fetcher_version": "0.1.0",
+  "source_url": "https://webapi.yanoshin.jp/rd.php?https://www.release.tdnet.info/inbs/140120250603579721.pdf",
+  "params": {
+    "ticker": "4004",
+    "id": "1159916",
+    "title": "弊社にて発生したセキュリティインシデントについて（第四報 6月3日15時30分）"
+  },
+  "sha256": "f0ee61364519f534301c16fc5b347a4d84c0a28196167dc046e3c1927ef9a8ec",
+  "bytes": 395,
+  "notes": ""
+}

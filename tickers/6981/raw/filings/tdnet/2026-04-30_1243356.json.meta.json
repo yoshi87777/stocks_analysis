@@ -1,0 +1,14 @@
+{
+  "fetched_at": "2026-05-26T14:50:37+09:00",
+  "fetcher": "scripts.fetchers.tdnet",
+  "fetcher_version": "0.1.0",
+  "source_url": "https://webapi.yanoshin.jp/rd.php?https://www.release.tdnet.info/inbs/140120260429514110.pdf",
+  "params": {
+    "ticker": "6981",
+    "id": "1243356",
+    "title": "配当予想の修正に関するお知らせ"
+  },
+  "sha256": "bc7bdf047ed81387dc8d800562560362be41d4a8667a6cb29ab1630b41f93c17",
+  "bytes": 322,
+  "notes": ""
+}

@@ -1,0 +1,918 @@
+{
+  "ticker": "6503",
+  "updated_at": "2026-05-26T14:54:55+09:00",
+  "entries": [
+    {
+      "path": "tickers/6503/raw/transcripts/.gitkeep",
+      "doc_type": "transcripts",
+      "title": ".gitkeep",
+      "pub_date": "",
+      "topics": [
+        "transcripts"
+      ],
+      "fetched_at": "",
+      "source_url": ""
+    },
+    {
+      "path": "tickers/6503/raw/ir/.gitkeep",
+      "doc_type": "ir",
+      "title": ".gitkeep",
+      "pub_date": "",
+      "topics": [
+        "ir"
+      ],
+      "fetched_at": "",
+      "source_url": ""
+    },
+    {
+      "path": "tickers/6503/raw/news/.gitkeep",
+      "doc_type": "news",
+      "title": ".gitkeep",
+      "pub_date": "",
+      "topics": [
+        "news"
+      ],
+      "fetched_at": "",
+      "source_url": ""
+    },
+    {
+      "path": "tickers/6503/raw/news/2026-05-20/日本経済新聞_ローム_東芝_三菱電機_車載パワー半導体特許に補完性_統合は妥当_-_日経モビリティ_-_日本経済新聞_76036fdb.md",
+      "doc_type": "news",
+      "title": "日本経済新聞_ローム_東芝_三菱電機_車載パワー半導体特許に補完性_統合は妥当_-_日経モビリティ_-_日本経済新聞_76036fdb",
+      "pub_date": "",
+      "topics": [
+        "news"
+      ],
+      "fetched_at": "2026-05-26T14:47:02+09:00",
+      "source_url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9kYkFHQloxVU1ndmpBT1ZjNVowd0JZaU5BdUNMaUNLSEd5MFByT2NPOEJ5dTJ2eWxFOFo3NEt4WlFkTDRPZ1BiUXZoUThDMWxnYTliQWhoQS1SMm1jMWdlR01mVlktX1NOR0RpRnNlcWF0cnk5eDZkcGNac2cwanM?oc=5"
+    },
+    {
+      "path": "tickers/6503/raw/news/2026-05-20/Yahoo_ニュース_三菱電機の最終利益へのこだわりと_守るべき_企業哲学_3番手の生き残り戦略と事業再編を元機関投資家が解説_LIMO_-__89456bb0.md",
+      "doc_type": "news",
+      "title": "Yahoo_ニュース_三菱電機の最終利益へのこだわりと_守るべき_企業哲学_3番手の生き残り戦略と事業再編を元機関投資家が解説_LIMO_-__89456bb0",
+      "pub_date": "",
+      "topics": [
+        "news"
+      ],
+      "fetched_at": "2026-05-26T14:47:02+09:00",
+      "source_url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQdDNBaU9COVlvNDhnRFRqVEtjaFpLaXU5VmFZb1E3dG5hajlZLVctVXM1N09zX2hLQ1g2d29WSlFsbjFVeXBZd2NHekV1R0QzU3haOHMtdWEyODFJQUpzTU1JWnBxS3FnMWNHV00yTmw4YU5rdGNHSEZ5WlBHX3hFMDJ1NF94VjZmZ0ZqS0Rn?oc=5"
+    },
+    {
+      "path": "tickers/6503/raw/news/2026-05-20/日本経済新聞_高卒採用の伸び鈍化_過熱感一服_三菱電機は3割減_-_日本経済新聞_b55e2c54.md",
+      "doc_type": "news",
+      "title": "日本経済新聞_高卒採用の伸び鈍化_過熱感一服_三菱電機は3割減_-_日本経済新聞_b55e2c54",
+      "pub_date": "",
+      "topics": [
+        "news"
+      ],
+      "fetched_at": "2026-05-26T14:47:02+09:00",
+      "source_url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9aNXF5ck1WT2p5V1N6eDZ4X2lzVTYzWTdmaHRUYWszcDJod09XZmY1cmd2eVNiNldLRjJiNGJZSHpnbkp2ajBzbWNDbGw4R2pLMVJ2TDJWZlUzRVEtV1djRVVSOEtYT1htNWp4Yw?oc=5"
+    },
+    {
+      "path": "tickers/6503/raw/news/2026-05-21/mitsubishielectric_co_jp_オルタナティブな火星生命_-_mitsubishielectric_co_jp_1eef8a13.md",
+      "doc_type": "news",
+      "title": "mitsubishielectric_co_jp_オルタナティブな火星生命_-_mitsubishielectric_co_jp_1eef8a13",
+      "pub_date": "",
+      "topics": [
+        "news"
+      ],
+      "fetched_at": "2026-05-26T14:47:02+09:00",
+      "source_url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1IOTVNbDZDYkFEVHlXSjJOUnVWWVdGclh6dzJHbHZOVTM5blIxSG1fLURkZWgwcWR5X1Z5X3dwdmVxcW1SenVUZGU0X1dieFRydlJZOTNHVGQzSmk2bzhPWXBSU3lwWW5kQzJ1eExReFRZNllLTFE?oc=5"
+    },
+    {
+      "path": "tickers/6503/raw/news/2026-05-21/36Kr_Japan_三菱電機が連続出資ーー中国の産業用ヒューマノイド_Lumos_Robotics_累計約230億円調達_-_36Kr_Ja_23581f9f.md",
+      "doc_type": "news",
+      "title": "36Kr_Japan_三菱電機が連続出資ーー中国の産業用ヒューマノイド_Lumos_Robotics_累計約230億円調達_-_36Kr_Ja_23581f9f",
+      "pub_date": "",
+      "topics": [
+        "news"
+      ],
+      "fetched_at": "2026-05-26T14:47:02+09:00",
+      "source_url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE9zRVFtUUV3aS1xX3lxQ0J2VEFXVUE3YjVPaWRyTjhfekh2Rm5XZC1lYk5kZVVINFVTcTdB?oc=5"
+    },
+    {
+      "path": "tickers/6503/raw/news/2026-05-21/EE_Times_Japan_電力損失19_削減した産業用IGBTモジュール10種_三菱電機_産業用機器向けインバーターに最適_-_EE_Times__b15f6713.md",
+      "doc_type": "news",
+      "title": "EE_Times_Japan_電力損失19_削減した産業用IGBTモジュール10種_三菱電機_産業用機器向けインバーターに最適_-_EE_Times__b15f6713",
+      "pub_date": "",
+      "topics": [
+        "news"
+      ],
+      "fetched_at": "2026-05-26T14:47:02+09:00",
+      "source_url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBBSDBvZkFUaUtMNU9rc1pBYUFjTDVKMTItVzlFOGlsajJYaVpsOGlZaFpVZ0NtYlJDSUdPZTQ0dnZlSnJCeUE1WEM2NmZCQXZuclpGVi1tLTk3QjBVYU1OdkJOZUhoX2dmaUdkM0hLMA?oc=5"
+    },
+    {
+      "path": "tickers/6503/raw/news/2026-05-21/日本経済新聞_白物家電で日立追わず_三菱電機_霧ケ峰_でつなぐ接点_-_日本経済新聞_751b2c8e.md",
+      "doc_type": "news",
+      "title": "日本経済新聞_白物家電で日立追わず_三菱電機_霧ケ峰_でつなぐ接点_-_日本経済新聞_751b2c8e",
+      "pub_date": "",
+      "topics": [
+        "news"
+      ],
+      "fetched_at": "2026-05-26T14:47:02+09:00",
+      "source_url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9Bc1A1eFBOeGU4RUJNbGlESEZtUTNOdTJMOVJpUTRzRnNRcThYTTJPZFVrMjVjNzlienR3NWZTRlhaMHV1ZmZ1Nm5tbFQ5dENkOTVKMWtMRVN1MXJENDgyVTdxYk80N3NValhCTw?oc=5"
+    },
+    {
+      "path": "tickers/6503/raw/news/2026-05-21/mitsubishielectric_co_jp_CDPサプライヤー_エンゲージメント評価で最高評価を獲得_-_mitsubishielectric_co_jp_ca78f910.md",
+      "doc_type": "news",
+      "title": "mitsubishielectric_co_jp_CDPサプライヤー_エンゲージメント評価で最高評価を獲得_-_mitsubishielectric_co_jp_ca78f910",
+      "pub_date": "",
+      "topics": [
+        "news"
+      ],
+      "fetched_at": "2026-05-26T14:47:02+09:00",
+      "source_url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1fOVo2VF9YblEyYzRiSkNoZy03ejR6ZFRINlBWeFZEN296TDNJSkN4TkNsZThnSk9NN3FMdjl6Q3VyajJLTXBLMjBLYzVCcnI4THpoaXozdWJieVhCRXl3SDgwWDFIZ2c?oc=5"
+    },
+    {
+      "path": "tickers/6503/raw/news/2026-05-21/Yahoo_ファイナンス_三菱電機_SBIが目標株価引き上げ_決算を踏まえSBI業績予想を修正_DZH_個別株情報_時事通信_-_Yahoo_ファ_f37079d6.md",
+      "doc_type": "news",
+      "title": "Yahoo_ファイナンス_三菱電機_SBIが目標株価引き上げ_決算を踏まえSBI業績予想を修正_DZH_個別株情報_時事通信_-_Yahoo_ファ_f37079d6",
+      "pub_date": "",
+      "topics": [
+        "news"
+      ],
+      "fetched_at": "2026-05-26T14:47:02+09:00",
+      "source_url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPZHNTV05SbFVOSFlMSzBnV0RxOXZZLUtUWTJ3NWJ1bDJEXzVFeXdDMmFDaHV2aWZfSUhTUjYxLXB0eTFlU0kzTzRQdnBfMUFuX2RvRGtxVTlaa2t6NUhXM3VqclJvazRhUVVQbmhGZDlNQUE0YWZzUzFybTFLekxFSm41bGhudUU?oc=5"
+    },
+    {
+      "path": "tickers/6503/raw/news/2026-05-26/マイナビニュース_三菱電機と千葉工大が国産フィジカルAIで共同開発_共創センター設立し事業化へ_-_マイナビニュース_5cb2756d.md",
+      "doc_type": "news",
+      "title": "マイナビニュース_三菱電機と千葉工大が国産フィジカルAIで共同開発_共創センター設立し事業化へ_-_マイナビニュース_5cb2756d",
+      "pub_date": "",
+      "topics": [
+        "news"
+      ],
+      "fetched_at": "2026-05-26T14:47:02+09:00",
+      "source_url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBQbWNISjJ0dFl2cGNEQXNDeXZZaU1EZEZTT1l0emVkVkRNM3BTZGRTUVlQMFJmRWhQbF9scVFiM3Mwb2xpSTJFRmFlcVF3YjJRTE5kaFc3MXBGdWpKWkNIUjVUNHZjOVhE?oc=5"
+    },
+    {
+      "path": "tickers/6503/raw/news/2026-05-26/Yahoo_ファイナンス_三菱電機_株_6503_今の株価の理由は_値動きの背景をAIが解説_-_Yahoo_ファイナンス_8745306f.md",
+      "doc_type": "news",
+      "title": "Yahoo_ファイナンス_三菱電機_株_6503_今の株価の理由は_値動きの背景をAIが解説_-_Yahoo_ファイナンス_8745306f",
+      "pub_date": "",
+      "topics": [
+        "news"
+      ],
+      "fetched_at": "2026-05-26T14:47:02+09:00",
+      "source_url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBVVWNCMU96ODNGbUZjc2hneEVGTHA4a0F1NE5PMnVrSFUzVjZXV1NSWmtqaTNra09PWVQ5cnJTVmlsMTVZQndqQlBPa0FrZE9aYjdUcTBOZEhFWVNIcWxF?oc=5"
+    },
+    {
+      "path": "tickers/6503/raw/news/2026-05-26/LOGISTICS_TODAY_三菱電機と千葉工大_国産フィジカルAIで提携_-_LOGISTICS_TODAY_20526ae0.md",
+      "doc_type": "news",
+      "title": "LOGISTICS_TODAY_三菱電機と千葉工大_国産フィジカルAIで提携_-_LOGISTICS_TODAY_20526ae0",
+      "pub_date": "",
+      "topics": [
+        "news"
+      ],
+      "fetched_at": "2026-05-26T14:47:02+09:00",
+      "source_url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE14VmZZMHQxNU1xNExZbkZ6OUtkci1ZZnpvWU8wRWVud3J0aDVsOUVJeTJHa1RFOUhZS283dHUtSkVaUDBDdEZFaw?oc=5"
+    },
+    {
+      "path": "tickers/6503/raw/news/2026-05-26/日本経済新聞_三菱電機_令和8年度_全国発明表彰_発明賞_を受賞_-_日本経済新聞_2363ea16.md",
+      "doc_type": "news",
+      "title": "日本経済新聞_三菱電機_令和8年度_全国発明表彰_発明賞_を受賞_-_日本経済新聞_2363ea16",
+      "pub_date": "",
+      "topics": [
+        "news"
+      ],
+      "fetched_at": "2026-05-26T14:47:02+09:00",
+      "source_url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5QRTcwUEMxMG16ZjZmRzhxLUxZUmIxRWY5Ykd0QkJGYW5tRExrTXlsSDkwRUl4WjZ6N0lZelBWaHU1R043RFhLdS1Rb2w2cTRMVzNfdDExMkVIZk1sSHJiVGJ2czdqc2M5NmZyQw?oc=5"
+    },
+    {
+      "path": "tickers/6503/raw/news/2026-05-26/千葉日報オンライン_三菱電機と千葉工業大学が国産フィジカルAIの研究開発に関する基本協定を締結_-_千葉日報オンライン_43e3b761.md",
+      "doc_type": "news",
+      "title": "千葉日報オンライン_三菱電機と千葉工業大学が国産フィジカルAIの研究開発に関する基本協定を締結_-_千葉日報オンライン_43e3b761",
+      "pub_date": "",
+      "topics": [
+        "news"
+      ],
+      "fetched_at": "2026-05-26T14:47:02+09:00",
+      "source_url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBEd2w5MGRCaVlRYkZRZUVCVDAxQlhwOUxqb1N0bTF5dHVKcS1vc3N4b3Z4bUJGR3JlUHVRYjRrVWlPRlFfUlZmQ2xZN0JnWmh0T1YzVk1zVQ?oc=5"
+    },
+    {
+      "path": "tickers/6503/raw/news/2026-04-28/mitsubishielectric_co_jp_2026年3月期_連結決算_-_mitsubishielectric_co_jp_8f54c1e0.md",
+      "doc_type": "news",
+      "title": "mitsubishielectric_co_jp_2026年3月期_連結決算_-_mitsubishielectric_co_jp_8f54c1e0",
+      "pub_date": "",
+      "topics": [
+        "news"
+      ],
+      "fetched_at": "2026-05-26T14:47:02+09:00",
+      "source_url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFAwNkUtbk82ZGNxbmh5cFg3TzJ5d3NfM2dNTnBOV2cxbEoxdDlDUHFrTThpckVRZDAxbFl3UjBIdnNVRFF0aHhhZnRIdjJkaWxzaUFqVm9BODExeExPX0I5RHdvS3FNZVU?oc=5"
+    },
+    {
+      "path": "tickers/6503/raw/news/2026-04-27/mitsubishielectric_co_jp_三菱電機がプロゴルファーの中野麟太朗選手と所属契約を締結_-_mitsubishielectric_co_jp_25a806ae.md",
+      "doc_type": "news",
+      "title": "mitsubishielectric_co_jp_三菱電機がプロゴルファーの中野麟太朗選手と所属契約を締結_-_mitsubishielectric_co_jp_25a806ae",
+      "pub_date": "",
+      "topics": [
+        "news"
+      ],
+      "fetched_at": "2026-05-26T14:47:02+09:00",
+      "source_url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9iRGkzMlNsaEZEN3hvMHlMTkU4RVVIMnh2YVFwSThqOXB4S2M2QWNRWVhYbUhpQVRQS3IyaXpyZzhTLTZBOUNGZVFseXNBRjFsc0tzSkV1MmdtbXpaV19zVG9JeGRXemM?oc=5"
+    },
+    {
+      "path": "tickers/6503/raw/news/2026-05-23/Koubo_三菱電機エンジニアがKaggleで最高位取得_世界トップ1_3_の称号獲得_-_Koubo_9fc408c9.md",
+      "doc_type": "news",
+      "title": "Koubo_三菱電機エンジニアがKaggleで最高位取得_世界トップ1_3_の称号獲得_-_Koubo_9fc408c9",
+      "pub_date": "",
+      "topics": [
+        "news"
+      ],
+      "fetched_at": "2026-05-26T14:47:02+09:00",
+      "source_url": "https://news.google.com/rss/articles/CBMiREFVX3lxTE5hRlozLUQ0WVRyc3lMaHEweHNUNFVORktwX2EyMjJoQi00aGl2ejUyb2gtcmtfcU9RM2hQRWI5UEtZME5s?oc=5"
+    },
+    {
+      "path": "tickers/6503/raw/news/2026-05-25/電気新聞ウェブサイト_きんでん_弘電社を完全子会社へ_三菱電機が全株売却_-_電気新聞ウェブサイト_15c6a7dd.md",
+      "doc_type": "news",
+      "title": "電気新聞ウェブサイト_きんでん_弘電社を完全子会社へ_三菱電機が全株売却_-_電気新聞ウェブサイト_15c6a7dd",
+      "pub_date": "",
+      "topics": [
+        "news"
+      ],
+      "fetched_at": "2026-05-26T14:47:02+09:00",
+      "source_url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE40a0xvRWx5SXRJcFVRaHUwN1JzbFY0NktuM2hKS0pDc3dNUUg3ck4wV1liTDkwcC02eUwxX0lIa3VJc0VWaFpMS19UOFdIUUtHMW5yUWp0aw?oc=5"
+    },
+    {
+      "path": "tickers/6503/raw/news/2026-05-25/日本経済新聞_三菱電機_退職給付信託の返還3000億円_戦略投資に充当_-_日本経済新聞_26be983a.md",
+      "doc_type": "news",
+      "title": "日本経済新聞_三菱電機_退職給付信託の返還3000億円_戦略投資に充当_-_日本経済新聞_26be983a",
+      "pub_date": "",
+      "topics": [
+        "news"
+      ],
+      "fetched_at": "2026-05-26T14:47:02+09:00",
+      "source_url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5nTHFFMXZUNkhmeDVpSG9MdmhvazNJSmtoRlBWNy1jS1I5dTQ3MXRINWQyRGtYaUx5QUpLR0pPNHhMTHV2VlNnNl91a1Vld0p5UDNFNFdLS2thTVhXb1RoVzctU2RuYVJ4MHZlcw?oc=5"
+    },
+    {
+      "path": "tickers/6503/raw/news/2026-05-25/ｄメニューニュース_きんでん_1944_三菱電機_6503_傘下の弘電社_1948_を子会社化_-_ｄメニューニュース_110829b0.md",
+      "doc_type": "news",
+      "title": "ｄメニューニュース_きんでん_1944_三菱電機_6503_傘下の弘電社_1948_を子会社化_-_ｄメニューニュース_110829b0",
+      "pub_date": "",
+      "topics": [
+        "news"
+      ],
+      "fetched_at": "2026-05-26T14:47:02+09:00",
+      "source_url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOTl9QRGJ4NkVOYlE4UXFmZU5VNnRzcjVWcVdLVGNBZXphOTlYN19jdThQYnBtZWFTV25jN0gxLVREMkxxUEI2dzdPd2JHazVwRE54a2dTeVgxN2VQZWxmRkNqYnZJNFpQa1I0dVM1RlozY2dnbVpDVnBfc2lDZVhoem930gGHAUFVX3lxTFBJTXVhYVlpZ2hQSkxWeDl4VEpDc1FZak0teWVPLXF1U1VaYnh2dnNrZ3U2ZG1lZENiQWxsbGpXc010NDRkeG91cjRhSkZFdFVHeENWMDBlTzF5djFyT2ctUG1jTFNzd0lkU3hwVGJaODhsdlloNmtJNklyZ05SU2h1eUJXQVRpYw?oc=5"
+    },
+    {
+      "path": "tickers/6503/raw/news/2026-05-25/月刊_事業構想_オンライン_三菱ケミカル_三菱電機など9社_自動車向け再生プラスチックの集約拠点で実現可能性調査開始_-_月刊_事業構想_オンライン_2647ed7d.md",
+      "doc_type": "news",
+      "title": "月刊_事業構想_オンライン_三菱ケミカル_三菱電機など9社_自動車向け再生プラスチックの集約拠点で実現可能性調査開始_-_月刊_事業構想_オンライン_2647ed7d",
+      "pub_date": "",
+      "topics": [
+        "news"
+      ],
+      "fetched_at": "2026-05-26T14:47:02+09:00",
+      "source_url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxONGVPdzN5MEVuT0FlTUJGTXZLRlI5cUpUUkpxM280dFBhdjkxVlQyRm5BaHo5VU9BMklPZGw5T21IUHA2d204cEtyY2labjBVTHJkMU50TEdKbVFtMy1pM05JdkhLZjhZb01VbjF4WjhLcjRhS0Y5TWNUemx3b2NqYXlndmo1dw?oc=5"
+    },
+    {
+      "path": "tickers/6503/raw/news/2026-05-25/Yahoo_ファイナンス_アナリスト評価_三菱電機_レーティング強気を継続_目標株価7_700円に引上げ_米系大手証券_アイフィス株予報_-_Ya_381ab255.md",
+      "doc_type": "news",
+      "title": "Yahoo_ファイナンス_アナリスト評価_三菱電機_レーティング強気を継続_目標株価7_700円に引上げ_米系大手証券_アイフィス株予報_-_Ya_381ab255",
+      "pub_date": "",
+      "topics": [
+        "news"
+      ],
+      "fetched_at": "2026-05-26T14:47:02+09:00",
+      "source_url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQS3RzNTZTdkFuUDVPWTlWaUxoWGpqMDdFVTRJZzRINkRScmJ5QWdUbFZhSjZma0FwYU9JRHQ1SkstUklJUFJidzJCOUd5ZGVVWGt6clNVV05LaUtZd0hJdjNZbkVaWU1kUUxxNzVkRWg2R2xYVjNmeUZkcng4T3FhUlYzUmZCdmM?oc=5"
+    },
+    {
+      "path": "tickers/6503/raw/news/2026-05-25/日本経済新聞_三菱電機_6503_退職給付信託返還益_特別利益_の計上に関するお知らせ_2026年5月25日_適時開示_日経会社情報D_ba8d7380.md",
+      "doc_type": "news",
+      "title": "日本経済新聞_三菱電機_6503_退職給付信託返還益_特別利益_の計上に関するお知らせ_2026年5月25日_適時開示_日経会社情報D_ba8d7380",
+      "pub_date": "",
+      "topics": [
+        "news"
+      ],
+      "fetched_at": "2026-05-26T14:47:02+09:00",
+      "source_url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE0yYkFKMTNMUnNMRkE1LUVIRGtqY1d5aWdJU1lnS0hpZEhNd2N5X1VhT3dZeWxKeDFZQUZvOUJpcEZlOFV0dzFMVkpxbUpXamMwN2w5OGJPZ3BRVVhfVnVBUFMyY05xTnZpQlE?oc=5"
+    },
+    {
+      "path": "tickers/6503/raw/news/2026-05-25/Yahoo_ファイナンス_きんでん_弘電社を買収_総額850億円_三菱電機から_差替_時事通信_-_Yahoo_ファイナンス_59bbceba.md",
+      "doc_type": "news",
+      "title": "Yahoo_ファイナンス_きんでん_弘電社を買収_総額850億円_三菱電機から_差替_時事通信_-_Yahoo_ファイナンス_59bbceba",
+      "pub_date": "",
+      "topics": [
+        "news"
+      ],
+      "fetched_at": "2026-05-26T14:47:02+09:00",
+      "source_url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNaWtOQVJ3cFpyTVZiVE5EZmNoNkh5QXR6Nkk1R29YTlR2Ukx6LTJYTlpvaFBMSjFBdUVfZlNNd1dkeHp2blZkcnpuZEoxcnZCOU1vMEg4XzNDY09aR012XzNSNHVPSXpxdWNXQkRnSUp2eWVDRFBFWlhKbGk1YmExX094dUFkbW8?oc=5"
+    },
+    {
+      "path": "tickers/6503/raw/news/2026-05-25/CodeZine_6月9日オンライン開催_総務省やMIXI_三菱電機の知見を一挙公開_-_CodeZine_c635e3fe.md",
+      "doc_type": "news",
+      "title": "CodeZine_6月9日オンライン開催_総務省やMIXI_三菱電機の知見を一挙公開_-_CodeZine_c635e3fe",
+      "pub_date": "",
+      "topics": [
+        "news"
+      ],
+      "fetched_at": "2026-05-26T14:47:02+09:00",
+      "source_url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9BNXpQbGNxRElSNWgtTkdzQ1o5VWF1aDJrM2luRkhRYldIZE5ZX09xSFVGVG4wMmlRbEtyRi02WTllenJWT2ZPUGNQQ3Judw?oc=5"
+    },
+    {
+      "path": "tickers/6503/raw/news/2026-05-25/建設通信新聞Digital_監視カメラ映像クラウドに保存_三菱電機ビル新サービス_-_建設通信新聞Digital_68523f25.md",
+      "doc_type": "news",
+      "title": "建設通信新聞Digital_監視カメラ映像クラウドに保存_三菱電機ビル新サービス_-_建設通信新聞Digital_68523f25",
+      "pub_date": "",
+      "topics": [
+        "news"
+      ],
+      "fetched_at": "2026-05-26T14:47:02+09:00",
+      "source_url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBXNXo0cnVoTWgtNEgtWTVZNzVlZUdfREVIeDN2YTBvX0txU3htdWc2MEN5RG9PUFFnRTZEWUo2ZDJ1a1VmX0EySU1raXVNSG5DUG1BeHlJUXU?oc=5"
+    },
+    {
+      "path": "tickers/6503/raw/news/2026-05-22/PR_TIMES_三菱電機のエンジニアが世界最大規模のAIコンペ_Kaggle_で_Kaggle_Competitions_Master__6bad9f64.md",
+      "doc_type": "news",
+      "title": "PR_TIMES_三菱電機のエンジニアが世界最大規模のAIコンペ_Kaggle_で_Kaggle_Competitions_Master__6bad9f64",
+      "pub_date": "",
+      "topics": [
+        "news"
+      ],
+      "fetched_at": "2026-05-26T14:47:02+09:00",
+      "source_url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBKakNsRGRFcElrU195TGtIVFZPMlZlS1YwRDktUkZ2YXoxbExKSGRzZi1pVW1aS3ZHQmV3SEVlYnBYdzRKM0hua2FPV1d2VnItNG1OVUVNWkpqSW1uNFlhdmExTm9PZUhBWkE?oc=5"
+    },
+    {
+      "path": "tickers/6503/raw/news/2026-05-22/Yahoo_ファイナンス_アナリスト評価_三菱電機_レーティング中立を据置き_目標株価6_400円に引上げ_日系大手証券_アイフィス株予報_-_Y_d369160e.md",
+      "doc_type": "news",
+      "title": "Yahoo_ファイナンス_アナリスト評価_三菱電機_レーティング中立を据置き_目標株価6_400円に引上げ_日系大手証券_アイフィス株予報_-_Y_d369160e",
+      "pub_date": "",
+      "topics": [
+        "news"
+      ],
+      "fetched_at": "2026-05-26T14:47:02+09:00",
+      "source_url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPaVh5T0NCWFFyZDNWRVJRVGJHWlNFVnY5OUVWLWkxTWZLejg1RmJkeHBKMkkxaml6dU1VdHhtMDZFS3RnVjE0MVZsOHBZVjNTQTJ6Zm9KWlJPUjBEQ3lhQXBZNlE4RnZZSXJLRG9iMWI1NkZKdmx3eEtfTk5uSVZESWI3dTJiX1E?oc=5"
+    },
+    {
+      "path": "tickers/6503/raw/news/2026-05-22/PR_TIMES_絵画展_口と足で表現する世界の芸術家たち_を広島県で開催_6_12_6_14_-_PR_TIMES_22690353.md",
+      "doc_type": "news",
+      "title": "PR_TIMES_絵画展_口と足で表現する世界の芸術家たち_を広島県で開催_6_12_6_14_-_PR_TIMES_22690353",
+      "pub_date": "",
+      "topics": [
+        "news"
+      ],
+      "fetched_at": "2026-05-26T14:47:02+09:00",
+      "source_url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE53QUprVmwxSzVxYXBMN3U2NHF3SHNtSlE3MkNLWEtZdkhmNDFGNmxGQ3F4azV3OTRqX3lpbHVzME52NGhtZlBaS1AxS1gxcEttT1d3OVM0SnNBbWpJVlZXSTc0S2I1X3ZvWlE?oc=5"
+    },
+    {
+      "path": "tickers/6503/raw/news/2026-05-22/s-pulse_co_jp_三菱電機株式会社静岡製作所_第38回みつびしサンサンフェスタ開催のお知らせ_-_s-pulse_co_jp_0b8c4fc5.md",
+      "doc_type": "news",
+      "title": "s-pulse_co_jp_三菱電機株式会社静岡製作所_第38回みつびしサンサンフェスタ開催のお知らせ_-_s-pulse_co_jp_0b8c4fc5",
+      "pub_date": "",
+      "topics": [
+        "news"
+      ],
+      "fetched_at": "2026-05-26T14:47:02+09:00",
+      "source_url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFA0TFBtNjZDMGwtdnU0OFpPTGpMV3MxWUhlUklzVUNjTVVNcUdrdXRkQ2szRElEeG14X1ZyUUhfQ3U1ZnhQaVpwM0E5dzZ4U0lmR180b1VB?oc=5"
+    },
+    {
+      "path": "tickers/6503/raw/news/2026-05-22/PR_TIMES_自動車等向け高品質再生プラスチックの安定供給に向け_関東圏における再生プラスチック集約拠点_の実装を目指すフィージビリテ_401f83f4.md",
+      "doc_type": "news",
+      "title": "PR_TIMES_自動車等向け高品質再生プラスチックの安定供給に向け_関東圏における再生プラスチック集約拠点_の実装を目指すフィージビリテ_401f83f4",
+      "pub_date": "",
+      "topics": [
+        "news"
+      ],
+      "fetched_at": "2026-05-26T14:47:02+09:00",
+      "source_url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE45ZWtsZ3BWbzhOb3JzajlOYTFSLUdlMzkzOGZUMjhmUGcxSUdYeHN3M1hkeFQ1Z1Npc19WR2hJU3FMRE1sQ1B0bldLc1lpV0lta2xwZWhoX1dGbWREOW84NVhtVlFJU0tzNlE?oc=5"
+    },
+    {
+      "path": "tickers/6503/raw/news/2026-05-22/レスポンス_Response_jp_三菱電機_人事情報_2026年6月開催予定定時株主総会日付_-_レスポンス_Response_jp_d5103c5d.md",
+      "doc_type": "news",
+      "title": "レスポンス_Response_jp_三菱電機_人事情報_2026年6月開催予定定時株主総会日付_-_レスポンス_Response_jp_d5103c5d",
+      "pub_date": "",
+      "topics": [
+        "news"
+      ],
+      "fetched_at": "2026-05-26T14:47:02+09:00",
+      "source_url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBCdWFZRnpTX3c3VDhDWU1neHVQUFRDUUhaMVlVT05OZFhCZGh5WWloeGJSc0NVWDQtX1owS3V3Zk5iM3dKZE9iSTZFeFhCLURqeWtGZWtLZFFQNjNiMHNR?oc=5"
+    },
+    {
+      "path": "tickers/6503/raw/filings/.gitkeep",
+      "doc_type": "filings",
+      "title": ".gitkeep",
+      "pub_date": "",
+      "topics": [
+        "filings"
+      ],
+      "fetched_at": "",
+      "source_url": ""
+    },
+    {
+      "path": "tickers/6503/raw/filings/tdnet/2025-07-03_1166313.json",
+      "doc_type": "filings",
+      "title": "2025-07-03_1166313",
+      "pub_date": "2025-07-03",
+      "topics": [
+        "filings"
+      ],
+      "fetched_at": "2026-05-26T14:50:35+09:00",
+      "source_url": "https://webapi.yanoshin.jp/rd.php?https://www.release.tdnet.info/inbs/140120250703507685.pdf"
+    },
+    {
+      "path": "tickers/6503/raw/filings/tdnet/2025-05-28_1157448.json",
+      "doc_type": "filings",
+      "title": "2025-05-28_1157448",
+      "pub_date": "2025-05-28",
+      "topics": [
+        "filings"
+      ],
+      "fetched_at": "2026-05-26T14:50:35+09:00",
+      "source_url": "https://webapi.yanoshin.jp/rd.php?https://www.release.tdnet.info/inbs/140120250527568061.pdf"
+    },
+    {
+      "path": "tickers/6503/raw/filings/tdnet/2025-09-09_1190861.json",
+      "doc_type": "filings",
+      "title": "2025-09-09_1190861",
+      "pub_date": "2025-09-09",
+      "topics": [
+        "filings"
+      ],
+      "fetched_at": "2026-05-26T14:50:34+09:00",
+      "source_url": "https://webapi.yanoshin.jp/rd.php?https://www.release.tdnet.info/inbs/140120250909555053.pdf"
+    },
+    {
+      "path": "tickers/6503/raw/filings/tdnet/2025-10-03_1194556.json",
+      "doc_type": "filings",
+      "title": "2025-10-03_1194556",
+      "pub_date": "2025-10-03",
+      "topics": [
+        "filings"
+      ],
+      "fetched_at": "2026-05-26T14:50:34+09:00",
+      "source_url": "https://webapi.yanoshin.jp/rd.php?https://www.release.tdnet.info/inbs/140120251003568160.pdf"
+    },
+    {
+      "path": "tickers/6503/raw/filings/tdnet/2025-09-09_1190860.json",
+      "doc_type": "filings",
+      "title": "2025-09-09_1190860",
+      "pub_date": "2025-09-09",
+      "topics": [
+        "filings"
+      ],
+      "fetched_at": "2026-05-26T14:50:34+09:00",
+      "source_url": "https://webapi.yanoshin.jp/rd.php?https://www.release.tdnet.info/inbs/140120250908554836.pdf"
+    },
+    {
+      "path": "tickers/6503/raw/filings/tdnet/2025-05-28_1157449.json",
+      "doc_type": "filings",
+      "title": "2025-05-28_1157449",
+      "pub_date": "2025-05-28",
+      "topics": [
+        "filings"
+      ],
+      "fetched_at": "2026-05-26T14:50:35+09:00",
+      "source_url": "https://webapi.yanoshin.jp/rd.php?https://www.release.tdnet.info/inbs/140120250527568063.pdf"
+    },
+    {
+      "path": "tickers/6503/raw/filings/tdnet/2026-03-30_1235401.json",
+      "doc_type": "filings",
+      "title": "2026-03-30_1235401",
+      "pub_date": "2026-03-30",
+      "topics": [
+        "filings"
+      ],
+      "fetched_at": "2026-05-26T14:50:32+09:00",
+      "source_url": "https://webapi.yanoshin.jp/rd.php?https://www.release.tdnet.info/inbs/140120260330592619.pdf"
+    },
+    {
+      "path": "tickers/6503/raw/filings/tdnet/2026-04-28_1243018.json",
+      "doc_type": "filings",
+      "title": "2026-04-28_1243018",
+      "pub_date": "2026-04-28",
+      "topics": [
+        "filings"
+      ],
+      "fetched_at": "2026-05-26T14:50:32+09:00",
+      "source_url": "https://webapi.yanoshin.jp/rd.php?https://www.release.tdnet.info/inbs/140120260427512041.pdf"
+    },
+    {
+      "path": "tickers/6503/raw/filings/tdnet/2026-03-26_1234770.json",
+      "doc_type": "filings",
+      "title": "2026-03-26_1234770",
+      "pub_date": "2026-03-26",
+      "topics": [
+        "filings"
+      ],
+      "fetched_at": "2026-05-26T14:50:32+09:00",
+      "source_url": "https://webapi.yanoshin.jp/rd.php?https://www.release.tdnet.info/inbs/140120260326590516.pdf"
+    },
+    {
+      "path": "tickers/6503/raw/filings/tdnet/2026-02-19_1227522.json",
+      "doc_type": "filings",
+      "title": "2026-02-19_1227522",
+      "pub_date": "2026-02-19",
+      "topics": [
+        "filings"
+      ],
+      "fetched_at": "2026-05-26T14:50:33+09:00",
+      "source_url": "https://webapi.yanoshin.jp/rd.php?https://www.release.tdnet.info/inbs/140120260219565310.pdf"
+    },
+    {
+      "path": "tickers/6503/raw/filings/tdnet/2025-08-07_1180223.json",
+      "doc_type": "filings",
+      "title": "2025-08-07_1180223",
+      "pub_date": "2025-08-07",
+      "topics": [
+        "filings"
+      ],
+      "fetched_at": "2026-05-26T14:50:34+09:00",
+      "source_url": "https://webapi.yanoshin.jp/rd.php?https://www.release.tdnet.info/inbs/140120250806532128.pdf"
+    },
+    {
+      "path": "tickers/6503/raw/filings/tdnet/2026-04-28_1243019.json",
+      "doc_type": "filings",
+      "title": "2026-04-28_1243019",
+      "pub_date": "2026-04-28",
+      "topics": [
+        "filings"
+      ],
+      "fetched_at": "2026-05-26T14:50:32+09:00",
+      "source_url": "https://webapi.yanoshin.jp/rd.php?https://www.release.tdnet.info/inbs/140120260428513271.pdf"
+    },
+    {
+      "path": "tickers/6503/raw/filings/tdnet/2026-05-25_1255315.json",
+      "doc_type": "filings",
+      "title": "2026-05-25_1255315",
+      "pub_date": "2026-05-25",
+      "topics": [
+        "filings"
+      ],
+      "fetched_at": "2026-05-26T14:50:32+09:00",
+      "source_url": "https://webapi.yanoshin.jp/rd.php?https://www.release.tdnet.info/inbs/140120260522545728.pdf"
+    },
+    {
+      "path": "tickers/6503/raw/filings/tdnet/2025-09-03_1190229.json",
+      "doc_type": "filings",
+      "title": "2025-09-03_1190229",
+      "pub_date": "2025-09-03",
+      "topics": [
+        "filings"
+      ],
+      "fetched_at": "2026-05-26T14:50:34+09:00",
+      "source_url": "https://webapi.yanoshin.jp/rd.php?https://www.release.tdnet.info/inbs/140120250903552776.pdf"
+    },
+    {
+      "path": "tickers/6503/raw/filings/tdnet/2026-05-25_1255455.json",
+      "doc_type": "filings",
+      "title": "2026-05-25_1255455",
+      "pub_date": "2026-05-25",
+      "topics": [
+        "filings"
+      ],
+      "fetched_at": "2026-05-26T14:50:31+09:00",
+      "source_url": "https://webapi.yanoshin.jp/rd.php?https://www.release.tdnet.info/inbs/140120260522545727.pdf"
+    },
+    {
+      "path": "tickers/6503/raw/filings/tdnet/2025-10-31_1199513.json",
+      "doc_type": "filings",
+      "title": "2025-10-31_1199513",
+      "pub_date": "2025-10-31",
+      "topics": [
+        "filings"
+      ],
+      "fetched_at": "2026-05-26T14:50:33+09:00",
+      "source_url": "https://webapi.yanoshin.jp/rd.php?https://www.release.tdnet.info/inbs/140120251031584879.pdf"
+    },
+    {
+      "path": "tickers/6503/raw/filings/tdnet/2026-01-29_1217864.json",
+      "doc_type": "filings",
+      "title": "2026-01-29_1217864",
+      "pub_date": "2026-01-29",
+      "topics": [
+        "filings"
+      ],
+      "fetched_at": "2026-05-26T14:50:33+09:00",
+      "source_url": "https://webapi.yanoshin.jp/rd.php?https://www.release.tdnet.info/inbs/140120260128540282.pdf"
+    },
+    {
+      "path": "tickers/6503/raw/filings/tdnet/2026-02-03_1219513.json",
+      "doc_type": "filings",
+      "title": "2026-02-03_1219513",
+      "pub_date": "2026-02-03",
+      "topics": [
+        "filings"
+      ],
+      "fetched_at": "2026-05-26T14:50:33+09:00",
+      "source_url": "https://webapi.yanoshin.jp/rd.php?https://www.release.tdnet.info/inbs/140120260202544714.pdf"
+    },
+    {
+      "path": "tickers/6503/raw/filings/tdnet/2026-05-25_1255398.json",
+      "doc_type": "filings",
+      "title": "2026-05-25_1255398",
+      "pub_date": "2026-05-25",
+      "topics": [
+        "filings"
+      ],
+      "fetched_at": "2026-05-26T14:50:31+09:00",
+      "source_url": "https://webapi.yanoshin.jp/rd.php?https://www.release.tdnet.info/inbs/140120260522545737.pdf"
+    },
+    {
+      "path": "tickers/6503/raw/filings/tdnet/2026-05-13_1248162.json",
+      "doc_type": "filings",
+      "title": "2026-05-13_1248162",
+      "pub_date": "2026-05-13",
+      "topics": [
+        "filings"
+      ],
+      "fetched_at": "2026-05-26T14:50:32+09:00",
+      "source_url": "https://webapi.yanoshin.jp/rd.php?https://www.release.tdnet.info/inbs/140120260511523042.pdf"
+    },
+    {
+      "path": "tickers/6503/raw/filings/tdnet/2025-07-31_1182548.json",
+      "doc_type": "filings",
+      "title": "2025-07-31_1182548",
+      "pub_date": "2025-07-31",
+      "topics": [
+        "filings"
+      ],
+      "fetched_at": "2026-05-26T14:50:34+09:00",
+      "source_url": "https://webapi.yanoshin.jp/rd.php?https://www.release.tdnet.info/inbs/140120250730524311.pdf"
+    },
+    {
+      "path": "tickers/6503/raw/filings/tdnet/2025-08-05_1181039.json",
+      "doc_type": "filings",
+      "title": "2025-08-05_1181039",
+      "pub_date": "2025-08-05",
+      "topics": [
+        "filings"
+      ],
+      "fetched_at": "2026-05-26T14:50:34+09:00",
+      "source_url": "https://webapi.yanoshin.jp/rd.php?https://www.release.tdnet.info/inbs/140120250805530410.pdf"
+    },
+    {
+      "path": "tickers/6503/raw/filings/tdnet/2025-07-31_1182549.json",
+      "doc_type": "filings",
+      "title": "2025-07-31_1182549",
+      "pub_date": "2025-07-31",
+      "topics": [
+        "filings"
+      ],
+      "fetched_at": "2026-05-26T14:50:34+09:00",
+      "source_url": "https://webapi.yanoshin.jp/rd.php?https://www.release.tdnet.info/inbs/140120250731525701.pdf"
+    },
+    {
+      "path": "tickers/6503/raw/filings/tdnet/2026-04-24_1242354.json",
+      "doc_type": "filings",
+      "title": "2026-04-24_1242354",
+      "pub_date": "2026-04-24",
+      "topics": [
+        "filings"
+      ],
+      "fetched_at": "2026-05-26T14:50:32+09:00",
+      "source_url": "https://webapi.yanoshin.jp/rd.php?https://www.release.tdnet.info/inbs/140120260424510662.pdf"
+    },
+    {
+      "path": "tickers/6503/raw/filings/tdnet/2026-05-25_1255399.json",
+      "doc_type": "filings",
+      "title": "2026-05-25_1255399",
+      "pub_date": "2026-05-25",
+      "topics": [
+        "filings"
+      ],
+      "fetched_at": "2026-05-26T14:50:32+09:00",
+      "source_url": "https://webapi.yanoshin.jp/rd.php?https://www.release.tdnet.info/inbs/140120260522545739.pdf"
+    },
+    {
+      "path": "tickers/6503/raw/filings/tdnet/2025-11-04_1200253.json",
+      "doc_type": "filings",
+      "title": "2025-11-04_1200253",
+      "pub_date": "2025-11-04",
+      "topics": [
+        "filings"
+      ],
+      "fetched_at": "2026-05-26T14:50:33+09:00",
+      "source_url": "https://webapi.yanoshin.jp/rd.php?https://www.release.tdnet.info/inbs/140120251104586681.pdf"
+    },
+    {
+      "path": "tickers/6503/raw/filings/tdnet/2025-10-31_1199512.json",
+      "doc_type": "filings",
+      "title": "2025-10-31_1199512",
+      "pub_date": "2025-10-31",
+      "topics": [
+        "filings"
+      ],
+      "fetched_at": "2026-05-26T14:50:33+09:00",
+      "source_url": "https://webapi.yanoshin.jp/rd.php?https://www.release.tdnet.info/inbs/140120251024578598.pdf"
+    },
+    {
+      "path": "tickers/6503/raw/filings/tdnet/2026-03-27_1235017.json",
+      "doc_type": "filings",
+      "title": "2026-03-27_1235017",
+      "pub_date": "2026-03-27",
+      "topics": [
+        "filings"
+      ],
+      "fetched_at": "2026-05-26T14:50:32+09:00",
+      "source_url": "https://webapi.yanoshin.jp/rd.php?https://www.release.tdnet.info/inbs/140120260327591603.pdf"
+    },
+    {
+      "path": "tickers/6503/raw/filings/tdnet/2025-05-28_1157450.json",
+      "doc_type": "filings",
+      "title": "2025-05-28_1157450",
+      "pub_date": "2025-05-28",
+      "topics": [
+        "filings"
+      ],
+      "fetched_at": "2026-05-26T14:50:35+09:00",
+      "source_url": "https://webapi.yanoshin.jp/rd.php?https://www.release.tdnet.info/inbs/140120250527568067.pdf"
+    },
+    {
+      "path": "tickers/6503/raw/filings/tdnet/2025-05-28_1157446.json",
+      "doc_type": "filings",
+      "title": "2025-05-28_1157446",
+      "pub_date": "2025-05-28",
+      "topics": [
+        "filings"
+      ],
+      "fetched_at": "2026-05-26T14:50:35+09:00",
+      "source_url": "https://webapi.yanoshin.jp/rd.php?https://www.release.tdnet.info/inbs/140120250527567985.pdf"
+    },
+    {
+      "path": "tickers/6503/raw/filings/tdnet/2026-02-03_1219515.json",
+      "doc_type": "filings",
+      "title": "2026-02-03_1219515",
+      "pub_date": "2026-02-03",
+      "topics": [
+        "filings"
+      ],
+      "fetched_at": "2026-05-26T14:50:33+09:00",
+      "source_url": "https://webapi.yanoshin.jp/rd.php?https://www.release.tdnet.info/inbs/140120260203545851.pdf"
+    },
+    {
+      "path": "tickers/6503/raw/filings/tdnet/2025-11-04_1200254.json",
+      "doc_type": "filings",
+      "title": "2025-11-04_1200254",
+      "pub_date": "2025-11-04",
+      "topics": [
+        "filings"
+      ],
+      "fetched_at": "2026-05-26T14:50:33+09:00",
+      "source_url": "https://webapi.yanoshin.jp/rd.php?https://www.release.tdnet.info/inbs/140120251104586701.pdf"
+    },
+    {
+      "path": "tickers/6503/raw/filings/tdnet/2025-06-04_1160125.json",
+      "doc_type": "filings",
+      "title": "2025-06-04_1160125",
+      "pub_date": "2025-06-04",
+      "topics": [
+        "filings"
+      ],
+      "fetched_at": "2026-05-26T14:50:35+09:00",
+      "source_url": "https://webapi.yanoshin.jp/rd.php?https://www.release.tdnet.info/inbs/140120250604581296.pdf"
+    },
+    {
+      "path": "tickers/6503/raw/filings/tdnet/2026-02-03_1219514.json",
+      "doc_type": "filings",
+      "title": "2026-02-03_1219514",
+      "pub_date": "2026-02-03",
+      "topics": [
+        "filings"
+      ],
+      "fetched_at": "2026-05-26T14:50:33+09:00",
+      "source_url": "https://webapi.yanoshin.jp/rd.php?https://www.release.tdnet.info/inbs/140120260203545820.pdf"
+    },
+    {
+      "path": "tickers/6503/raw/filings/tdnet/2025-10-31_1199514.json",
+      "doc_type": "filings",
+      "title": "2025-10-31_1199514",
+      "pub_date": "2025-10-31",
+      "topics": [
+        "filings"
+      ],
+      "fetched_at": "2026-05-26T14:50:34+09:00",
+      "source_url": "https://webapi.yanoshin.jp/rd.php?https://www.release.tdnet.info/inbs/140120251031584948.pdf"
+    },
+    {
+      "path": "tickers/6503/raw/filings/tdnet/2026-03-18_1232975.json",
+      "doc_type": "filings",
+      "title": "2026-03-18_1232975",
+      "pub_date": "2026-03-18",
+      "topics": [
+        "filings"
+      ],
+      "fetched_at": "2026-05-26T14:50:32+09:00",
+      "source_url": "https://webapi.yanoshin.jp/rd.php?https://www.release.tdnet.info/inbs/140120260318584014.pdf"
+    },
+    {
+      "path": "tickers/6503/raw/filings/tdnet/2025-05-28_1157447.json",
+      "doc_type": "filings",
+      "title": "2025-05-28_1157447",
+      "pub_date": "2025-05-28",
+      "topics": [
+        "filings"
+      ],
+      "fetched_at": "2026-05-26T14:50:35+09:00",
+      "source_url": "https://webapi.yanoshin.jp/rd.php?https://www.release.tdnet.info/inbs/140120250527568039.pdf"
+    },
+    {
+      "path": "tickers/6503/raw/filings/tdnet/2025-09-08_1190770.json",
+      "doc_type": "filings",
+      "title": "2025-09-08_1190770",
+      "pub_date": "2025-09-08",
+      "topics": [
+        "filings"
+      ],
+      "fetched_at": "2026-05-26T14:50:34+09:00",
+      "source_url": "https://webapi.yanoshin.jp/rd.php?https://www.release.tdnet.info/inbs/140120250908554576.pdf"
+    },
+    {
+      "path": "tickers/6503/raw/press_releases/.gitkeep",
+      "doc_type": "press_releases",
+      "title": ".gitkeep",
+      "pub_date": "",
+      "topics": [
+        "press_releases"
+      ],
+      "fetched_at": "",
+      "source_url": ""
+    }
+  ],
+  "topics": {
+    "transcripts": [
+      "tickers/6503/raw/transcripts/.gitkeep"
+    ],
+    "ir": [
+      "tickers/6503/raw/ir/.gitkeep"
+    ],
+    "news": [
+      "tickers/6503/raw/news/.gitkeep",
+      "tickers/6503/raw/news/2026-05-20/日本経済新聞_ローム_東芝_三菱電機_車載パワー半導体特許に補完性_統合は妥当_-_日経モビリティ_-_日本経済新聞_76036fdb.md",
+      "tickers/6503/raw/news/2026-05-20/Yahoo_ニュース_三菱電機の最終利益へのこだわりと_守るべき_企業哲学_3番手の生き残り戦略と事業再編を元機関投資家が解説_LIMO_-__89456bb0.md",
+      "tickers/6503/raw/news/2026-05-20/日本経済新聞_高卒採用の伸び鈍化_過熱感一服_三菱電機は3割減_-_日本経済新聞_b55e2c54.md",
+      "tickers/6503/raw/news/2026-05-21/mitsubishielectric_co_jp_オルタナティブな火星生命_-_mitsubishielectric_co_jp_1eef8a13.md",
+      "tickers/6503/raw/news/2026-05-21/36Kr_Japan_三菱電機が連続出資ーー中国の産業用ヒューマノイド_Lumos_Robotics_累計約230億円調達_-_36Kr_Ja_23581f9f.md",
+      "tickers/6503/raw/news/2026-05-21/EE_Times_Japan_電力損失19_削減した産業用IGBTモジュール10種_三菱電機_産業用機器向けインバーターに最適_-_EE_Times__b15f6713.md",
+      "tickers/6503/raw/news/2026-05-21/日本経済新聞_白物家電で日立追わず_三菱電機_霧ケ峰_でつなぐ接点_-_日本経済新聞_751b2c8e.md",
+      "tickers/6503/raw/news/2026-05-21/mitsubishielectric_co_jp_CDPサプライヤー_エンゲージメント評価で最高評価を獲得_-_mitsubishielectric_co_jp_ca78f910.md",
+      "tickers/6503/raw/news/2026-05-21/Yahoo_ファイナンス_三菱電機_SBIが目標株価引き上げ_決算を踏まえSBI業績予想を修正_DZH_個別株情報_時事通信_-_Yahoo_ファ_f37079d6.md",
+      "tickers/6503/raw/news/2026-05-26/マイナビニュース_三菱電機と千葉工大が国産フィジカルAIで共同開発_共創センター設立し事業化へ_-_マイナビニュース_5cb2756d.md",
+      "tickers/6503/raw/news/2026-05-26/Yahoo_ファイナンス_三菱電機_株_6503_今の株価の理由は_値動きの背景をAIが解説_-_Yahoo_ファイナンス_8745306f.md",
+      "tickers/6503/raw/news/2026-05-26/LOGISTICS_TODAY_三菱電機と千葉工大_国産フィジカルAIで提携_-_LOGISTICS_TODAY_20526ae0.md",
+      "tickers/6503/raw/news/2026-05-26/日本経済新聞_三菱電機_令和8年度_全国発明表彰_発明賞_を受賞_-_日本経済新聞_2363ea16.md",
+      "tickers/6503/raw/news/2026-05-26/千葉日報オンライン_三菱電機と千葉工業大学が国産フィジカルAIの研究開発に関する基本協定を締結_-_千葉日報オンライン_43e3b761.md",
+      "tickers/6503/raw/news/2026-04-28/mitsubishielectric_co_jp_2026年3月期_連結決算_-_mitsubishielectric_co_jp_8f54c1e0.md",
+      "tickers/6503/raw/news/2026-04-27/mitsubishielectric_co_jp_三菱電機がプロゴルファーの中野麟太朗選手と所属契約を締結_-_mitsubishielectric_co_jp_25a806ae.md",
+      "tickers/6503/raw/news/2026-05-23/Koubo_三菱電機エンジニアがKaggleで最高位取得_世界トップ1_3_の称号獲得_-_Koubo_9fc408c9.md",
+      "tickers/6503/raw/news/2026-05-25/電気新聞ウェブサイト_きんでん_弘電社を完全子会社へ_三菱電機が全株売却_-_電気新聞ウェブサイト_15c6a7dd.md",
+      "tickers/6503/raw/news/2026-05-25/日本経済新聞_三菱電機_退職給付信託の返還3000億円_戦略投資に充当_-_日本経済新聞_26be983a.md",
+      "tickers/6503/raw/news/2026-05-25/ｄメニューニュース_きんでん_1944_三菱電機_6503_傘下の弘電社_1948_を子会社化_-_ｄメニューニュース_110829b0.md",
+      "tickers/6503/raw/news/2026-05-25/月刊_事業構想_オンライン_三菱ケミカル_三菱電機など9社_自動車向け再生プラスチックの集約拠点で実現可能性調査開始_-_月刊_事業構想_オンライン_2647ed7d.md",
+      "tickers/6503/raw/news/2026-05-25/Yahoo_ファイナンス_アナリスト評価_三菱電機_レーティング強気を継続_目標株価7_700円に引上げ_米系大手証券_アイフィス株予報_-_Ya_381ab255.md",
+      "tickers/6503/raw/news/2026-05-25/日本経済新聞_三菱電機_6503_退職給付信託返還益_特別利益_の計上に関するお知らせ_2026年5月25日_適時開示_日経会社情報D_ba8d7380.md",
+      "tickers/6503/raw/news/2026-05-25/Yahoo_ファイナンス_きんでん_弘電社を買収_総額850億円_三菱電機から_差替_時事通信_-_Yahoo_ファイナンス_59bbceba.md",
+      "tickers/6503/raw/news/2026-05-25/CodeZine_6月9日オンライン開催_総務省やMIXI_三菱電機の知見を一挙公開_-_CodeZine_c635e3fe.md",
+      "tickers/6503/raw/news/2026-05-25/建設通信新聞Digital_監視カメラ映像クラウドに保存_三菱電機ビル新サービス_-_建設通信新聞Digital_68523f25.md",
+      "tickers/6503/raw/news/2026-05-22/PR_TIMES_三菱電機のエンジニアが世界最大規模のAIコンペ_Kaggle_で_Kaggle_Competitions_Master__6bad9f64.md",
+      "tickers/6503/raw/news/2026-05-22/Yahoo_ファイナンス_アナリスト評価_三菱電機_レーティング中立を据置き_目標株価6_400円に引上げ_日系大手証券_アイフィス株予報_-_Y_d369160e.md",
+      "tickers/6503/raw/news/2026-05-22/PR_TIMES_絵画展_口と足で表現する世界の芸術家たち_を広島県で開催_6_12_6_14_-_PR_TIMES_22690353.md",
+      "tickers/6503/raw/news/2026-05-22/s-pulse_co_jp_三菱電機株式会社静岡製作所_第38回みつびしサンサンフェスタ開催のお知らせ_-_s-pulse_co_jp_0b8c4fc5.md",
+      "tickers/6503/raw/news/2026-05-22/PR_TIMES_自動車等向け高品質再生プラスチックの安定供給に向け_関東圏における再生プラスチック集約拠点_の実装を目指すフィージビリテ_401f83f4.md",
+      "tickers/6503/raw/news/2026-05-22/レスポンス_Response_jp_三菱電機_人事情報_2026年6月開催予定定時株主総会日付_-_レスポンス_Response_jp_d5103c5d.md"
+    ],
+    "filings": [
+      "tickers/6503/raw/filings/.gitkeep",
+      "tickers/6503/raw/filings/tdnet/2025-07-03_1166313.json",
+      "tickers/6503/raw/filings/tdnet/2025-05-28_1157448.json",
+      "tickers/6503/raw/filings/tdnet/2025-09-09_1190861.json",
+      "tickers/6503/raw/filings/tdnet/2025-10-03_1194556.json",
+      "tickers/6503/raw/filings/tdnet/2025-09-09_1190860.json",
+      "tickers/6503/raw/filings/tdnet/2025-05-28_1157449.json",
+      "tickers/6503/raw/filings/tdnet/2026-03-30_1235401.json",
+      "tickers/6503/raw/filings/tdnet/2026-04-28_1243018.json",
+      "tickers/6503/raw/filings/tdnet/2026-03-26_1234770.json",
+      "tickers/6503/raw/filings/tdnet/2026-02-19_1227522.json",
+      "tickers/6503/raw/filings/tdnet/2025-08-07_1180223.json",
+      "tickers/6503/raw/filings/tdnet/2026-04-28_1243019.json",
+      "tickers/6503/raw/filings/tdnet/2026-05-25_1255315.json",
+      "tickers/6503/raw/filings/tdnet/2025-09-03_1190229.json",
+      "tickers/6503/raw/filings/tdnet/2026-05-25_1255455.json",
+      "tickers/6503/raw/filings/tdnet/2025-10-31_1199513.json",
+      "tickers/6503/raw/filings/tdnet/2026-01-29_1217864.json",
+      "tickers/6503/raw/filings/tdnet/2026-02-03_1219513.json",
+      "tickers/6503/raw/filings/tdnet/2026-05-25_1255398.json",
+      "tickers/6503/raw/filings/tdnet/2026-05-13_1248162.json",
+      "tickers/6503/raw/filings/tdnet/2025-07-31_1182548.json",
+      "tickers/6503/raw/filings/tdnet/2025-08-05_1181039.json",
+      "tickers/6503/raw/filings/tdnet/2025-07-31_1182549.json",
+      "tickers/6503/raw/filings/tdnet/2026-04-24_1242354.json",
+      "tickers/6503/raw/filings/tdnet/2026-05-25_1255399.json",
+      "tickers/6503/raw/filings/tdnet/2025-11-04_1200253.json",
+      "tickers/6503/raw/filings/tdnet/2025-10-31_1199512.json",
+      "tickers/6503/raw/filings/tdnet/2026-03-27_1235017.json",
+      "tickers/6503/raw/filings/tdnet/2025-05-28_1157450.json",
+      "tickers/6503/raw/filings/tdnet/2025-05-28_1157446.json",
+      "tickers/6503/raw/filings/tdnet/2026-02-03_1219515.json",
+      "tickers/6503/raw/filings/tdnet/2025-11-04_1200254.json",
+      "tickers/6503/raw/filings/tdnet/2025-06-04_1160125.json",
+      "tickers/6503/raw/filings/tdnet/2026-02-03_1219514.json",
+      "tickers/6503/raw/filings/tdnet/2025-10-31_1199514.json",
+      "tickers/6503/raw/filings/tdnet/2026-03-18_1232975.json",
+      "tickers/6503/raw/filings/tdnet/2025-05-28_1157447.json",
+      "tickers/6503/raw/filings/tdnet/2025-09-08_1190770.json"
+    ],
+    "press_releases": [
+      "tickers/6503/raw/press_releases/.gitkeep"
+    ]
+  }
+}

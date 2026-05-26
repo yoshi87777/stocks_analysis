@@ -1,0 +1,14 @@
+{
+  "fetched_at": "2026-05-26T14:46:59+09:00",
+  "fetcher": "scripts.fetchers.news",
+  "fetcher_version": "0.1.0",
+  "source_url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQbUR1V09tQWE4RWFQYmJoOWk4VjdwaFR2NzZRYXNjaUN5TTVZTVRfSk1WZUp4R3htckkzdGVZclZDMUM3UVI3djhYNVFLbURQTzkxZlpWRVh0alpuMnJkVU80aENkLU1HRGZjTVFlLUQ5NWdDQWUyNHEtMHVWcWNmcHhJM1Uxcjg?oc=5",
+  "params": {
+    "ticker": "4203",
+    "query": "\"住友ベークライト\" OR \"4203\"",
+    "max_age_days": 30
+  },
+  "sha256": "fc6c8a7a2375653f6ab5426bf7b015c6a66d5a467f14b08aba4fdc7c39c35697",
+  "bytes": 873,
+  "notes": ""
+}

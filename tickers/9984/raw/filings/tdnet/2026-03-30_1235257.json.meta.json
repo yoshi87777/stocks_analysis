@@ -1,0 +1,14 @@
+{
+  "fetched_at": "2026-05-26T14:50:46+09:00",
+  "fetcher": "scripts.fetchers.tdnet",
+  "fetcher_version": "0.1.0",
+  "source_url": "https://webapi.yanoshin.jp/rd.php?https://www.release.tdnet.info/inbs/140120260329592141.pdf",
+  "params": {
+    "ticker": "9984",
+    "id": "1235257",
+    "title": "国内ハイブリッド社債（利払繰延条項付）の発行に関するお知らせ"
+  },
+  "sha256": "e70f7499c7970d43bd3113a6c80c1d03a37d92b0a5c71c4938ea8e2da575a5fc",
+  "bytes": 388,
+  "notes": ""
+}

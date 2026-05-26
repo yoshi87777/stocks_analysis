@@ -1,0 +1,14 @@
+{
+  "fetched_at": "2026-05-26T14:50:40+09:00",
+  "fetcher": "scripts.fetchers.tdnet",
+  "fetcher_version": "0.1.0",
+  "source_url": "https://webapi.yanoshin.jp/rd.php?https://www.release.tdnet.info/inbs/140120260206550107.pdf",
+  "params": {
+    "ticker": "7203",
+    "id": "1220652",
+    "title": "代表取締役の異動に関するお知らせ"
+  },
+  "sha256": "caa4a34f416472df7b621326df80488e774f18b8e5aef9ed152d0d1cd114b048",
+  "bytes": 328,
+  "notes": ""
+}

@@ -1,0 +1,26 @@
+code: "6758"
+name: "ソニーグループ"
+exchange: TSE
+market: JP
+currency: JPY
+timezone: Asia/Tokyo
+fiscal_year_end: "03-31"
+asset_class: EQUITY
+sector: "電気機器"
+sub_sector: "ゲーム / 半導体 / 音楽映像 / 金融"
+industry: "Consumer Electronics / Entertainment / Image Sensors"
+peers:
+  - "7974"  # 任天堂
+  - "6857"  # アドバンテスト
+  - "6752"  # パナソニック
+  - "6841"  # 横河電機
+  - "6976"  # 太陽誘電
+tags: ["entertainment", "gaming", "image_sensor", "music", "financial_services", "conglomerate"]
+data_sources:
+  prices: yfinance
+  filings: edinet
+  disclosures: tdnet
+  news: google_news_rss
+price_adjustment: split_and_dividend_adjusted
+irurl: "https://www.sony.com/ja/SonyInfo/IR/"
+edinet_code: ""

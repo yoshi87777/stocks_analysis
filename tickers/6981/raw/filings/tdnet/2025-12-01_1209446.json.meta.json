@@ -1,0 +1,14 @@
+{
+  "fetched_at": "2026-05-26T14:50:38+09:00",
+  "fetcher": "scripts.fetchers.tdnet",
+  "fetcher_version": "0.1.0",
+  "source_url": "https://webapi.yanoshin.jp/rd.php?https://www.release.tdnet.info/inbs/140120251201512068.pdf",
+  "params": {
+    "ticker": "6981",
+    "id": "1209446",
+    "title": "シンガポール証券取引所における当社株式の上場廃止に関するお知らせ"
+  },
+  "sha256": "16d000d3b3ae981dabb6d796a4f74cec14761e3362beebbaefc25b0cab44393e",
+  "bytes": 373,
+  "notes": ""
+}

@@ -1,0 +1,726 @@
+{
+  "ticker": "6954",
+  "updated_at": "2026-05-26T14:54:56+09:00",
+  "entries": [
+    {
+      "path": "tickers/6954/raw/transcripts/.gitkeep",
+      "doc_type": "transcripts",
+      "title": ".gitkeep",
+      "pub_date": "",
+      "topics": [
+        "transcripts"
+      ],
+      "fetched_at": "",
+      "source_url": ""
+    },
+    {
+      "path": "tickers/6954/raw/ir/.gitkeep",
+      "doc_type": "ir",
+      "title": ".gitkeep",
+      "pub_date": "",
+      "topics": [
+        "ir"
+      ],
+      "fetched_at": "",
+      "source_url": ""
+    },
+    {
+      "path": "tickers/6954/raw/news/.gitkeep",
+      "doc_type": "news",
+      "title": ".gitkeep",
+      "pub_date": "",
+      "topics": [
+        "news"
+      ],
+      "fetched_at": "",
+      "source_url": ""
+    },
+    {
+      "path": "tickers/6954/raw/news/2026-05-16/株探_特集_今週の_上場来高値銘柄_ＪＴ_ＤＯＷＡ_ファナックなど175銘柄_-_株探_503dfe6c.md",
+      "doc_type": "news",
+      "title": "株探_特集_今週の_上場来高値銘柄_ＪＴ_ＤＯＷＡ_ファナックなど175銘柄_-_株探_503dfe6c",
+      "pub_date": "",
+      "topics": [
+        "news"
+      ],
+      "fetched_at": "2026-05-26T14:47:12+09:00",
+      "source_url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBXNW5zZENDX1ZfR3lHXzBuZ1NPRDZWNHZwQUljQXJNSExRdXpHcmtfNk93M1RVVVpRdmhVQjhTSXFXOWI1TVpCRWJvM1ByWGFxR0locWQ3dS10Wkl1cWVHWQ?oc=5"
+    },
+    {
+      "path": "tickers/6954/raw/news/2026-05-11/日経ビジネス電子版_ファナック_安川電機も挑むフィジカルAI_国産基盤で情報資源死守へ_-_日経ビジネス電子版_c2566a3d.md",
+      "doc_type": "news",
+      "title": "日経ビジネス電子版_ファナック_安川電機も挑むフィジカルAI_国産基盤で情報資源死守へ_-_日経ビジネス電子版_c2566a3d",
+      "pub_date": "",
+      "topics": [
+        "news"
+      ],
+      "fetched_at": "2026-05-26T14:47:12+09:00",
+      "source_url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBkaXMxbktYTS15V3BzN2lGQmFfMUg1UW84Z3pTb1FSRzNGQllkRHZ6Q2dMMzlCT0xXTzZTN215NFVBLXVuRzd0U2EwT18wVjRvWUx1M2JHSTNOZTQ4UWVKRHItek9wYWc?oc=5"
+    },
+    {
+      "path": "tickers/6954/raw/news/2026-05-11/株探_材料_ファナックが３日続伸_国内有力証券は目標株価８５００円に引き上げ_-_株探_d4764396.md",
+      "doc_type": "news",
+      "title": "株探_材料_ファナックが３日続伸_国内有力証券は目標株価８５００円に引き上げ_-_株探_d4764396",
+      "pub_date": "",
+      "topics": [
+        "news"
+      ],
+      "fetched_at": "2026-05-26T14:47:12+09:00",
+      "source_url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9vVmY5T1Fudy1tRDhhaFBnVkZRVjhRcnY2VU5Ra2hURWlSVllyN0J1Q29YNWRUbmtmRXBJSW16M29scEMtaFJYWWMzbHBqWmtPSG1jLW9razQxeVg3ekIwYw?oc=5"
+    },
+    {
+      "path": "tickers/6954/raw/news/2026-05-20/オートメーション新聞_ファナックとGoogle_Cloud_フィジカルAI実現に向け協業_最先端AIによるロボット制御を加速_-_オートメーシ_cd20dcf2.md",
+      "doc_type": "news",
+      "title": "オートメーション新聞_ファナックとGoogle_Cloud_フィジカルAI実現に向け協業_最先端AIによるロボット制御を加速_-_オートメーシ_cd20dcf2",
+      "pub_date": "",
+      "topics": [
+        "news"
+      ],
+      "fetched_at": "2026-05-26T14:47:12+09:00",
+      "source_url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBmRTJoVVplNVExaFp6dUxSclV3TmFpbzluNGlOeGw4b2x2eWVrZVR5ZTg4cVV6Rkt4TGFrQUkxQjVUa0JadWk0VEhCa0RRV29EaVhJQ0QwQy1sZw?oc=5"
+    },
+    {
+      "path": "tickers/6954/raw/news/2026-05-20/オートメーション新聞_ファナック_売上高が過去最高を更新_営業利益率21_純利益率19_に_-_オートメーション新聞_c4dd10c8.md",
+      "doc_type": "news",
+      "title": "オートメーション新聞_ファナック_売上高が過去最高を更新_営業利益率21_純利益率19_に_-_オートメーション新聞_c4dd10c8",
+      "pub_date": "",
+      "topics": [
+        "news"
+      ],
+      "fetched_at": "2026-05-26T14:47:12+09:00",
+      "source_url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5WMW9lNmcwZy1XS0Vpa0xkZXFlTUFwN2k1NVVWOUNTN1ItUnBuMkkydkRyczZsZk0wLWtLZnhUdVRaMW9MbnI3U0hLenQ4NVc0cmN5Nk02NFFaUQ?oc=5"
+    },
+    {
+      "path": "tickers/6954/raw/news/2026-05-21/Yahoo_ファイナンス_アナリスト予想_ファナック_27年3月期経常予想_対前週2_上昇_アイフィス株予報_-_Yahoo_ファイナンス_34714503.md",
+      "doc_type": "news",
+      "title": "Yahoo_ファイナンス_アナリスト予想_ファナック_27年3月期経常予想_対前週2_上昇_アイフィス株予報_-_Yahoo_ファイナンス_34714503",
+      "pub_date": "",
+      "topics": [
+        "news"
+      ],
+      "fetched_at": "2026-05-26T14:47:12+09:00",
+      "source_url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOQWdrRUJ1NFpTMGJHbFVmemUzY2pxVDBtWkhUenl1cF9ON3ZiVWtXeHVobDdEQXBBcHdIOWN3eml0X25fOHlsc0J6UHFENEp6Xzd2dkprU1hCNFJmaHZFcU9GODJlY3drYUNLU0dqV2pGeG9YYS1wYnFMV3N3eXIyS2ZSSlNJUmc?oc=5"
+    },
+    {
+      "path": "tickers/6954/raw/news/2026-05-21/Yahoo_ファイナンス_アナリスト評価_ファナック_レーティング中立を据置き_目標株価7_300円に引上げ_日系大手証券_アイフィス株予報_-__cc545833.md",
+      "doc_type": "news",
+      "title": "Yahoo_ファイナンス_アナリスト評価_ファナック_レーティング中立を据置き_目標株価7_300円に引上げ_日系大手証券_アイフィス株予報_-__cc545833",
+      "pub_date": "",
+      "topics": [
+        "news"
+      ],
+      "fetched_at": "2026-05-26T14:47:12+09:00",
+      "source_url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQTjQ3b0IzdkhwQzJyRDlPNzU4OF9uMHh0STRONzdDVDdYLVBCa3ZfcklfbkVFMVU2Ym1NM1FZMGlxNnJrLXVENWt1UURoa2ZHb2dtRXNkbWloMFdRTWVpbW5oWFNqNFEyaUcyRDByOHdxdDFYVnRzeDRENlRwSXctbUczREVSMTQ?oc=5"
+    },
+    {
+      "path": "tickers/6954/raw/news/2026-05-19/MONOist_ファナックが新たなパラレルリンクロボ_食品製造向けにステンレス採用_産業用ロボット_-_MONOist_0d9dbbcf.md",
+      "doc_type": "news",
+      "title": "MONOist_ファナックが新たなパラレルリンクロボ_食品製造向けにステンレス採用_産業用ロボット_-_MONOist_0d9dbbcf",
+      "pub_date": "",
+      "topics": [
+        "news"
+      ],
+      "fetched_at": "2026-05-26T14:47:12+09:00",
+      "source_url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE41X1BaM3hfUFNZV2JCSXY0dGZjVU9OOGVHZmhSY1ExMS05ZFl4ckp3RHJXeUo5NVZZSE02ZkwxTHF2TlBhWkFRZmVDSlF0NU9kUEhZbEdZWWhfQkE1X0JCX3BNZVlKYjN6bWF5MzUwNA?oc=5"
+    },
+    {
+      "path": "tickers/6954/raw/news/2026-05-26/日本経済新聞_ファナック_インド南部にロボットなどの保守サービス新棟_-_日本経済新聞_3669997f.md",
+      "doc_type": "news",
+      "title": "日本経済新聞_ファナック_インド南部にロボットなどの保守サービス新棟_-_日本経済新聞_3669997f",
+      "pub_date": "",
+      "topics": [
+        "news"
+      ],
+      "fetched_at": "2026-05-26T14:47:12+09:00",
+      "source_url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9LZTMtNXNSaE9DVWZMOWNweml3RTZDcHhSMmgyWGtCNzJWY0RvMDVreVZwTDI5S1A0MWZUQlVtMDZzaEZsdm5QRl8wbUM5c2xGUFlEZmg2TWNISm5aNVNwcEs4aWh1c1VJSTM0ag?oc=5"
+    },
+    {
+      "path": "tickers/6954/raw/news/2026-05-17/日本経済新聞_ファナック_8キロ持てる食品工場のステンレスロボ_高速で動作_-_日本経済新聞_83b431b3.md",
+      "doc_type": "news",
+      "title": "日本経済新聞_ファナック_8キロ持てる食品工場のステンレスロボ_高速で動作_-_日本経済新聞_83b431b3",
+      "pub_date": "",
+      "topics": [
+        "news"
+      ],
+      "fetched_at": "2026-05-26T14:47:12+09:00",
+      "source_url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE0zRXY2RGtPOXNuVVZmNk1FRjNkTFc4R2Z3TlR5TGo1MTlTY1VkZEtpVWZRQ0VKOE5vYWVReWRQVkJQcmVpeHJiUGo3S3pqZUJXbWpKazgtWTV3aHJyN3V4a2pocUVWMWRGNEd5aw?oc=5"
+    },
+    {
+      "path": "tickers/6954/raw/news/2026-05-17/MONOist_ファナックがNVIDIAと連携強化_物理エンジンで高精度デジタルツイン_製造現場向けAI技術_-_MONOist_133bd8ce.md",
+      "doc_type": "news",
+      "title": "MONOist_ファナックがNVIDIAと連携強化_物理エンジンで高精度デジタルツイン_製造現場向けAI技術_-_MONOist_133bd8ce",
+      "pub_date": "",
+      "topics": [
+        "news"
+      ],
+      "fetched_at": "2026-05-26T14:47:12+09:00",
+      "source_url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1VTkhEM2VUSlItNW45U2pvcndGT0ZFV1lXQlJyWEswWTNLU1RJc09SQVMycGtjNFFjeGlNV01lQVN0eWlUaXFJUXpSOXVMSnIzaGZobHM0RFhVWXdqTElXT0xYQ29jemxSUm5Xb2VMNA?oc=5"
+    },
+    {
+      "path": "tickers/6954/raw/news/2026-04-27/Yahoo_ファイナンス_ファナックが急反発_連続増益見通しと自社株買いを好感_ウエルスアドバイザー_-_Yahoo_ファイナンス_850b625b.md",
+      "doc_type": "news",
+      "title": "Yahoo_ファイナンス_ファナックが急反発_連続増益見通しと自社株買いを好感_ウエルスアドバイザー_-_Yahoo_ファイナンス_850b625b",
+      "pub_date": "",
+      "topics": [
+        "news"
+      ],
+      "fetched_at": "2026-05-26T14:47:12+09:00",
+      "source_url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxONmFEN0xmNG9ZemExWUNiM2RLa3J0M254MjJqSE1oYUtlZjhncThmLXRZZlZwTkxkQkdGTHE3RF83enB3eWJmMFZwSEFpeDBEdE5vZ0JqSDNHVGRnRkV6bkkycUVvcHBuUEx2YTZmNy1GUlBZRGJuZzRkbWZUZXJ5SGxCbzRHQ2s?oc=5"
+    },
+    {
+      "path": "tickers/6954/raw/news/2026-04-27/株探_話題株ピックアップ_夕刊_1_山洋電_ハーモニック_ファナック_注目株_-_株探ニュース_-_株探_94d98373.md",
+      "doc_type": "news",
+      "title": "株探_話題株ピックアップ_夕刊_1_山洋電_ハーモニック_ファナック_注目株_-_株探ニュース_-_株探_94d98373",
+      "pub_date": "",
+      "topics": [
+        "news"
+      ],
+      "fetched_at": "2026-05-26T14:47:12+09:00",
+      "source_url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9yYVQ3WEY3MHItYktQNjZlNE5ZU3IzR0dDUV9ibkZ5cDZjNGk4d2lvVTZmNUh3YTlqV1VWWGtwRTg5dDViQm55dFJiRFlkY3BYbVlZR09FSmJ2Vkx0dnowNQ?oc=5"
+    },
+    {
+      "path": "tickers/6954/raw/news/2026-04-27/日本経済新聞_ファナック株急伸_好業績_フィジカルAI株に資金流入_27日の株式市場_-_日本経済新聞_a84dcffe.md",
+      "doc_type": "news",
+      "title": "日本経済新聞_ファナック株急伸_好業績_フィジカルAI株に資金流入_27日の株式市場_-_日本経済新聞_a84dcffe",
+      "pub_date": "",
+      "topics": [
+        "news"
+      ],
+      "fetched_at": "2026-05-26T14:47:12+09:00",
+      "source_url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPRTFzYldRTkVJVG1lNG4xSmdhSXZVSEdIaFRhVXNaTFF3V1VrN2tQck1DN1ZvZFhSWHNpdkF4WHBDeExZNm9Eb2V0TzF1Tk9XLXl3cE94VEJob2Z2SjJ6cHBfY3pMSS1VZ1ZYMVlvdXJHY2pXczZrdHB0Q3ZNSy03QXluUW5TbG9BUmw0ZnNuVkI2M3pVeWNvUF9VNDVGbFY5Z2FzQW5ILU8?oc=5"
+    },
+    {
+      "path": "tickers/6954/raw/news/2026-05-12/日本経済新聞_ファナック_6954_自己株式の取得状況および取得終了に関するお知らせ_2026年5月12日_適時開示_日経会社情報DI_be8d31cd.md",
+      "doc_type": "news",
+      "title": "日本経済新聞_ファナック_6954_自己株式の取得状況および取得終了に関するお知らせ_2026年5月12日_適時開示_日経会社情報DI_be8d31cd",
+      "pub_date": "",
+      "topics": [
+        "news"
+      ],
+      "fetched_at": "2026-05-26T14:47:12+09:00",
+      "source_url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9mZGlZWUlwN195MHAwdnpxbFhvSWJjOG5udXpzV0p4a0t2MVJOZndDV1N6YnpBYTlubW9wWVVmR1pLRFZpVVFmcXIxdjZtT0NXRjVCVUt0bmlZZTgxTEdRLVRSUlBva2dlVVE?oc=5"
+    },
+    {
+      "path": "tickers/6954/raw/news/2026-05-15/MONOist_ファナックがGoogleと協業_AIエージェントでロボットを操作へ_製造現場向けAI技術_-_MONOist_43652bd8.md",
+      "doc_type": "news",
+      "title": "MONOist_ファナックがGoogleと協業_AIエージェントでロボットを操作へ_製造現場向けAI技術_-_MONOist_43652bd8",
+      "pub_date": "",
+      "topics": [
+        "news"
+      ],
+      "fetched_at": "2026-05-26T14:47:12+09:00",
+      "source_url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBwSkZ0RGFjNnd5TXdjYWQ4Zm5aVW5MRmxiRUlHQm5RWl9iam1QRXBQXzQ1Tlp6MlZCUGxmRFdZRXlPQmxwMHNPNXlSU3E2cXZSejJ5Mi1sWlVLNWNEUUJxZnFUb0pISDg4UWdDWHFNSQ?oc=5"
+    },
+    {
+      "path": "tickers/6954/raw/news/2026-05-15/日本経済新聞_ファナックのロボ検討ソフト_エヌビディアの仮想基盤と結合_-_日本経済新聞_f1afc8dd.md",
+      "doc_type": "news",
+      "title": "日本経済新聞_ファナックのロボ検討ソフト_エヌビディアの仮想基盤と結合_-_日本経済新聞_f1afc8dd",
+      "pub_date": "",
+      "topics": [
+        "news"
+      ],
+      "fetched_at": "2026-05-26T14:47:12+09:00",
+      "source_url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE13Yk9ZWV84RXl2Q2c3dW1WaWxBbGpncDZFMmlvTmVORmx0aTZ4eDhLbURZRnN5dUZVeVlxckY5MXpTcDRPZDBRMUJZSUVQTTJxMjZIVi1yZUY4YVFJbWtNTWV0d0tSODlUbll0eg?oc=5"
+    },
+    {
+      "path": "tickers/6954/raw/news/2026-05-15/ロボスタ_ファナック_NVIDIA協業深化_AI演算性能が7_5倍超など3領域の最新ロボット技術を発表_-_ロボスタ_20c126b4.md",
+      "doc_type": "news",
+      "title": "ロボスタ_ファナック_NVIDIA協業深化_AI演算性能が7_5倍超など3領域の最新ロボット技術を発表_-_ロボスタ_20c126b4",
+      "pub_date": "",
+      "topics": [
+        "news"
+      ],
+      "fetched_at": "2026-05-26T14:47:12+09:00",
+      "source_url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9Cc21hOGY5T0VDSE00Z2tFejhxMy1vbVhZdEo5djNsYUhxMlMxSi1JTVpmSlRPTUJxQ1hFZmpuOXk2dXVLcW9WVnVkdlk4RVNGMzVSWFlOR1F6WHh1dHVzbXEtT3E?oc=5"
+    },
+    {
+      "path": "tickers/6954/raw/news/2026-05-24/ビジネス_IT_比較_ファナック_安川_日立ら5社決算_AI時代に_次の金脈_で大勝ちするのは_Seizo_Trend_-_ビジネス_I_b247c207.md",
+      "doc_type": "news",
+      "title": "ビジネス_IT_比較_ファナック_安川_日立ら5社決算_AI時代に_次の金脈_で大勝ちするのは_Seizo_Trend_-_ビジネス_I_b247c207",
+      "pub_date": "",
+      "topics": [
+        "news"
+      ],
+      "fetched_at": "2026-05-26T14:47:12+09:00",
+      "source_url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5oZFJGeGpSQV9aVEFjTW1ReXAzODlmNEFjNkZrY1VYU0JkUnYtRFIxRFMwcE4tb3IyY3dZcUktZFRROFItRnlsM1lQLXROV3c?oc=5"
+    },
+    {
+      "path": "tickers/6954/raw/news/2026-05-24/note_ファナックのGoogle_NVIDIAとの連携による_フィジカルAI_への取り組みが示すもの_森山和道_ライター_書評屋_933e30be.md",
+      "doc_type": "news",
+      "title": "note_ファナックのGoogle_NVIDIAとの連携による_フィジカルAI_への取り組みが示すもの_森山和道_ライター_書評屋_933e30be",
+      "pub_date": "",
+      "topics": [
+        "news"
+      ],
+      "fetched_at": "2026-05-26T14:47:12+09:00",
+      "source_url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5MRTJtTUNVekhBOTJEeGxoSW1wclBKZ2J6MmdCNERVd0pXWkRfanB3cWlnMUlsaWtXd2VPRElEbWh3Q3NqbV96Xzc5b3BLd1VURmhsSQ?oc=5"
+    },
+    {
+      "path": "tickers/6954/raw/news/2026-05-24/Yahoo_ニュース_比較_ファナック_安川_日立ら5社決算_AI時代に_次の金脈_で大勝ちするのは_ビジネス_IT_-_Yahoo_ニュース_8d1582d2.md",
+      "doc_type": "news",
+      "title": "Yahoo_ニュース_比較_ファナック_安川_日立ら5社決算_AI時代に_次の金脈_で大勝ちするのは_ビジネス_IT_-_Yahoo_ニュース_8d1582d2",
+      "pub_date": "",
+      "topics": [
+        "news"
+      ],
+      "fetched_at": "2026-05-26T14:47:12+09:00",
+      "source_url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOcnlTaWh6SHhObWxyRUx6MFBwWk12QzFQS0ZHbTZnNXhBT29qRExBNWI4NXlFQUJxdzhrbWgyaHh2RHpJQnMzNHZrVVlhcVpXUzNOTGF4QzhuVkpaWC04OWNXZEZqRGFiNVByY0FsQnRXRmd5R25WUFAtb0ZqVF9fY2xwU04zeWJM?oc=5"
+    },
+    {
+      "path": "tickers/6954/raw/news/2026-05-24/kabushiki_jp_マーケット早耳情報_話題株の前場寄り前成り行き注文状況_キオクシア_フジクラ_ファナックなど_速報_-_kabushik_ad59be46.md",
+      "doc_type": "news",
+      "title": "kabushiki_jp_マーケット早耳情報_話題株の前場寄り前成り行き注文状況_キオクシア_フジクラ_ファナックなど_速報_-_kabushik_ad59be46",
+      "pub_date": "",
+      "topics": [
+        "news"
+      ],
+      "fetched_at": "2026-05-26T14:47:12+09:00",
+      "source_url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE0xeTVzWEtpbWtoRGkydU56SFg5aGJ2NWRQQWFhS0trRXd5S1pHajBkcUFjNXdJMmRLMkNNZnVkdEozQS13Qy1N?oc=5"
+    },
+    {
+      "path": "tickers/6954/raw/news/2026-05-25/Yahoo_ニュース_AI銘柄_が終わり_日本製ロボット_の時代が来た_日経平均初の6万円台_を実現した山梨県_ファナック_の正体_-_Yah_40f66edf.md",
+      "doc_type": "news",
+      "title": "Yahoo_ニュース_AI銘柄_が終わり_日本製ロボット_の時代が来た_日経平均初の6万円台_を実現した山梨県_ファナック_の正体_-_Yah_40f66edf",
+      "pub_date": "",
+      "topics": [
+        "news"
+      ],
+      "fetched_at": "2026-05-26T14:47:12+09:00",
+      "source_url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPN05rTEZuYXJ4cEJNWHRRVmNJempEV3FMM1AyMWJVU2NfUFNUZk5qbmdBZTMtaEk5LWl5VUlreUNReG9fOWxvY3p1bWVWUWpCVWJFeDk3V2VmT0JNLS1LVTBLWWFqaWR1d3duX21FTWtkX1dSanRsZEJKYm11V0Fhbm12eTB2VGl1?oc=5"
+    },
+    {
+      "path": "tickers/6954/raw/news/2026-05-25/PRESIDENT_Online_プレジデントオンライン_AI銘柄_が終わり_日本製ロボット_の時代が来た_日経平均初の6万円台_を実現した山梨県_ファナック_の正体_-_PRE_adad54fa.md",
+      "doc_type": "news",
+      "title": "PRESIDENT_Online_プレジデントオンライン_AI銘柄_が終わり_日本製ロボット_の時代が来た_日経平均初の6万円台_を実現した山梨県_ファナック_の正体_-_PRE_adad54fa",
+      "pub_date": "",
+      "topics": [
+        "news"
+      ],
+      "fetched_at": "2026-05-26T14:47:12+09:00",
+      "source_url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBhYm5MV1NFLWlrblZiTUJhX1pqbDlaVV9XNDZJc3l1VVV4NjRjZVJiaXdoNnJUSWRCUEFCSDFBOFBnUm5nSE5qZXRUcGdxVFMzQ3NQYjdYcEE?oc=5"
+    },
+    {
+      "path": "tickers/6954/raw/news/2026-05-25/日本経済新聞_2本の腕でTシャツ畳むロボ_ファナックが開発_-_日本経済新聞_5c8aac04.md",
+      "doc_type": "news",
+      "title": "日本経済新聞_2本の腕でTシャツ畳むロボ_ファナックが開発_-_日本経済新聞_5c8aac04",
+      "pub_date": "",
+      "topics": [
+        "news"
+      ],
+      "fetched_at": "2026-05-26T14:47:12+09:00",
+      "source_url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFByalFwYkJZbkRzRXVmZnF2cTRjVUppWkQwZGhCSWllRWU5bVUweXN0N3RGbkt4MEIzU2ptdmQyNUFZckdZNGlVYndKcDExQVNJZVNFelJqUDhFVkFkQjk0X3RmOXJmZTJ1em45YQ?oc=5"
+    },
+    {
+      "path": "tickers/6954/raw/news/2026-05-25/Yahoo_ファイナンス_ファナック_株_6954_今の株価の理由は_値動きの背景をAIが解説_-_Yahoo_ファイナンス_fe6b6e72.md",
+      "doc_type": "news",
+      "title": "Yahoo_ファイナンス_ファナック_株_6954_今の株価の理由は_値動きの背景をAIが解説_-_Yahoo_ファイナンス_fe6b6e72",
+      "pub_date": "",
+      "topics": [
+        "news"
+      ],
+      "fetched_at": "2026-05-26T14:47:12+09:00",
+      "source_url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1DVUJ6U3E0N2ZDaHlxWEd6Y3FJVEV0VEpBS1hVd0lyRDc1dkI1TW1TUW9QU2I2UE5QM2dMOVFoNS1VYlp5ME1yZU5JOHVPMlM0b2k4TVg3XzhrMmc5UFpJ?oc=5"
+    },
+    {
+      "path": "tickers/6954/raw/news/2026-05-22/株探_５_ファナックについて_野村証は保有割合が増加したと報告_変更報告書No_6_-_株探_22bcff33.md",
+      "doc_type": "news",
+      "title": "株探_５_ファナックについて_野村証は保有割合が増加したと報告_変更報告書No_6_-_株探_22bcff33",
+      "pub_date": "",
+      "topics": [
+        "news"
+      ],
+      "fetched_at": "2026-05-26T14:47:12+09:00",
+      "source_url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9EM1NaQkZtcV9PMmpUUHR2YnpzN0tFUG9zVWtHOGhkVkRzQlh3Vl9WVjNMaXlZdTdIQmlYa2FFUElsZXlZZF9VUUZneXBmLVZncWFTNmxOQzBiZUZjNDNNVg?oc=5"
+    },
+    {
+      "path": "tickers/6954/raw/news/2026-05-22/Yahoo_ファイナンス_ファナック_SMBC日興が目標株価引き上げ_期待感は高まるが割安感に乏しい_DZH_個別株情報_時事通信_-_Yahoo_a0ddd2a9.md",
+      "doc_type": "news",
+      "title": "Yahoo_ファイナンス_ファナック_SMBC日興が目標株価引き上げ_期待感は高まるが割安感に乏しい_DZH_個別株情報_時事通信_-_Yahoo_a0ddd2a9",
+      "pub_date": "",
+      "topics": [
+        "news"
+      ],
+      "fetched_at": "2026-05-26T14:47:12+09:00",
+      "source_url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNUmd4QXBmSmJzdGxlSG5yeE51Y0Etd2Z3NFFvUG80anFSU2VnN3FFZWJDUDRaSVBHdmdMNVJFOWIwM1EtVGJfQ3phdS14aUVNaUJxRnJUMDVhbGEzTnFLY2VJNUZWLTlMcEtkQ2lNdnljMFhHRFhMUzRQSTZ3ZncwVW5jZ1lQRU0?oc=5"
+    },
+    {
+      "path": "tickers/6954/raw/news/2026-05-22/Yahoo_ファイナンス_前場コメント_No_6_ファナック_ミスミＧ_テックファーム_ナブテスコ_安川電_タカノ_トレーダーズ_ウェブ_-_Ya_20cddceb.md",
+      "doc_type": "news",
+      "title": "Yahoo_ファイナンス_前場コメント_No_6_ファナック_ミスミＧ_テックファーム_ナブテスコ_安川電_タカノ_トレーダーズ_ウェブ_-_Ya_20cddceb",
+      "pub_date": "",
+      "topics": [
+        "news"
+      ],
+      "fetched_at": "2026-05-26T14:47:12+09:00",
+      "source_url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQQ1Y2TlcwbUxsS05UclJKQ2R5RzU2UHYzWTd1cTloUmxaZUVqT0pWWjItN3dFZEZfb0FUWUt6N0xfMnBVdnFfSFJsVFczUGRGbjNHMXpabGJYWVJhYkxXdEkxajlwc2dvXzhKc3hsdlFwQzFTY24tb2JMMHBRUHp6cGpKRG5zVVk?oc=5"
+    },
+    {
+      "path": "tickers/6954/raw/news/2026-05-14/日経CNBC_online_ファナック_SBG_フジクラ_レゾナック_スクリン_三井金属_小田急_-_日経CNBC_online_6cd594d3.md",
+      "doc_type": "news",
+      "title": "日経CNBC_online_ファナック_SBG_フジクラ_レゾナック_スクリン_三井金属_小田急_-_日経CNBC_online_6cd594d3",
+      "pub_date": "",
+      "topics": [
+        "news"
+      ],
+      "fetched_at": "2026-05-26T14:47:12+09:00",
+      "source_url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE4tQ2paOTBqTFRVc3VDUzdqSGxsRUk2YklrVk03WkdQYmxnRE5PaXFHd3ZyTV9LcHkwcDlicDN0bm9VenJFQTdLR1FpS0R3ZDl0R3hSQw?oc=5"
+    },
+    {
+      "path": "tickers/6954/raw/news/2026-05-14/株探_材料_ファナックが急反発し新高値_フィジカルＡＩ加速で米グーグルと協業へ_-_株探_37e88232.md",
+      "doc_type": "news",
+      "title": "株探_材料_ファナックが急反発し新高値_フィジカルＡＩ加速で米グーグルと協業へ_-_株探_37e88232",
+      "pub_date": "",
+      "topics": [
+        "news"
+      ],
+      "fetched_at": "2026-05-26T14:47:12+09:00",
+      "source_url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9keGFoQWE5LVp2VnlaMHhjTHpWQkxGMHZLdjh0dWhIMHptazJubC1BSnU3ckZMM2lUaXcyUnR4cl9GZGVtd3hSeUhmaGN3Z0tMZ0dqaHJBYmY0emdyaWV2dw?oc=5"
+    },
+    {
+      "path": "tickers/6954/raw/news/2026-05-14/Yahoo_ファイナンス_ファナック_住友重など_新聞からの銘柄材料一覧_フィスコ_-_Yahoo_ファイナンス_b1f82b1b.md",
+      "doc_type": "news",
+      "title": "Yahoo_ファイナンス_ファナック_住友重など_新聞からの銘柄材料一覧_フィスコ_-_Yahoo_ファイナンス_b1f82b1b",
+      "pub_date": "",
+      "topics": [
+        "news"
+      ],
+      "fetched_at": "2026-05-26T14:47:12+09:00",
+      "source_url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNQW83ZEdGVzV1NGhNUzRIVzVia0JUWnphUEJ0RzdXai0yLVZabEdaWHh6ODNaUXE3eEFaOWVLQUQzYjlOaFd0blFjTk9xNXlJTFR2NzViUTBJcXJPdjh5VGpma3NUUk9XUWVnSlU4akcxWkRjUjRBNjNIQUJDVHZ5aEZIM21fTHM?oc=5"
+    },
+    {
+      "path": "tickers/6954/raw/news/2026-05-14/ダイヤモンド_オンライン_フィジカルAIで存在感高めるファナック_植物工場_関連銘柄_日経平均反落_今日の注目株_日本株市場見通し_デイリーZAi_e6fe5b0b.md",
+      "doc_type": "news",
+      "title": "ダイヤモンド_オンライン_フィジカルAIで存在感高めるファナック_植物工場_関連銘柄_日経平均反落_今日の注目株_日本株市場見通し_デイリーZAi_e6fe5b0b",
+      "pub_date": "",
+      "topics": [
+        "news"
+      ],
+      "fetched_at": "2026-05-26T14:47:12+09:00",
+      "source_url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9kWURudEtBN0xHdUNnajdTTGhiSnRoSlIzX0ViTDFuSDNTMW1LUWZ2VllQcVo1RlZ3RHBJcDVyUXRCMXJ2UVkxN2pPaUJydWphY3g0?oc=5"
+    },
+    {
+      "path": "tickers/6954/raw/news/2026-05-13/ロボスタ_ファナックとGoogleがフィジカルAIで協業_Gemini_Enterprise活用で産業用ロボットの自動化を加速_-_fc5265e2.md",
+      "doc_type": "news",
+      "title": "ロボスタ_ファナックとGoogleがフィジカルAIで協業_Gemini_Enterprise活用で産業用ロボットの自動化を加速_-_fc5265e2",
+      "pub_date": "",
+      "topics": [
+        "news"
+      ],
+      "fetched_at": "2026-05-26T14:47:12+09:00",
+      "source_url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1yVlA2THNmOVN5ZWhmdFJBZE1zNjRHYnpWa1czLTYzZzlLWHRuVXBMbEJYdlNCWUpwQzY3YlhnQkx0RVdlVW0tY0Q2bW96Y1Q1dEw0YldIWmRhcmdxN1JMOXYyNVI?oc=5"
+    },
+    {
+      "path": "tickers/6954/raw/news/2026-05-13/日本経済新聞_ファナック_GoogleとフィジカルAIで協業_NVIDIAに続き_-_日本経済新聞_c9e7df7d.md",
+      "doc_type": "news",
+      "title": "日本経済新聞_ファナック_GoogleとフィジカルAIで協業_NVIDIAに続き_-_日本経済新聞_c9e7df7d",
+      "pub_date": "",
+      "topics": [
+        "news"
+      ],
+      "fetched_at": "2026-05-26T14:47:12+09:00",
+      "source_url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBvLS1jeC0xd3NHZVdlTGdTM29tWWxFMEYzZmxDWlVMNkZuMDAxeHRjMF90aXlreU1mWDFIVEQ1RlFPcHpNaGRkSkhiTEI4d2ZiS0ZKdzRvc2dYZXgxVG82cXE1bW1ZNkVqZVR5OA?oc=5"
+    },
+    {
+      "path": "tickers/6954/raw/news/2026-04-30/日本経済新聞_決算_利益の源泉はAI_日立やファナックに恩恵_26年3月期最終増益_-_日本経済新聞_78724d55.md",
+      "doc_type": "news",
+      "title": "日本経済新聞_決算_利益の源泉はAI_日立やファナックに恩恵_26年3月期最終増益_-_日本経済新聞_78724d55",
+      "pub_date": "",
+      "topics": [
+        "news"
+      ],
+      "fetched_at": "2026-05-26T14:47:12+09:00",
+      "source_url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5IQi1tSE11aE1rbXExSzFhNlBMUzFqdVU3bEJSNEF6NDczN3R3ZVVUUWY3eC1FNnFYM2lzSUpaa05NVXQ0UVdsV2l5ZER2dzhaYlE5cEFsUDRJLVJoYXhYOWF3NXM5eGxWYkZvWg?oc=5"
+    },
+    {
+      "path": "tickers/6954/raw/news/2026-05-08/Yahoo_ファイナンス_ファナック_大和証が目標株価７５００円に上積み_ウエルスアドバイザー_-_Yahoo_ファイナンス_94aa64ff.md",
+      "doc_type": "news",
+      "title": "Yahoo_ファイナンス_ファナック_大和証が目標株価７５００円に上積み_ウエルスアドバイザー_-_Yahoo_ファイナンス_94aa64ff",
+      "pub_date": "",
+      "topics": [
+        "news"
+      ],
+      "fetched_at": "2026-05-26T14:47:12+09:00",
+      "source_url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPMXZEYkl5ZjNnQVNRcWFsaTRtb1Z4Wm00aGFHU3dhU2puRHhIOUdGU0htYld4OWpLYlppTGIxcndrZzZNYkdHY2NuTXQ3b0wyektjM3JNZnJzLUFLQmNwQ0Z3V00xSkZWU2R6MTBrUlJHcVFFbkREdDhBWFFDaHRTNFRNWHlKYTQ?oc=5"
+    },
+    {
+      "path": "tickers/6954/raw/filings/.gitkeep",
+      "doc_type": "filings",
+      "title": ".gitkeep",
+      "pub_date": "",
+      "topics": [
+        "filings"
+      ],
+      "fetched_at": "",
+      "source_url": ""
+    },
+    {
+      "path": "tickers/6954/raw/filings/tdnet/2025-10-31_1199537.json",
+      "doc_type": "filings",
+      "title": "2025-10-31_1199537",
+      "pub_date": "2025-10-31",
+      "topics": [
+        "filings"
+      ],
+      "fetched_at": "2026-05-26T14:50:39+09:00",
+      "source_url": "https://webapi.yanoshin.jp/rd.php?https://www.release.tdnet.info/inbs/140120251030583686.pdf"
+    },
+    {
+      "path": "tickers/6954/raw/filings/tdnet/2025-07-25_1183960.json",
+      "doc_type": "filings",
+      "title": "2025-07-25_1183960",
+      "pub_date": "2025-07-25",
+      "topics": [
+        "filings"
+      ],
+      "fetched_at": "2026-05-26T14:50:40+09:00",
+      "source_url": "https://webapi.yanoshin.jp/rd.php?https://www.release.tdnet.info/inbs/140120250718517269.pdf"
+    },
+    {
+      "path": "tickers/6954/raw/filings/tdnet/2026-04-24_1242222.json",
+      "doc_type": "filings",
+      "title": "2026-04-24_1242222",
+      "pub_date": "2026-04-24",
+      "topics": [
+        "filings"
+      ],
+      "fetched_at": "2026-05-26T14:50:38+09:00",
+      "source_url": "https://webapi.yanoshin.jp/rd.php?https://www.release.tdnet.info/inbs/140120260417505789.pdf"
+    },
+    {
+      "path": "tickers/6954/raw/filings/tdnet/2026-01-26_1217189.json",
+      "doc_type": "filings",
+      "title": "2026-01-26_1217189",
+      "pub_date": "2026-01-26",
+      "topics": [
+        "filings"
+      ],
+      "fetched_at": "2026-05-26T14:50:39+09:00",
+      "source_url": "https://webapi.yanoshin.jp/rd.php?https://www.release.tdnet.info/inbs/140120260123537752.pdf"
+    },
+    {
+      "path": "tickers/6954/raw/filings/tdnet/2025-06-04_1160131.json",
+      "doc_type": "filings",
+      "title": "2025-06-04_1160131",
+      "pub_date": "2025-06-04",
+      "topics": [
+        "filings"
+      ],
+      "fetched_at": "2026-05-26T14:50:40+09:00",
+      "source_url": "https://webapi.yanoshin.jp/rd.php?https://www.release.tdnet.info/inbs/140120250602578367.pdf"
+    },
+    {
+      "path": "tickers/6954/raw/filings/tdnet/2026-04-24_1242223.json",
+      "doc_type": "filings",
+      "title": "2026-04-24_1242223",
+      "pub_date": "2026-04-24",
+      "topics": [
+        "filings"
+      ],
+      "fetched_at": "2026-05-26T14:50:38+09:00",
+      "source_url": "https://webapi.yanoshin.jp/rd.php?https://www.release.tdnet.info/inbs/140120260417505790.pdf"
+    },
+    {
+      "path": "tickers/6954/raw/filings/tdnet/2025-07-25_1183961.json",
+      "doc_type": "filings",
+      "title": "2025-07-25_1183961",
+      "pub_date": "2025-07-25",
+      "topics": [
+        "filings"
+      ],
+      "fetched_at": "2026-05-26T14:50:40+09:00",
+      "source_url": "https://webapi.yanoshin.jp/rd.php?https://www.release.tdnet.info/inbs/140120250725520385.pdf"
+    },
+    {
+      "path": "tickers/6954/raw/filings/tdnet/2026-04-24_1242224.json",
+      "doc_type": "filings",
+      "title": "2026-04-24_1242224",
+      "pub_date": "2026-04-24",
+      "topics": [
+        "filings"
+      ],
+      "fetched_at": "2026-05-26T14:50:39+09:00",
+      "source_url": "https://webapi.yanoshin.jp/rd.php?https://www.release.tdnet.info/inbs/140120260417505794.pdf"
+    },
+    {
+      "path": "tickers/6954/raw/filings/tdnet/2026-05-12_1247109.json",
+      "doc_type": "filings",
+      "title": "2026-05-12_1247109",
+      "pub_date": "2026-05-12",
+      "topics": [
+        "filings"
+      ],
+      "fetched_at": "2026-05-26T14:50:38+09:00",
+      "source_url": "https://webapi.yanoshin.jp/rd.php?https://www.release.tdnet.info/inbs/140120260512524964.pdf"
+    },
+    {
+      "path": "tickers/6954/raw/filings/tdnet/2026-04-24_1242225.json",
+      "doc_type": "filings",
+      "title": "2026-04-24_1242225",
+      "pub_date": "2026-04-24",
+      "topics": [
+        "filings"
+      ],
+      "fetched_at": "2026-05-26T14:50:39+09:00",
+      "source_url": "https://webapi.yanoshin.jp/rd.php?https://www.release.tdnet.info/inbs/140120260417505795.pdf"
+    },
+    {
+      "path": "tickers/6954/raw/filings/tdnet/2025-08-20_1188129.json",
+      "doc_type": "filings",
+      "title": "2025-08-20_1188129",
+      "pub_date": "2025-08-20",
+      "topics": [
+        "filings"
+      ],
+      "fetched_at": "2026-05-26T14:50:39+09:00",
+      "source_url": "https://webapi.yanoshin.jp/rd.php?https://www.release.tdnet.info/inbs/140120250819544438.pdf"
+    },
+    {
+      "path": "tickers/6954/raw/filings/tdnet/2026-01-26_1217190.json",
+      "doc_type": "filings",
+      "title": "2026-01-26_1217190",
+      "pub_date": "2026-01-26",
+      "topics": [
+        "filings"
+      ],
+      "fetched_at": "2026-05-26T14:50:39+09:00",
+      "source_url": "https://webapi.yanoshin.jp/rd.php?https://www.release.tdnet.info/inbs/140120260123537912.pdf"
+    },
+    {
+      "path": "tickers/6954/raw/filings/tdnet/2025-07-25_1183958.json",
+      "doc_type": "filings",
+      "title": "2025-07-25_1183958",
+      "pub_date": "2025-07-25",
+      "topics": [
+        "filings"
+      ],
+      "fetched_at": "2026-05-26T14:50:39+09:00",
+      "source_url": "https://webapi.yanoshin.jp/rd.php?https://www.release.tdnet.info/inbs/140120250725520327.pdf"
+    },
+    {
+      "path": "tickers/6954/raw/filings/tdnet/2025-10-31_1199539.json",
+      "doc_type": "filings",
+      "title": "2025-10-31_1199539",
+      "pub_date": "2025-10-31",
+      "topics": [
+        "filings"
+      ],
+      "fetched_at": "2026-05-26T14:50:39+09:00",
+      "source_url": "https://webapi.yanoshin.jp/rd.php?https://www.release.tdnet.info/inbs/140120251030583871.pdf"
+    },
+    {
+      "path": "tickers/6954/raw/filings/tdnet/2026-04-24_1242221.json",
+      "doc_type": "filings",
+      "title": "2026-04-24_1242221",
+      "pub_date": "2026-04-24",
+      "topics": [
+        "filings"
+      ],
+      "fetched_at": "2026-05-26T14:50:38+09:00",
+      "source_url": "https://webapi.yanoshin.jp/rd.php?https://www.release.tdnet.info/inbs/140120260417505759.pdf"
+    },
+    {
+      "path": "tickers/6954/raw/filings/tdnet/2025-10-31_1199538.json",
+      "doc_type": "filings",
+      "title": "2025-10-31_1199538",
+      "pub_date": "2025-10-31",
+      "topics": [
+        "filings"
+      ],
+      "fetched_at": "2026-05-26T14:50:39+09:00",
+      "source_url": "https://webapi.yanoshin.jp/rd.php?https://www.release.tdnet.info/inbs/140120251030583696.pdf"
+    },
+    {
+      "path": "tickers/6954/raw/filings/tdnet/2025-07-25_1183959.json",
+      "doc_type": "filings",
+      "title": "2025-07-25_1183959",
+      "pub_date": "2025-07-25",
+      "topics": [
+        "filings"
+      ],
+      "fetched_at": "2026-05-26T14:50:39+09:00",
+      "source_url": "https://webapi.yanoshin.jp/rd.php?https://www.release.tdnet.info/inbs/140120250725520348.pdf"
+    },
+    {
+      "path": "tickers/6954/raw/press_releases/.gitkeep",
+      "doc_type": "press_releases",
+      "title": ".gitkeep",
+      "pub_date": "",
+      "topics": [
+        "press_releases"
+      ],
+      "fetched_at": "",
+      "source_url": ""
+    }
+  ],
+  "topics": {
+    "transcripts": [
+      "tickers/6954/raw/transcripts/.gitkeep"
+    ],
+    "ir": [
+      "tickers/6954/raw/ir/.gitkeep"
+    ],
+    "news": [
+      "tickers/6954/raw/news/.gitkeep",
+      "tickers/6954/raw/news/2026-05-16/株探_特集_今週の_上場来高値銘柄_ＪＴ_ＤＯＷＡ_ファナックなど175銘柄_-_株探_503dfe6c.md",
+      "tickers/6954/raw/news/2026-05-11/日経ビジネス電子版_ファナック_安川電機も挑むフィジカルAI_国産基盤で情報資源死守へ_-_日経ビジネス電子版_c2566a3d.md",
+      "tickers/6954/raw/news/2026-05-11/株探_材料_ファナックが３日続伸_国内有力証券は目標株価８５００円に引き上げ_-_株探_d4764396.md",
+      "tickers/6954/raw/news/2026-05-20/オートメーション新聞_ファナックとGoogle_Cloud_フィジカルAI実現に向け協業_最先端AIによるロボット制御を加速_-_オートメーシ_cd20dcf2.md",
+      "tickers/6954/raw/news/2026-05-20/オートメーション新聞_ファナック_売上高が過去最高を更新_営業利益率21_純利益率19_に_-_オートメーション新聞_c4dd10c8.md",
+      "tickers/6954/raw/news/2026-05-21/Yahoo_ファイナンス_アナリスト予想_ファナック_27年3月期経常予想_対前週2_上昇_アイフィス株予報_-_Yahoo_ファイナンス_34714503.md",
+      "tickers/6954/raw/news/2026-05-21/Yahoo_ファイナンス_アナリスト評価_ファナック_レーティング中立を据置き_目標株価7_300円に引上げ_日系大手証券_アイフィス株予報_-__cc545833.md",
+      "tickers/6954/raw/news/2026-05-19/MONOist_ファナックが新たなパラレルリンクロボ_食品製造向けにステンレス採用_産業用ロボット_-_MONOist_0d9dbbcf.md",
+      "tickers/6954/raw/news/2026-05-26/日本経済新聞_ファナック_インド南部にロボットなどの保守サービス新棟_-_日本経済新聞_3669997f.md",
+      "tickers/6954/raw/news/2026-05-17/日本経済新聞_ファナック_8キロ持てる食品工場のステンレスロボ_高速で動作_-_日本経済新聞_83b431b3.md",
+      "tickers/6954/raw/news/2026-05-17/MONOist_ファナックがNVIDIAと連携強化_物理エンジンで高精度デジタルツイン_製造現場向けAI技術_-_MONOist_133bd8ce.md",
+      "tickers/6954/raw/news/2026-04-27/Yahoo_ファイナンス_ファナックが急反発_連続増益見通しと自社株買いを好感_ウエルスアドバイザー_-_Yahoo_ファイナンス_850b625b.md",
+      "tickers/6954/raw/news/2026-04-27/株探_話題株ピックアップ_夕刊_1_山洋電_ハーモニック_ファナック_注目株_-_株探ニュース_-_株探_94d98373.md",
+      "tickers/6954/raw/news/2026-04-27/日本経済新聞_ファナック株急伸_好業績_フィジカルAI株に資金流入_27日の株式市場_-_日本経済新聞_a84dcffe.md",
+      "tickers/6954/raw/news/2026-05-12/日本経済新聞_ファナック_6954_自己株式の取得状況および取得終了に関するお知らせ_2026年5月12日_適時開示_日経会社情報DI_be8d31cd.md",
+      "tickers/6954/raw/news/2026-05-15/MONOist_ファナックがGoogleと協業_AIエージェントでロボットを操作へ_製造現場向けAI技術_-_MONOist_43652bd8.md",
+      "tickers/6954/raw/news/2026-05-15/日本経済新聞_ファナックのロボ検討ソフト_エヌビディアの仮想基盤と結合_-_日本経済新聞_f1afc8dd.md",
+      "tickers/6954/raw/news/2026-05-15/ロボスタ_ファナック_NVIDIA協業深化_AI演算性能が7_5倍超など3領域の最新ロボット技術を発表_-_ロボスタ_20c126b4.md",
+      "tickers/6954/raw/news/2026-05-24/ビジネス_IT_比較_ファナック_安川_日立ら5社決算_AI時代に_次の金脈_で大勝ちするのは_Seizo_Trend_-_ビジネス_I_b247c207.md",
+      "tickers/6954/raw/news/2026-05-24/note_ファナックのGoogle_NVIDIAとの連携による_フィジカルAI_への取り組みが示すもの_森山和道_ライター_書評屋_933e30be.md",
+      "tickers/6954/raw/news/2026-05-24/Yahoo_ニュース_比較_ファナック_安川_日立ら5社決算_AI時代に_次の金脈_で大勝ちするのは_ビジネス_IT_-_Yahoo_ニュース_8d1582d2.md",
+      "tickers/6954/raw/news/2026-05-24/kabushiki_jp_マーケット早耳情報_話題株の前場寄り前成り行き注文状況_キオクシア_フジクラ_ファナックなど_速報_-_kabushik_ad59be46.md",
+      "tickers/6954/raw/news/2026-05-25/Yahoo_ニュース_AI銘柄_が終わり_日本製ロボット_の時代が来た_日経平均初の6万円台_を実現した山梨県_ファナック_の正体_-_Yah_40f66edf.md",
+      "tickers/6954/raw/news/2026-05-25/PRESIDENT_Online_プレジデントオンライン_AI銘柄_が終わり_日本製ロボット_の時代が来た_日経平均初の6万円台_を実現した山梨県_ファナック_の正体_-_PRE_adad54fa.md",
+      "tickers/6954/raw/news/2026-05-25/日本経済新聞_2本の腕でTシャツ畳むロボ_ファナックが開発_-_日本経済新聞_5c8aac04.md",
+      "tickers/6954/raw/news/2026-05-25/Yahoo_ファイナンス_ファナック_株_6954_今の株価の理由は_値動きの背景をAIが解説_-_Yahoo_ファイナンス_fe6b6e72.md",
+      "tickers/6954/raw/news/2026-05-22/株探_５_ファナックについて_野村証は保有割合が増加したと報告_変更報告書No_6_-_株探_22bcff33.md",
+      "tickers/6954/raw/news/2026-05-22/Yahoo_ファイナンス_ファナック_SMBC日興が目標株価引き上げ_期待感は高まるが割安感に乏しい_DZH_個別株情報_時事通信_-_Yahoo_a0ddd2a9.md",
+      "tickers/6954/raw/news/2026-05-22/Yahoo_ファイナンス_前場コメント_No_6_ファナック_ミスミＧ_テックファーム_ナブテスコ_安川電_タカノ_トレーダーズ_ウェブ_-_Ya_20cddceb.md",
+      "tickers/6954/raw/news/2026-05-14/日経CNBC_online_ファナック_SBG_フジクラ_レゾナック_スクリン_三井金属_小田急_-_日経CNBC_online_6cd594d3.md",
+      "tickers/6954/raw/news/2026-05-14/株探_材料_ファナックが急反発し新高値_フィジカルＡＩ加速で米グーグルと協業へ_-_株探_37e88232.md",
+      "tickers/6954/raw/news/2026-05-14/Yahoo_ファイナンス_ファナック_住友重など_新聞からの銘柄材料一覧_フィスコ_-_Yahoo_ファイナンス_b1f82b1b.md",
+      "tickers/6954/raw/news/2026-05-14/ダイヤモンド_オンライン_フィジカルAIで存在感高めるファナック_植物工場_関連銘柄_日経平均反落_今日の注目株_日本株市場見通し_デイリーZAi_e6fe5b0b.md",
+      "tickers/6954/raw/news/2026-05-13/ロボスタ_ファナックとGoogleがフィジカルAIで協業_Gemini_Enterprise活用で産業用ロボットの自動化を加速_-_fc5265e2.md",
+      "tickers/6954/raw/news/2026-05-13/日本経済新聞_ファナック_GoogleとフィジカルAIで協業_NVIDIAに続き_-_日本経済新聞_c9e7df7d.md",
+      "tickers/6954/raw/news/2026-04-30/日本経済新聞_決算_利益の源泉はAI_日立やファナックに恩恵_26年3月期最終増益_-_日本経済新聞_78724d55.md",
+      "tickers/6954/raw/news/2026-05-08/Yahoo_ファイナンス_ファナック_大和証が目標株価７５００円に上積み_ウエルスアドバイザー_-_Yahoo_ファイナンス_94aa64ff.md"
+    ],
+    "filings": [
+      "tickers/6954/raw/filings/.gitkeep",
+      "tickers/6954/raw/filings/tdnet/2025-10-31_1199537.json",
+      "tickers/6954/raw/filings/tdnet/2025-07-25_1183960.json",
+      "tickers/6954/raw/filings/tdnet/2026-04-24_1242222.json",
+      "tickers/6954/raw/filings/tdnet/2026-01-26_1217189.json",
+      "tickers/6954/raw/filings/tdnet/2025-06-04_1160131.json",
+      "tickers/6954/raw/filings/tdnet/2026-04-24_1242223.json",
+      "tickers/6954/raw/filings/tdnet/2025-07-25_1183961.json",
+      "tickers/6954/raw/filings/tdnet/2026-04-24_1242224.json",
+      "tickers/6954/raw/filings/tdnet/2026-05-12_1247109.json",
+      "tickers/6954/raw/filings/tdnet/2026-04-24_1242225.json",
+      "tickers/6954/raw/filings/tdnet/2025-08-20_1188129.json",
+      "tickers/6954/raw/filings/tdnet/2026-01-26_1217190.json",
+      "tickers/6954/raw/filings/tdnet/2025-07-25_1183958.json",
+      "tickers/6954/raw/filings/tdnet/2025-10-31_1199539.json",
+      "tickers/6954/raw/filings/tdnet/2026-04-24_1242221.json",
+      "tickers/6954/raw/filings/tdnet/2025-10-31_1199538.json",
+      "tickers/6954/raw/filings/tdnet/2025-07-25_1183959.json"
+    ],
+    "press_releases": [
+      "tickers/6954/raw/press_releases/.gitkeep"
+    ]
+  }
+}

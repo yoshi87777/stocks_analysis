@@ -1,0 +1,14 @@
+{
+  "fetched_at": "2026-05-26T14:50:25+09:00",
+  "fetcher": "scripts.fetchers.tdnet",
+  "fetcher_version": "0.1.0",
+  "source_url": "https://webapi.yanoshin.jp/rd.php?https://www.release.tdnet.info/inbs/140120260430515599.pdf",
+  "params": {
+    "ticker": "4004",
+    "id": "1247910",
+    "title": "上期連結業績予想の修正に関するお知らせ"
+  },
+  "sha256": "91bcc406ec98020f98f00fdef9ee9f3e5ca6de362788da1d6ae0d3912a1030b3",
+  "bytes": 346,
+  "notes": ""
+}

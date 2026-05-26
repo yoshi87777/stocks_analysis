@@ -1,0 +1,14 @@
+{
+  "fetched_at": "2026-05-26T14:50:27+09:00",
+  "fetcher": "scripts.fetchers.tdnet",
+  "fetcher_version": "0.1.0",
+  "source_url": "https://webapi.yanoshin.jp/rd.php?https://www.release.tdnet.info/inbs/140120260130543378.pdf",
+  "params": {
+    "ticker": "4203",
+    "id": "1218921",
+    "title": "2026年3月期 第3四半期決算説明資料"
+  },
+  "sha256": "eb8216c134b1cd4b5cab1e37c49f2508506de9a6f39b5f4d5c0cbb26cf44bfc8",
+  "bytes": 329,
+  "notes": ""
+}

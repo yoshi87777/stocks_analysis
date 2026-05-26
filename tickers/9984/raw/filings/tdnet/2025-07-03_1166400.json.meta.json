@@ -1,0 +1,14 @@
+{
+  "fetched_at": "2026-05-26T14:50:49+09:00",
+  "fetcher": "scripts.fetchers.tdnet",
+  "fetcher_version": "0.1.0",
+  "source_url": "https://webapi.yanoshin.jp/rd.php?https://www.release.tdnet.info/inbs/140120250702507149.pdf",
+  "params": {
+    "ticker": "9984",
+    "id": "1166400",
+    "title": "外貨建普通社債の発行に関するお知らせ"
+  },
+  "sha256": "e1d625041b03693ed75a8f81fa895c2456686abeac6e1690279d7b7ad7e4167b",
+  "bytes": 352,
+  "notes": ""
+}

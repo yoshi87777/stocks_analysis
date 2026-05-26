@@ -1,0 +1,14 @@
+{
+  "fetched_at": "2026-05-26T14:47:17+09:00",
+  "fetcher": "scripts.fetchers.news",
+  "fetcher_version": "0.1.0",
+  "source_url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPdkl4WXhzN1lJZzhwcENodjRYbWFHX2x1SllhZjB6STlDclByTUplM216MlB3UFFFaV94VHlLSjhORGc1RmRhYWhRdnQwMXMxV0pEN0VzLXJRYjlxTnZIN0dvYXhoSFJtdW5nclBSSjNmR0lrVjlPVm94WVF5NXNfQnlRNXNpeE1MM3l1dzBSSQ?oc=5",
+  "params": {
+    "ticker": "7203",
+    "query": "\"トヨタ自動車\" OR \"7203\"",
+    "max_age_days": 30
+  },
+  "sha256": "89e3ffa0d31e4d1d48abb757a9593942985668b189f46ea54f69b61584c82668",
+  "bytes": 808,
+  "notes": ""
+}

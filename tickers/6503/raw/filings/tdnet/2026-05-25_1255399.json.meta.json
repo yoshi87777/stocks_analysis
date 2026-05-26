@@ -1,0 +1,14 @@
+{
+  "fetched_at": "2026-05-26T14:50:32+09:00",
+  "fetcher": "scripts.fetchers.tdnet",
+  "fetcher_version": "0.1.0",
+  "source_url": "https://webapi.yanoshin.jp/rd.php?https://www.release.tdnet.info/inbs/140120260522545739.pdf",
+  "params": {
+    "ticker": "6503",
+    "id": "1255399",
+    "title": "役員報酬BIP信託の延長及び株式付与ESOP信託の導入にかかる自己株式処分に関するお知らせ"
+  },
+  "sha256": "83499df840a9e24a8487ff831ec9d7b22e95477ca21162b421fd84fc83587406",
+  "bytes": 398,
+  "notes": ""
+}

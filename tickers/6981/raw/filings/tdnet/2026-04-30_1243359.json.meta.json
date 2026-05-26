@@ -1,0 +1,14 @@
+{
+  "fetched_at": "2026-05-26T14:50:38+09:00",
+  "fetcher": "scripts.fetchers.tdnet",
+  "fetcher_version": "0.1.0",
+  "source_url": "https://webapi.yanoshin.jp/rd.php?https://www.release.tdnet.info/inbs/140120260429514108.pdf",
+  "params": {
+    "ticker": "6981",
+    "id": "1243359",
+    "title": "取締役等に対する株式報酬としての自己株式処分及び 基準株式ユニット付与の予定について"
+  },
+  "sha256": "ee6c66ad47a4ef84c339706dd457d9949a29185164c44fe53fc3d28c4fbdbfe9",
+  "bytes": 401,
+  "notes": ""
+}

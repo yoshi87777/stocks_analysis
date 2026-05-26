@@ -1,0 +1,14 @@
+{
+  "fetched_at": "2026-05-26T14:50:28+09:00",
+  "fetcher": "scripts.fetchers.tdnet",
+  "fetcher_version": "0.1.0",
+  "source_url": "https://webapi.yanoshin.jp/rd.php?https://www.release.tdnet.info/inbs/140120250714513477.pdf",
+  "params": {
+    "ticker": "2559",
+    "id": "1167916",
+    "title": "ＭＡＸＩＳ 全世界株式（オール・カントリー）上場投信 決算短信（2025年6月期）"
+  },
+  "sha256": "28b4b20b3aeeef10119a35aa0e0bf156a09c2aea960ee07bd9314cb41cbef397",
+  "bytes": 401,
+  "notes": ""
+}

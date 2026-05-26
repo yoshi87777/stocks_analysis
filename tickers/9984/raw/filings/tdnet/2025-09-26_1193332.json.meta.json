@@ -1,0 +1,14 @@
+{
+  "fetched_at": "2026-05-26T14:50:48+09:00",
+  "fetcher": "scripts.fetchers.tdnet",
+  "fetcher_version": "0.1.0",
+  "source_url": "https://webapi.yanoshin.jp/rd.php?https://www.release.tdnet.info/inbs/140120250926563314.pdf",
+  "params": {
+    "ticker": "9984",
+    "id": "1193332",
+    "title": "子会社の配当決定に関するお知らせ"
+  },
+  "sha256": "5c2130393c78dfe2c5d282d32e13e6e2dec163e8c16c30bb3d023fcadeb695a9",
+  "bytes": 346,
+  "notes": ""
+}

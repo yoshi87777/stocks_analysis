@@ -1,0 +1,24 @@
+code: "2558"
+name: "MAXIS米国株式(S&P500)上場投信"
+exchange: TSE
+market: JP
+currency: JPY
+timezone: Asia/Tokyo
+fiscal_year_end: "12-08"
+asset_class: ETF
+sector: "指数連動"
+sub_sector: "S&P 500 (US, JPY hedge none)"
+industry: "ETF / Index Fund"
+peers:
+  - "1655"  # iShares S&P 500
+  - "2633"  # NEXT FUNDS S&P 500
+  - "1547"  # 上場S&P500米国株式
+tags: ["index", "sp500", "us_equity", "jpy_unhedged"]
+data_sources:
+  prices: yfinance
+  filings: edinet
+  disclosures: tdnet
+  news: google_news_rss
+price_adjustment: split_and_dividend_adjusted
+irurl: "https://maxis.mam.mufg.jp/etf/2558/"
+edinet_code: ""

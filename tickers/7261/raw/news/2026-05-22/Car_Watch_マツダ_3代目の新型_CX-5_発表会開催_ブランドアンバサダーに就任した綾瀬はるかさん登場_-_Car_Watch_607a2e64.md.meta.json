@@ -1,0 +1,14 @@
+{
+  "fetched_at": "2026-05-26T14:47:20+09:00",
+  "fetcher": "scripts.fetchers.news",
+  "fetcher_version": "0.1.0",
+  "source_url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE05ODRMaEJjR3ZwZE5QYVhQa2dQenkwbW5tU1dWdi1BMS1iU3U0VTBfYkdkSmVyYndsczZtc0hDeU5xeEtQWUZIeUsxbExlWHhkbTl5aDQ4RGkzUEdRWmFJbG8tYm8?oc=5",
+  "params": {
+    "ticker": "7261",
+    "query": "\"マツダ\" OR \"7261\"",
+    "max_age_days": 30
+  },
+  "sha256": "e8b6158b2ea1e21ff79745787e6dbf6906510d3eba8653e93e18796b9980e118",
+  "bytes": 786,
+  "notes": ""
+}

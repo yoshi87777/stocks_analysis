@@ -1,0 +1,14 @@
+{
+  "fetched_at": "2026-05-26T14:50:39+09:00",
+  "fetcher": "scripts.fetchers.tdnet",
+  "fetcher_version": "0.1.0",
+  "source_url": "https://webapi.yanoshin.jp/rd.php?https://www.release.tdnet.info/inbs/140120260520542612.pdf",
+  "params": {
+    "ticker": "7203",
+    "id": "1254444",
+    "title": "会社分割（簡易吸収分割）に関するお知らせ"
+  },
+  "sha256": "864661e6100b1201dee505bb01ac1fc139fec7fb5931c5ad817a58ba0c4d6a82",
+  "bytes": 340,
+  "notes": ""
+}

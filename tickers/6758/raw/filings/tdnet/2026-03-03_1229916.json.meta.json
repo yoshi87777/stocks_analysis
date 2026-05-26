@@ -1,0 +1,14 @@
+{
+  "fetched_at": "2026-05-26T14:50:32+09:00",
+  "fetcher": "scripts.fetchers.tdnet",
+  "fetcher_version": "0.1.0",
+  "source_url": "https://webapi.yanoshin.jp/rd.php?https://www.release.tdnet.info/inbs/140120260303572440.pdf",
+  "params": {
+    "ticker": "6758",
+    "id": "1229916",
+    "title": "ソニー・ミュージックエンタテインメント及びSony Pictures EntertainmentによるPeanuts Holdings LLCの持分追加取得完了のお知らせ"
+  },
+  "sha256": "1b9cb0f718372aff636852f7838c72ec2392409432dba0a36932d40a808b8297",
+  "bytes": 450,
+  "notes": ""
+}

@@ -1,0 +1,14 @@
+{
+  "fetched_at": "2026-05-26T14:50:49+09:00",
+  "fetcher": "scripts.fetchers.tdnet",
+  "fetcher_version": "0.1.0",
+  "source_url": "https://webapi.yanoshin.jp/rd.php?https://www.release.tdnet.info/inbs/140120250626501347.pdf",
+  "params": {
+    "ticker": "9984",
+    "id": "1164520",
+    "title": "新株予約権（ストックオプション）の発行に関するお知らせ"
+  },
+  "sha256": "ae8cdfef4540504ce705c620963b2c665050ceda3dcc2866915b69f7d7a5ee63",
+  "bytes": 379,
+  "notes": ""
+}

@@ -1,0 +1,14 @@
+{
+  "fetched_at": "2026-05-26T14:50:18+09:00",
+  "fetcher": "scripts.fetchers.tdnet",
+  "fetcher_version": "0.1.0",
+  "source_url": "https://webapi.yanoshin.jp/rd.php?https://www.release.tdnet.info/inbs/140120250710511892.pdf",
+  "params": {
+    "ticker": "1306",
+    "id": "1167384",
+    "title": "ETFの収益分配のお知らせ"
+  },
+  "sha256": "ac2772dbf7f95af5e2a416d2ead2d7d363c52a05cb08c527093839032d49d331",
+  "bytes": 322,
+  "notes": ""
+}

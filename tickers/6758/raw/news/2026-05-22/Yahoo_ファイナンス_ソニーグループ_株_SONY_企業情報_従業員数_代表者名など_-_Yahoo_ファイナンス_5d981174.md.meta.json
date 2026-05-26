@@ -1,0 +1,14 @@
+{
+  "fetched_at": "2026-05-26T14:47:06+09:00",
+  "fetcher": "scripts.fetchers.news",
+  "fetcher_version": "0.1.0",
+  "source_url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE4zaW9LMUhYQWJ5b2JyVlFyYUgtNkdJN1c2NGxuS0hRY1ZQdHd3Z1lGR0t3MFZ1TTExaEtia0swaFZFVjlEQ2xCems2U3I5Y0xrV01lUmlDWWRldw?oc=5",
+  "params": {
+    "ticker": "6758",
+    "query": "\"ソニーグループ\" OR \"6758\"",
+    "max_age_days": 30
+  },
+  "sha256": "dff312412b7c0aae60f1471259b90a14f0f986a4ba785f4aad35950e563ae6f4",
+  "bytes": 733,
+  "notes": ""
+}

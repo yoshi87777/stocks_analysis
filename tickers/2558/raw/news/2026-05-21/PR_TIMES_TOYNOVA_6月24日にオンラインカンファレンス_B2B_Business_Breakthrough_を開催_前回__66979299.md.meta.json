@@ -1,0 +1,14 @@
+{
+  "fetched_at": "2026-05-26T14:46:48+09:00",
+  "fetcher": "scripts.fetchers.news",
+  "fetcher_version": "0.1.0",
+  "source_url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE8xbWVFWnd6dGJ0LV9pWG5VeHJaTzZ5ME11NnZKWHhDSFBLb1pyand1RE9uSzB5MHViREVQSXlfd19kbzdLRkxjbkZfMGktLVBnQ3N3UC1kZ1RkOHlCeVNZZXBtbjNxcnZnWHc?oc=5",
+  "params": {
+    "ticker": "2558",
+    "query": "\"MAXIS米国株式(S&P500)上場投信\" OR \"2558\"",
+    "max_age_days": 30
+  },
+  "sha256": "9b2cacd02d93981c66eb7c725ede8d2d4f1c42fce494accd943e26a9db90a9b6",
+  "bytes": 877,
+  "notes": ""
+}

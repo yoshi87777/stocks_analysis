@@ -1,0 +1,14 @@
+{
+  "fetched_at": "2026-05-26T14:50:47+09:00",
+  "fetcher": "scripts.fetchers.tdnet",
+  "fetcher_version": "0.1.0",
+  "source_url": "https://webapi.yanoshin.jp/rd.php?https://www.release.tdnet.info/inbs/140120260301572397.pdf",
+  "params": {
+    "ticker": "9984",
+    "id": "1229458",
+    "title": "OpenAIへの追加出資に関するお知らせ"
+  },
+  "sha256": "bf3b1b884f7c221193b2d187268ab71bb28851715e215a72b43fecf613db6a09",
+  "bytes": 346,
+  "notes": ""
+}

@@ -1,0 +1,14 @@
+{
+  "fetched_at": "2026-05-26T14:50:28+09:00",
+  "fetcher": "scripts.fetchers.tdnet",
+  "fetcher_version": "0.1.0",
+  "source_url": "https://webapi.yanoshin.jp/rd.php?https://www.release.tdnet.info/inbs/140120251226527420.pdf",
+  "params": {
+    "ticker": "2559",
+    "id": "1213620",
+    "title": "ＥＴＦの受益権分割にかかる投資信託約款の変更に関するお知らせ"
+  },
+  "sha256": "c39add40a34b09b45f977f6097dd76329489e8d9f0a2d691b3572c1364df33c7",
+  "bytes": 382,
+  "notes": ""
+}

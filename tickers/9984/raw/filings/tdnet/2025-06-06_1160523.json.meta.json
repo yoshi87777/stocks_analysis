@@ -1,0 +1,14 @@
+{
+  "fetched_at": "2026-05-26T14:50:49+09:00",
+  "fetcher": "scripts.fetchers.tdnet",
+  "fetcher_version": "0.1.0",
+  "source_url": "https://webapi.yanoshin.jp/rd.php?https://www.release.tdnet.info/inbs/140120250606583511.pdf",
+  "params": {
+    "ticker": "9984",
+    "id": "1160523",
+    "title": "2024年8月7日の取締役会決議に基づく自己株式の取得状況に関するお知らせ"
+  },
+  "sha256": "b423c952b7324d0e267279ba1e3be9f375859bae8023d15a27e8dd7c876b20e3",
+  "bytes": 397,
+  "notes": ""
+}

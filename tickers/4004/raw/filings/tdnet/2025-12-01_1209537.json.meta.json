@@ -1,0 +1,14 @@
+{
+  "fetched_at": "2026-05-26T14:50:25+09:00",
+  "fetcher": "scripts.fetchers.tdnet",
+  "fetcher_version": "0.1.0",
+  "source_url": "https://webapi.yanoshin.jp/rd.php?https://www.release.tdnet.info/inbs/140120251201512446.pdf",
+  "params": {
+    "ticker": "4004",
+    "id": "1209537",
+    "title": "黒鉛電極事業に関する合理化推進について"
+  },
+  "sha256": "cb5b82ec73fd65676146d2224729f687ecb56b8ed902356b0695cd80115d2a69",
+  "bytes": 346,
+  "notes": ""
+}

@@ -1,0 +1,14 @@
+{
+  "fetched_at": "2026-05-26T14:47:13+09:00",
+  "fetcher": "scripts.fetchers.news",
+  "fetcher_version": "0.1.0",
+  "source_url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE15SXduNHRxTkFJWG1JNGRZZ2VzSWJ3MWg3clpIS29SXzRiRWptazhlQXZsUEk0anJMR05MMTY4Y3VYTTd1Q0ZyXzZlZi1ORXdrUjFHdEJOOTg5d1dvbHJJ?oc=5",
+  "params": {
+    "ticker": "6981",
+    "query": "\"村田製作所\" OR \"6981\"",
+    "max_age_days": 30
+  },
+  "sha256": "9e1c6aee83e1995737ff7887e65e17c8028dd2de1f49f2f391abed151a1567ba",
+  "bytes": 751,
+  "notes": ""
+}

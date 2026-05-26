@@ -1,0 +1,14 @@
+{
+  "fetched_at": "2026-05-26T14:50:41+09:00",
+  "fetcher": "scripts.fetchers.tdnet",
+  "fetcher_version": "0.1.0",
+  "source_url": "https://webapi.yanoshin.jp/rd.php?https://www.release.tdnet.info/inbs/140120250725520526.pdf",
+  "params": {
+    "ticker": "7203",
+    "id": "1183969",
+    "title": "特定子会社の異動に関するお知らせ"
+  },
+  "sha256": "9235d7e452cd0f14da41eb2467ff6ca3213130ee2c3c7b11454968a0050fd863",
+  "bytes": 328,
+  "notes": ""
+}

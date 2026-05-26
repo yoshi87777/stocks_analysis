@@ -1,0 +1,14 @@
+{
+  "fetched_at": "2026-05-26T14:50:39+09:00",
+  "fetcher": "scripts.fetchers.tdnet",
+  "fetcher_version": "0.1.0",
+  "source_url": "https://webapi.yanoshin.jp/rd.php?https://www.release.tdnet.info/inbs/140120260508519366.pdf",
+  "params": {
+    "ticker": "7203",
+    "id": "1244730",
+    "title": "譲渡制限付株式報酬としての自己株式の処分に関するお知らせ"
+  },
+  "sha256": "2a704b958d2ee78688fef3e2f50aab9d91c60a09bace719f6496251a50b5e78c",
+  "bytes": 364,
+  "notes": ""
+}

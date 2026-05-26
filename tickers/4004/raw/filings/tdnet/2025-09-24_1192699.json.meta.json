@@ -1,0 +1,14 @@
+{
+  "fetched_at": "2026-05-26T14:50:26+09:00",
+  "fetcher": "scripts.fetchers.tdnet",
+  "fetcher_version": "0.1.0",
+  "source_url": "https://webapi.yanoshin.jp/rd.php?https://www.release.tdnet.info/inbs/140120250924561244.pdf",
+  "params": {
+    "ticker": "4004",
+    "id": "1192699",
+    "title": "連結子会社における会社分割（吸収分割）及び株式譲渡による日本及びタイにおける自動車成形部材事業の譲渡に関するお知らせ"
+  },
+  "sha256": "97b37f8eb05743996d8759366b37687f2c6b607b6b74d47b711e7a2a692aa48f",
+  "bytes": 463,
+  "notes": ""
+}

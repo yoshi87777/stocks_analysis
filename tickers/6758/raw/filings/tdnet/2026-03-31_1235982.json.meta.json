@@ -1,0 +1,14 @@
+{
+  "fetched_at": "2026-05-26T14:50:31+09:00",
+  "fetcher": "scripts.fetchers.tdnet",
+  "fetcher_version": "0.1.0",
+  "source_url": "https://webapi.yanoshin.jp/rd.php?https://www.release.tdnet.info/inbs/140120260331594850.pdf",
+  "params": {
+    "ticker": "6758",
+    "id": "1235982",
+    "title": "ソニー株式会社とTCL Electronics Holdings Limitedとのホームエンタテインメント領域における戦略的提携に関する確定契約締結のお知らせ"
+  },
+  "sha256": "2da7bcf8ad4b75550e758d495610cd564590ec3b2a2fb7b4bd5524d386aa7e6e",
+  "bytes": 465,
+  "notes": ""
+}

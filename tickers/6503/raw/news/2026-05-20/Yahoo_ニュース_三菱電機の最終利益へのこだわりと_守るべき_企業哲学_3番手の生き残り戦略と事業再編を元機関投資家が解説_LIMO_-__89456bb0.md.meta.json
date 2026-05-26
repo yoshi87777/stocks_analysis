@@ -1,0 +1,14 @@
+{
+  "fetched_at": "2026-05-26T14:47:02+09:00",
+  "fetcher": "scripts.fetchers.news",
+  "fetcher_version": "0.1.0",
+  "source_url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQdDNBaU9COVlvNDhnRFRqVEtjaFpLaXU5VmFZb1E3dG5hajlZLVctVXM1N09zX2hLQ1g2d29WSlFsbjFVeXBZd2NHekV1R0QzU3haOHMtdWEyODFJQUpzTU1JWnBxS3FnMWNHV00yTmw4YU5rdGNHSEZ5WlBHX3hFMDJ1NF94VjZmZ0ZqS0Rn?oc=5",
+  "params": {
+    "ticker": "6503",
+    "query": "\"三菱電機\" OR \"6503\"",
+    "max_age_days": 30
+  },
+  "sha256": "02a2470d247f77b2392943a21f5318ff67946db99cbdcbafb556c08136fa3a43",
+  "bytes": 1003,
+  "notes": ""
+}

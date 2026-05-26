@@ -1,0 +1,14 @@
+{
+  "fetched_at": "2026-05-26T14:50:46+09:00",
+  "fetcher": "scripts.fetchers.tdnet",
+  "fetcher_version": "0.1.0",
+  "source_url": "https://webapi.yanoshin.jp/rd.php?https://www.release.tdnet.info/inbs/140120260428513422.pdf",
+  "params": {
+    "ticker": "9984",
+    "id": "1243099",
+    "title": "定款の一部変更に関するお知らせ"
+  },
+  "sha256": "0626109939ce84f0314c8e43f2958012e164cf2dbda5eb338d84b12f8eec8ea5",
+  "bytes": 343,
+  "notes": ""
+}
